@@ -39,3 +39,7 @@ footer{border-top:1px solid var(--line);font-size:15px}[hidden]{display:none!imp
 button.main,.btn.main{background:var(--wine);border-color:var(--wine);color:#fff}
 .sh{min-height:46px}.map text{paint-order:stroke;stroke:var(--wine);stroke-width:6px;stroke-linejoin:round}@media(max-width:600px){.map text:not(.h){display:none}.map text.h{font-size:30px}}
 .brand{display:inline-flex;align-items:center;justify-content:center;gap:.3em}.lg{width:.95em;height:.95em;flex:none;color:var(--wt)}
+/* even lines: the same width for all reading text, straight on both sides on larger screens */
+main p,main li,main dd{max-width:780px}
+@media(min-width:721px){main p:not(.small,.warn,:has(.tag),:has(.btn)),main dd{text-align:justify;hyphens:auto;hyphenate-limit-chars:8 4 4}}
+.tl li{max-width:none}
