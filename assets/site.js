@@ -7,23 +7,26 @@
   const load = name => loaded[name] || (loaded[name] = new Promise((ok, no) => { const s = el('script', { src: up + document.body.dataset[name] }); s.onload = ok; s.onerror = no; document.head.append(s); }));
   const index = () => load('index').then(() => window.NEXUS_ENGINE || (window.NEXUS_ENGINE = window.NexusEngine.engine(window.NEXUS_INDEX.countries, window.NEXUS_INDEX.docs)));
   const records = () => load('records').then(() => window.NEXUS_RECORDS);
+  const tracker = set => load('reforms').then(() => window.NEXUS_REFORMS[set]);
+  const rowsOf = set => set ? tracker(set) : records();
   const MONTHS = 'January February March April May June July August September October November December'.split(' ');
   const day = d => { if (!d) return ''; const p = d.split('-'); return [p[2] && +p[2], p[1] && MONTHS[p[1] - 1], p[0]].filter(Boolean).join(' '); };
   const live = $('#live');
   const say = t => { if (live) { live.textContent = ''; setTimeout(() => { live.textContent = t; }, 30); } };
 
   /* ---------- the visitor's own list, kept only in this browser */
-  const KEY = 'nexus-list'; let memory = [];
-  const list = {
-    get() { try { const v = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(v) ? v.filter(x => typeof x === 'string') : memory; } catch (e) { return memory; } },
-    set(v) { memory = v; try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) { /* storage is switched off: the list lasts until the page closes */ } paint(); },
+  const store = key => { let memory = []; return {
+    get() { try { const v = JSON.parse(localStorage.getItem(key)); return Array.isArray(v) ? v.filter(x => typeof x === 'string') : memory; } catch (e) { return memory; } },
+    set(v) { memory = v; try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) { /* storage is switched off: the list lasts until the page closes */ } paint(); },
     toggle(id) { const v = this.get(); this.set(v.includes(id) ? v.filter(x => x !== id) : v.concat(id)); }
-  };
+  }; };
+  const lists = { treaty: store('nexus-list'), reform: store('nexus-reforms') };
+  const onReforms = !!$('[data-picks=reform],[data-store=reform],#compare[data-set=reforms]'), list = onReforms ? lists.reform : lists.treaty;
   function paint() {
-    const v = list.get();
+    const v = list.get(), one = onReforms ? 'reform' : 'treaty', many = onReforms ? 'reforms' : 'treaties';
     $$('[data-pick]').forEach(b => { b.checked = v.includes(b.dataset.pick); });
     $$('[data-save]').forEach(b => { const on = v.includes(b.dataset.save); b.textContent = on ? 'Remove from my list' : 'Save to my list'; b.setAttribute('aria-pressed', on); });
-    const t = $('#tray'); if (t) { t.hidden = !v.length; $('#tray-n').textContent = v.length === 1 ? '1 treaty on your list' : v.length + ' treaties on your list'; const c = $('#tray-go'); c.href = up + 'compare.html?t=' + v.slice(0, 4).join(','); c.textContent = v.length > 4 ? 'Compare the first 4' : 'Compare'; c.hidden = v.length < 2; }
+    const t = $('#tray'); if (t) { t.hidden = !v.length; $('#tray-n').textContent = v.length === 1 ? '1 ' + one + ' on your list' : v.length + ' ' + many + ' on your list'; const c = $('#tray-go'); c.href = up + (onReforms ? 'reforms/compare.html?r=' : 'compare.html?t=') + v.slice(0, 4).join(','); c.textContent = v.length > 4 ? 'Compare the first 4' : 'Compare'; c.hidden = v.length < 2; }
   }
   addEventListener('storage', paint);
 
@@ -37,9 +40,12 @@
   const COLS = [['identifier', r => r.id], ['title', r => r.title], ['parties', r => r.parties.map(p => p.name).join('; ')], ['regions', r => r.parties.map(p => p.region).join('; ')], ['type', r => r.treaty_type], ['signed', r => r.signed], ['entry_into_force', r => r.in_force], ['terminated', r => r.terminated], ['status', r => r.status], ['checking', r => r.checking], ['checked_on', r => r.checked_on], ['note', r => r.note], ['sources', r => r.sources.map(s => s.label + ' ' + s.url).join(' ; ')], ['page', r => r.page]];
   const cell = v => { v = v == null ? '' : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
   const NOTICE = 'Incomplete directory. Empty means not recorded, not absent. Read the checking label on each record.';
-  function save(rs, kind, name) {
-    if (kind === 'csv') download(name + '.csv', 'text/csv;charset=utf-8', '\ufeff' + [COLS.map(c => c[0]).join(',')].concat(rs.map(r => COLS.map(c => cell(c[1](r))).join(','))).join('\r\n') + '\r\n');
-    else download(name + '.json', 'application/json', JSON.stringify({ source: 'The Arbitration Nexus', exported: new Date().toISOString().slice(0, 10), notice: NOTICE, treaties: rs }, null, 1));
+  function save(rs, kind, name, set) {
+    // Tracker rows already have their column names. Longer parts, such as a reform's events, go into the JSON file only.
+    const cols = set ? Object.keys(rs[0] || {}).filter(k => k !== 'id' && k !== 'tag' && k !== 'check' && typeof rs[0][k] !== 'object').map(k => [k, r => r[k]]) : COLS;
+    const note = set ? 'Public facts with sources. “Needs checking” means that the founder has not yet compared the entry with the official document.' : NOTICE;
+    if (kind === 'csv') download(name + '.csv', 'text/csv;charset=utf-8', '\ufeff' + [cols.map(c => c[0]).join(',')].concat(rs.map(r => cols.map(c => cell(c[1](r))).join(','))).join('\r\n') + '\r\n');
+    else download(name + '.json', 'application/json', JSON.stringify({ source: 'The Arbitration Nexus', exported: new Date().toISOString().slice(0, 10), notice: note, [set || 'treaties']: rs }, null, 1));
   }
   document.addEventListener('click', ev => {
     const b = ev.target.closest('[data-do]'); if (!b) return;
@@ -48,10 +54,12 @@
     if (d === 'copy') { const n = $(b.dataset.from); copy(n.textContent.trim(), b, n); }
     if (d === 'link') copy(b.dataset.link, b);
     if (d === 'save') list.toggle(b.dataset.save);
-    if (d === 'csv' || d === 'json') records().then(R => save(R.filter(r => r.id === b.dataset.id), d, b.dataset.id));
+    if (d === 'csv' || d === 'json') rowsOf(b.dataset.set).then(R => save(R.filter(r => r.id === b.dataset.id), d, b.dataset.id, b.dataset.set));
     if (d === 'clear-list') list.set([]);
   });
   $$('.needs-js').forEach(n => { n.hidden = false; });
+  // A scheduled step whose date has gone by says so, even if the site has not been rebuilt.
+  $$('[data-until]').forEach(n => { n.hidden = n.dataset.until >= new Date().toISOString().slice(0, 10); });
   $$('[data-today]').forEach(n => { n.textContent = day(new Date().toISOString().slice(0, 10)); });
 
   $$('form.find').forEach(f => f.addEventListener('submit', ev => { ev.preventDefault(); location.href = up + 'search.html?q=' + encodeURIComponent(f.elements.q.value.trim()); }));
@@ -93,48 +101,55 @@
   /* ---------- lists with filters: directory, case notes, research */
   $$('form[data-list]').forEach(form => {
     const name = form.dataset.list, holder = $('#' + name), items = $$('[data-item]', holder), count = $('#' + name + '-count'), more = $('#' + name + '-more'), pills = $('#' + name + '-chips'), none = $('#' + name + '-none'), noun = form.dataset.noun.split('|');
-    const table = holder.tagName === 'TABLE' ? holder : null, body = table ? $('tbody', table) : holder; let max = 50, sort = params.get('sort') || '', shown = items, engine = null;
-    if (table) {
+    const table = holder.tagName === 'TABLE' ? holder : null, body = table ? $('tbody', table) : holder, top = +form.dataset.max || 50, set = form.dataset.set, groups = $$('.pair', holder); let max = top, sort = params.get('sort') || '', shown = items, engine = null;
+    const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f’']/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(), words = new Map();
+    // Lists without a search file look at their own text. Every word must begin a word in the entry.
+    const has = (i, q) => { if (!words.has(i)) words.set(i, ' ' + plain(i.textContent + ' ' + (i.dataset.pair || '')).replace(/\barts? (?=\d)/g, 'article ') + ' '); return plain(q).replace(/\barts? (?=\d)/g, 'article ').split(' ').every(w => words.get(i).includes(/^\d+$/.test(w) ? ' ' + w + ' ' : ' ' + w)); };
+    if (table && (holder.dataset.picks || !set)) {
       $('thead tr', table).prepend(el('th', { scope: 'col', role: 'columnheader', text: 'Select' }));
       items.forEach(r => r.prepend(el('td', { role: 'cell', class: 'pick' }, el('label', {}, el('input', { type: 'checkbox', 'data-pick': r.dataset.id, onchange: () => list.toggle(r.dataset.id) }), el('span', { class: 'vh', text: 'Add ' + r.dataset.name + ' to my list' })))));
+    }
+    if (table) {
       $$('th[data-sort]', table).forEach(th => { const t = th.textContent; th.replaceChildren(el('button', { type: 'button', text: t, onclick: () => { const k = th.dataset.sort; sort = sort === k ? '-' + k : k; run(); say('Sorted by ' + t + (sort[0] === '-' ? ', last to first' : ', first to last')); } })); });
-      const s = form.elements.sort; if (s) s.addEventListener('change', () => { sort = s.value; });
     }
     const year = (el, k) => +(el.dataset[k] || '').slice(0, 4);
     function run() {
       const f = values(form); let match = null, result = null;
-      if (f.q) { if (!engine) { index().then(E => { engine = E; run(); }); return; } result = engine.search(f.q, x => x.k === form.dataset.kind); match = new Map(result.hits.map((h, i) => [h.x.id, i])); }
+      if (f.q && form.dataset.kind) { if (!engine) { index().then(E => { engine = E; run(); }); return; } result = engine.search(f.q, x => x.k === form.dataset.kind); match = new Map(result.hits.map((h, i) => [h.x.id, i])); }
       shown = items.filter(i => Object.entries(f).every(([k, v]) => {
         if (k === 'sort') return true;
-        if (k === 'q') return match.has(i.dataset.id);
+        if (k === 'q') return match ? match.has(i.dataset.id) : has(i, v);
         const m = k.match(/^(signed|force)(from|to)$/); if (m) { const y = year(i, m[1]); return y && (m[2] === 'from' ? y >= +v : y <= +v); }
         return (i.dataset[k === 'with' ? 'country' : k] || '').split('|').includes(v);
       }));
       const k = sort.replace('-', ''), dir = sort[0] === '-' ? -1 : 1;
       if (k) shown.sort((a, b) => { const x = a.dataset[k] || '', y = b.dataset[k] || ''; return !x || !y ? (x ? -1 : y ? 1 : 0) : dir * x.localeCompare(y, 'en') || a.dataset.name.localeCompare(b.dataset.name, 'en'); });
       else if (match) shown.sort((a, b) => match.get(a.dataset.id) - match.get(b.dataset.id));
-      const on = new Set(shown.slice(0, max)); items.forEach(i => { i.hidden = !on.has(i); }); body.append(...shown);
-      if (table) { $$('th[data-sort]', table).forEach(th => { if (th.dataset.sort === k) th.setAttribute('aria-sort', dir > 0 ? 'ascending' : 'descending'); else th.removeAttribute('aria-sort'); }); if (form.elements.sort) form.elements.sort.value = sort; }
+      const on = new Set(shown.slice(0, max)); items.forEach(i => { i.hidden = !on.has(i); });
+      if (groups.length) groups.forEach(g => { g.hidden = !$('[data-item]:not([hidden])', g); }); else body.append(...shown);
+      if (table) { $$('th[data-sort]', table).forEach(th => { if (th.dataset.sort === k) th.setAttribute('aria-sort', dir > 0 ? 'ascending' : 'descending'); else th.removeAttribute('aria-sort'); }); }
+      if (form.elements.sort) { form.elements.sort.value = sort; if (form.elements.sort.value !== sort) form.elements.sort.value = ''; }
       const all = shown.length === items.length;
       count.textContent = all ? 'All ' + items.length + ' ' + noun[items.length === 1 ? 0 : 1] : shown.length + ' of ' + items.length + ' ' + noun[1];
       if (shown.length > max) count.textContent += '. Showing the first ' + max + '.';
       if (table) table.hidden = !shown.length;
-      more.hidden = shown.length <= max;
+      more.hidden = shown.length <= max; more.parentNode.hidden = more.hidden;
       none.hidden = !!shown.length;
-      if (!shown.length) { const fix = f.q && engine.correct(f.q); none.replaceChildren(el('p', {}, el('b', { text: 'No ' + noun[0] + ' matches.' })), el('p', { text: result && !result.hits.length && result.countries.length ? 'Recognised: ' + result.countries.join(', ') + '. This directory is a small selection, so a missing treaty may still exist. Try the official databases below.' : 'Remove a filter, or try another spelling. This directory is a small selection, so a missing treaty may still exist.' }), fix ? el('p', {}, 'Did you mean ', el('button', { type: 'button', class: 'linkish', text: fix, onclick: () => { form.elements.q.value = fix; run(); } }), '?') : null); }
+      if (!shown.length && form.dataset.none) none.replaceChildren(el('p', {}, el('b', { text: 'No ' + noun[0] + ' matches.' })), el('p', { text: form.dataset.none }));
+      else if (!shown.length) { const fix = f.q && engine.correct(f.q); none.replaceChildren(el('p', {}, el('b', { text: 'No ' + noun[0] + ' matches.' })), el('p', { text: result && !result.hits.length && result.countries.length ? 'Recognised: ' + result.countries.join(', ') + '. This directory is a small selection, so a missing treaty may still exist. Try the official databases below.' : 'Remove a filter, or try another spelling. This directory is a small selection, so a missing treaty may still exist.' }), fix ? el('p', {}, 'Did you mean ', el('button', { type: 'button', class: 'linkish', text: fix, onclick: () => { form.elements.q.value = fix; run(); } }), '?') : null); }
       if (pills) chips(form, pills, run);
       remember(Object.assign(f, { sort }));
       paint();
     }
-    form.addEventListener('input', () => { max = 50; run(); });
+    form.addEventListener('input', ev => { if (ev.target.name === 'sort') sort = ev.target.value; max = top; run(); });
     form.addEventListener('submit', e => { e.preventDefault(); run(); });
-    form.addEventListener('reset', () => setTimeout(() => { max = 50; sort = ''; run(); }));
-    more.addEventListener('click', () => { const first = max; max += 50; run(); const n = shown[first]; if (n) $('a', n).focus(); });
-    $$('[data-export]').forEach(b => b.addEventListener('click', () => { const ids = shown.map(i => i.dataset.id); records().then(R => save(ids.map(i => R.find(r => r.id === i)), b.dataset.export, 'arbitration-nexus-treaties')); }));
-    restore(form); if (form.elements.sort) form.elements.sort.value = sort; const adv = $('details', form); if (adv && [...adv.querySelectorAll('[name]')].some(c => c.value)) adv.open = true;
+    form.addEventListener('reset', () => setTimeout(() => { max = top; sort = ''; run(); }));
+    more.addEventListener('click', () => { const first = max; max += top; run(); const n = shown[first]; if (n) $('a', n).focus(); });
+    $$('[data-export]').forEach(b => b.addEventListener('click', () => { const ids = shown.map(i => i.dataset.id); rowsOf(set).then(R => save(ids.map(i => R.find(r => r.id === i)), b.dataset.export, form.dataset.file || 'arbitration-nexus-treaties', set)); }));
+    restore(form); const adv = $('details', form); if (adv && [...adv.querySelectorAll('[name]')].some(c => c.value)) adv.open = true;
     run();
   });
-  $$('[data-export-list]').forEach(b => b.addEventListener('click', () => records().then(R => save(R.filter(r => list.get().includes(r.id)), b.dataset.exportList, 'my-treaties'))));
+  $$('[data-export-list]').forEach(b => b.addEventListener('click', () => rowsOf(onReforms && 'reforms').then(R => save(R.filter(r => list.get().includes(r.id)), b.dataset.exportList, onReforms ? 'my-reforms' : 'my-treaties', onReforms && 'reforms'))));
 
   /* ---------- site search */
   const sform = $('#search');
@@ -161,25 +176,30 @@
 
   /* ---------- comparison */
   const cmp = $('#compare');
-  if (cmp) records().then(R => {
-    const by = new Map(R.map(r => [r.id, r])), add = $('#compare-add'), form = $('#compare-form'), MAX = 4; let ids = (params.get('t') ? params.get('t').split(',') : list.get()).filter(i => by.has(i)).filter((x, i, a) => a.indexOf(x) === i).slice(0, MAX);
+  if (cmp) rowsOf(cmp.dataset.set).then(R => {
+    const RF = cmp.dataset.set === 'reforms', key = RF ? 'r' : 't', noun = RF ? 'reform' : 'treaty', page = RF ? 'reforms/compare.html' : 'compare.html'; if (RF) R.forEach(r => { r.short = r.name; });
+    const by = new Map(R.map(r => [r.id, r])), add = $('#compare-add'), form = $('#compare-form'), MAX = 4; let ids = (params.get(key) ? params.get(key).split(',') : list.get()).filter(i => by.has(i)).filter((x, i, a) => a.indexOf(x) === i).slice(0, MAX);
     const tag = r => el('span', { class: 'tag ' + r.check, text: r.checking }), links = s => el('ul', { class: 'plain' }, ...s.map(x => el('li', {}, el('a', { href: x.url, text: x.label })))), miss = t => el('span', { class: 'miss', text: t || 'Not recorded' });
-    const ROWS = [['Parties', r => r.parties.map(p => p.name).join(', ')], ['Regions', r => [...new Set(r.parties.map(p => p.region))].join(', ')], ['Type', r => r.treaty_type], ['Status', r => r.status], ['Signed', r => day(r.signed) || miss()], ['Entry into force', r => day(r.in_force) || miss()], ['Ended', r => day(r.terminated) || miss(r.status === 'In force' ? 'No end date recorded' : undefined)], ['Verification status', tag], ['Last verified', r => day(r.checked_on) || miss('Awaiting verification')], ['Research note', r => r.note || miss()], ['Treaty text', r => r.text_url ? el('a', { href: r.text_url, text: 'Read the text' }) : miss('No direct link yet. See the sources.')], ['Sources', r => links(r.sources)], ['Identifier', r => r.id]];
-    const table = (cap, rows, sel) => el('table', { class: 'cmp', role: 'table', style: '--n:' + sel.length }, el('caption', { text: cap }), el('thead', { role: 'rowgroup' }, el('tr', { role: 'row' }, el('td', { role: 'cell' }), ...sel.map(r => el('th', { scope: 'col', role: 'columnheader' }, el('a', { href: up + 'treaties/' + r.id + '.html', text: r.short }))))), el('tbody', { role: 'rowgroup' }, ...rows.map(([h, f]) => el('tr', { role: 'row' }, el('th', { scope: 'row', role: 'rowheader', text: h }), ...sel.map(r => el('td', { role: 'cell' }, f(r)))))));
+    const doc = x => el('span', {}, el('a', { href: x.source, text: x.document }), ', ' + x.paragraph_or_page);
+    const RROWS = !RF ? [] : [['Status', r => el('span', { class: 'st st-' + r.tag, text: r.status })], ['Category', r => r.category], ['Responsible institution', r => r.institutions], ['Purpose', r => r.purpose], ['How it can be used', r => r.use]].concat(window.NEXUS_REFORMS.legal_fields.map(([k, t]) => [t, r => r.legal[k] || miss('Not applicable or not recorded')]), [['Latest development', r => { const x = r.events.filter(x => x.completed_or_scheduled === 'Completed').pop(); return el('span', {}, x.title + ', ' + day(x.end_date || x.date) + '. ', doc(x)); }], ['Next expected step', r => r.next_step + (r.next_date ? ', ' + r.next_date.split(' to ').map(d => /^\d/.test(d) ? day(d) : d.toLowerCase()).join(' to ') : '')], ['Completed steps recorded', r => String(r.events.filter(x => x.completed_or_scheduled === 'Completed').length)], ['Verification status', r => el('span', { class: 'tag ' + r.check, text: r.verification_status })], ['Last personal verification', r => day(r.verified_on) || miss('Not verified yet')], ['Last substantive update', r => day(r.last_substantive_update)]]);
+    const ROWS = RF ? RROWS : [['Parties', r => r.parties.map(p => p.name).join(', ')], ['Regions', r => [...new Set(r.parties.map(p => p.region))].join(', ')], ['Type', r => r.treaty_type], ['Status', r => r.status], ['Signed', r => day(r.signed) || miss()], ['Entry into force', r => day(r.in_force) || miss()], ['Ended', r => day(r.terminated) || miss(r.status === 'In force' ? 'No end date recorded' : undefined)], ['Verification status', tag], ['Last verified', r => day(r.checked_on) || miss('Awaiting verification')], ['Research note', r => r.note || miss()], ['Treaty text', r => r.text_url ? el('a', { href: r.text_url, text: 'Read the text' }) : miss('No direct link yet. See the sources.')], ['Sources', r => links(r.sources)], ['Identifier', r => r.id]];
+    const table = (cap, rows, sel) => el('table', { class: 'cmp', role: 'table', style: '--n:' + sel.length }, el('caption', { text: cap }), el('thead', { role: 'rowgroup' }, el('tr', { role: 'row' }, el('td', { role: 'cell' }), ...sel.map(r => el('th', { scope: 'col', role: 'columnheader' }, el('a', { href: up + (RF ? 'reforms/' : 'treaties/') + r.id + '.html', text: r.short }))))), el('tbody', { role: 'rowgroup' }, ...rows.map(([h, f]) => el('tr', { role: 'row' }, el('th', { scope: 'row', role: 'rowheader', text: h }), ...sel.map(r => el('td', { role: 'cell' }, f(r)))))));
     function run() {
-      const sel = ids.map(i => by.get(i)); remember({ t: ids.join(',') });
+      const sel = ids.map(i => by.get(i)); remember({ [key]: ids.join(',') });
       $('#compare-chosen').replaceChildren(...sel.map(r => el('button', { type: 'button', class: 'chip', 'aria-label': 'Remove ' + r.short, onclick: () => { ids = ids.filter(i => i !== r.id); run(); add.focus(); } }, r.short, el('span', { 'aria-hidden': 'true', text: ' ×' }))));
-      add.replaceChildren(el('option', { value: '', text: ids.length < MAX ? 'Choose a treaty' : 'Four chosen, which is the most' }), ...R.filter(r => !ids.includes(r.id)).map(r => el('option', { value: r.id, text: r.short }))); add.disabled = ids.length >= MAX;
+      add.replaceChildren(el('option', { value: '', text: ids.length < MAX ? 'Choose a ' + noun : 'Four chosen, which is the most' }), ...R.filter(r => !ids.includes(r.id)).map(r => el('option', { value: r.id, text: r.short }))); add.disabled = ids.length >= MAX;
       $('#compare-tools').hidden = sel.length < 2;
-      if (sel.length < 2) { cmp.replaceChildren(el('p', { class: 'empty', text: sel.length ? 'Choose one more treaty to compare.' : 'Choose two to four treaties. You can also tick them in the directory.' })); return; }
+      if (sel.length < 2) { cmp.replaceChildren(el('p', { class: 'empty', text: sel.length ? 'Choose one more ' + noun + ' to compare.' : RF ? 'Choose two to four reforms. You can also tick them in the summary.' : 'Choose two to four treaties. You can also tick them in the directory.' })); return; }
+      const wrap = (label, t) => el('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': label }, t);
+      if (RF) { cmp.replaceChildren(wrap('Comparison table', table('Recorded facts', ROWS, sel))); return; }
       const cats = window.NEXUS_PROVISIONS || [], prov = c => r => { const p = (r.provisions || []).find(p => p.category === c.id); return p ? el('span', {}, el('b', { text: p.article }), ' ', p.summary + ' ', el('a', { href: p.source, text: 'Source' }), el('span', { class: 'miss', text: ' Checked ' + day(p.checked_on) })) : miss('Not examined yet'); };
       cmp.replaceChildren(el('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': 'Comparison table' }, table('Recorded details', ROWS, sel)), el('details', { class: 'more', open: sel.some(r => (r.provisions || []).length) }, el('summary', { text: 'Provisions (' + cats.length + ' categories)' }), el('p', { text: '“Not examined yet” means that nobody has checked this provision here. It does not mean that the treaty lacks it.' }), el('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': 'Provisions table' }, table('Provisions', cats.map(c => [c.name, prov(c)]), sel))));
     }
     form.addEventListener('submit', e => e.preventDefault());
     add.addEventListener('change', () => { if (!add.value) return; ids.push(add.value); const n = by.get(add.value).short; run(); say(n + ' added'); });
-    $$('[data-cmp]').forEach(b => b.addEventListener('click', () => { const k = b.dataset.cmp; if (k === 'link') copy((document.body.dataset.site || location.origin + location.pathname.replace(/compare.*$/, '')) + 'compare.html?t=' + ids.join(','), b); else save(ids.map(i => by.get(i)), k, 'treaty-comparison'); }));
+    $$('[data-cmp]').forEach(b => b.addEventListener('click', () => { const k = b.dataset.cmp; if (k === 'link') copy((document.body.dataset.site || location.origin + location.pathname.replace(/(reforms\/)?compare.*$/, '')) + page + '?' + key + '=' + ids.join(','), b); else save(ids.map(i => by.get(i)), k, noun + '-comparison', RF && 'reforms'); }));
     run();
-  }, () => { cmp.textContent = 'The treaty file did not load. Please reload the page.'; });
+  }, () => { cmp.textContent = 'The file did not load. Please reload the page.'; });
 
   /* ---------- the diagram on the front page */
   const map = $('#map');
