@@ -1,6 +1,6 @@
 {
- "exported": "2026-12-25T17:49:49+00:00",
- "notice": "Incomplete directory. Read the check label on each entry.",
+ "exported": "2026-12-25T21:31:54+00:00",
+ "notice": "Incomplete directory. Empty means not recorded, not absent. Read the check label on each entry.",
  "treaties": [
   {
    "id": "BGD-IND-2009",
@@ -141,6 +141,7 @@
    "note": "Signed at Washington. Both dates are stated on the first page of the published treaty text, checked on 25 December 2026. One later State Department report gives 23 July 1989 for entry into force; the treaty publication gives 25 July 1989. A United States Government guide lists the treaty as in force. No official notice of termination was found on 25 December 2026.",
    "check": "checked",
    "added": "2026-12-25",
+   "checked_on": "2026-12-25",
    "assessed": false
   },
   {
@@ -174,6 +175,8 @@
    "note": "Signed at London. The termination agreement was signed at London on 16 September 2025 and entered into force on 1 January 2026. These dates are stated on page 1 of Treaty Series No. 18 (2026), checked on 25 December 2026. The termination agreement also ends the continuing protection of existing investments under Article 14(2) of the 1995 agreement.",
    "check": "checked",
    "added": "2026-12-25",
+   "checked_on": "2026-12-25",
+   "official_title_recorded": false,
    "assessed": false
   },
   {
@@ -240,6 +243,7 @@
    "note": "Signed in Bogotá. Entry into force is stated on page 1 of Treaty Series No. 24 (2014), Cm 8973, checked on 25 December 2026. Under Article XV, either party may end the agreement after ten years with twelve months’ notice. In March 2025 the UK Government said that it remains in force indefinitely unless terminated. No official notice of termination was found on 25 December 2026.",
    "check": "checked",
    "added": "2026-12-25",
+   "checked_on": "2026-12-25",
    "assessed": false
   },
   {
@@ -273,6 +277,8 @@
    "note": "Signed at London. The termination agreement was made by an exchange of notes at Zagreb on 9 and 10 December 2024 and entered into force on 17 March 2025. Paragraph 2 provides that Article 14 of the 1997 agreement has no legal effect after that date. In other United Kingdom agreements of the period, the article on duration and termination contains the twenty-year protection of existing investments. The text of Article 14 of this agreement has not been checked yet. Source: Treaty Series No. 20 (2026), pages 1, 3 and 4, checked on 25 December 2026.",
    "check": "checked",
    "added": "2026-12-25",
+   "checked_on": "2026-12-25",
+   "official_title_recorded": false,
    "assessed": false
   },
   {
@@ -306,6 +312,8 @@
    "note": "Made at Prague with the Czech and Slovak Federal Republic, with a protocol, and amended by an exchange of notes of 23 August and 24 October 1991. The termination agreement with the Czech Republic was made at Prague on 4 and 12 May 2021 and entered into force on 1 February 2025. These dates are stated on page 1 of Treaty Series No. 22 (2026), checked on 25 December 2026. Some secondary sources give 1 March 2025. The United Kingdom ended the agreement with Slovakia separately, in Treaty Series No. 8 (2023). Whether existing investments keep any protection has not been checked in the official text yet.",
    "check": "checked",
    "added": "2026-12-25",
+   "checked_on": "2026-12-25",
+   "official_title_recorded": false,
    "assessed": false
   },
   {
@@ -364,6 +372,7 @@
    "note": "In 2025 the Commission reported that ratification by all EU Member States was still needed. Short title used; add the official title from the treaty text.",
    "check": "official_source",
    "added": "2026-12-25",
+   "official_title_recorded": false,
    "assessed": false
   },
   {
@@ -397,6 +406,8 @@
    "note": "Signed at Vilnius. The termination agreement was made at Vilnius on 18 May and 1 July 2021 and entered into force on 12 March 2025. These dates are stated on page 1 of Treaty Series No. 5 (2026), checked on 25 December 2026. Whether existing investments keep any protection after termination has not been checked in the official text yet.",
    "check": "checked",
    "added": "2026-12-25",
+   "checked_on": "2026-12-25",
+   "official_title_recorded": false,
    "assessed": false
   },
   {
@@ -426,6 +437,7 @@
    "note": "The published exchange of notes ends the continuing legal effects of Article 13. Dates of signature and termination have not been checked.",
    "check": "needs_checking",
    "added": "2026-12-25",
+   "official_title_recorded": false,
    "assessed": false
   },
   {
@@ -459,6 +471,8 @@
    "note": "Signed at Ljubljana. The termination agreement was made at Ljubljana on 31 March and 1 April 2021 and entered into force on 25 March 2025. These dates are stated on page 1 of Treaty Series No. 9 (2026), checked on 25 December 2026. The termination agreement also ends the continuing protection of investments made while the 1996 agreement was in force.",
    "check": "checked",
    "added": "2026-12-25",
+   "checked_on": "2026-12-25",
+   "official_title_recorded": false,
    "assessed": false
   }
  ]
