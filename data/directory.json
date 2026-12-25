@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-25T16:34:59+00:00",
+ "exported": "2026-12-25T17:49:49+00:00",
  "notice": "Incomplete directory. Read the check label on each entry.",
  "treaties": [
   {
@@ -132,10 +132,14 @@
     {
      "label": "United States Department of State treaty text (archived copy)",
      "url": "https://webarchive.library.unt.edu/web/20130214141824/http://www.state.gov/documents/organization/43480.pdf"
+    },
+    {
+     "label": "United States International Trade Administration, list of treaties",
+     "url": "https://www.trade.gov/trade-guide-bilateral-investment-treaties"
     }
    ],
-   "note": "Dates are stated in the published treaty document. Any change since then has not been checked.",
-   "check": "official_source",
+   "note": "Signed at Washington. Both dates are stated on the first page of the published treaty text, checked on 25 December 2026. One later State Department report gives 23 July 1989 for entry into force; the treaty publication gives 25 July 1989. A United States Government guide lists the treaty as in force. No official notice of termination was found on 25 December 2026.",
+   "check": "checked",
    "added": "2026-12-25",
    "assessed": false
   },
@@ -155,16 +159,20 @@
    "treaty_type": "Bilateral investment treaty",
    "signed": "1995-12-11",
    "in_force": null,
-   "terminated": null,
-   "status": "Termination agreement published",
+   "terminated": "2026-01-01",
+   "status": "Terminated",
    "sources": [
+    {
+     "label": "GOV.UK, Treaty Series No. 18 (2026)",
+     "url": "https://www.gov.uk/government/publications/ukbulgaria-agreement-on-termination-of-agreement-for-the-promotion-and-reciprocal-protection-of-investments-done-at-london-on-11-december-1995-ts-no18"
+    },
     {
      "label": "GOV.UK, CS Bulgaria No.1/2025",
      "url": "https://www.gov.uk/government/publications/ukbulgaria-agreement-on-termination-of-agreement-for-the-promotion-and-reciprocal-protection-of-investments-done-at-london-on-11-december-1995-cs"
     }
    ],
-   "note": "The entry is based on the title of the termination agreement. The date on which termination took effect, and any continuing protection, have not been checked.",
-   "check": "official_source",
+   "note": "Signed at London. The termination agreement was signed at London on 16 September 2025 and entered into force on 1 January 2026. These dates are stated on page 1 of Treaty Series No. 18 (2026), checked on 25 December 2026. The termination agreement also ends the continuing protection of existing investments under Article 14(2) of the 1995 agreement.",
+   "check": "checked",
    "added": "2026-12-25",
    "assessed": false
   },
@@ -223,10 +231,14 @@
     {
      "label": "UK Government, Treaty Series No. 24 (2014)",
      "url": "https://www.gov.uk/government/publications/ts-ukcolombia-bilateral-agreement-for-the-promotion-and-protection-of-investments"
+    },
+    {
+     "label": "UK Parliament, written answer HL5467 (18 March 2025)",
+     "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-04/HL5467/"
     }
    ],
-   "note": "Entry into force is stated in Treaty Series No. 24 (2014). Any change since then has not been checked.",
-   "check": "official_source",
+   "note": "Signed in Bogotá. Entry into force is stated on page 1 of Treaty Series No. 24 (2014), Cm 8973, checked on 25 December 2026. Under Article XV, either party may end the agreement after ten years with twelve months’ notice. In March 2025 the UK Government said that it remains in force indefinitely unless terminated. No official notice of termination was found on 25 December 2026.",
+   "check": "checked",
    "added": "2026-12-25",
    "assessed": false
   },
@@ -246,16 +258,20 @@
    "treaty_type": "Bilateral investment treaty",
    "signed": "1997-03-11",
    "in_force": null,
-   "terminated": null,
-   "status": "Termination agreement published",
+   "terminated": "2025-03-17",
+   "status": "Terminated",
    "sources": [
+    {
+     "label": "GOV.UK, Treaty Series No. 20 (2026)",
+     "url": "https://www.gov.uk/government/publications/ukcroatia-agreement-on-termination-of-the-agreement-for-the-promotion-and-protection-of-investments-done-at-london-on-11-march-1997-ts-no202026"
+    },
     {
      "label": "GOV.UK, CS Croatia No.1/2024",
      "url": "https://www.gov.uk/government/publications/ukcroatia-agreement-on-termination-of-the-agreement-for-the-promotion-and-protection-of-investments-done-at-london-on-11-march-1997-cs-croatia-no"
     }
    ],
-   "note": "The entry is based on the title of the termination agreement. The date on which termination took effect, and any continuing protection, have not been checked.",
-   "check": "official_source",
+   "note": "Signed at London. The termination agreement was made by an exchange of notes at Zagreb on 9 and 10 December 2024 and entered into force on 17 March 2025. Paragraph 2 provides that Article 14 of the 1997 agreement has no legal effect after that date. In other United Kingdom agreements of the period, the article on duration and termination contains the twenty-year protection of existing investments. The text of Article 14 of this agreement has not been checked yet. Source: Treaty Series No. 20 (2026), pages 1, 3 and 4, checked on 25 December 2026.",
+   "check": "checked",
    "added": "2026-12-25",
    "assessed": false
   },
@@ -273,18 +289,22 @@
     }
    ],
    "treaty_type": "Bilateral investment treaty",
-   "signed": null,
+   "signed": "1990-07-10",
    "in_force": null,
-   "terminated": null,
-   "status": "Termination agreement published",
+   "terminated": "2025-02-01",
+   "status": "Terminated",
    "sources": [
+    {
+     "label": "GOV.UK, Treaty Series No. 22 (2026)",
+     "url": "https://www.gov.uk/government/publications/ukczech-republic-agreement-on-termination-of-the-agreement-between-the-uk-and-czech-and-slovak-federal-republic-for-the-promotion-and-protection-of-in"
+    },
     {
      "label": "GOV.UK, CS Czech Republic No.1/2024",
      "url": "https://www.gov.uk/government/publications/ukczech-republic-agreement-on-termination-of-the-agreement-between-the-uk-and-the-czech-and-slovak-federal-republic-for-the-promotion-and-protection-o"
     }
    ],
-   "note": "The entry is based on the title of the termination agreement. The date on which termination took effect, and any continuing protection, have not been checked. The termination agreement concerns the Czech Republic. The position of Slovakia has not been checked.",
-   "check": "needs_checking",
+   "note": "Made at Prague with the Czech and Slovak Federal Republic, with a protocol, and amended by an exchange of notes of 23 August and 24 October 1991. The termination agreement with the Czech Republic was made at Prague on 4 and 12 May 2021 and entered into force on 1 February 2025. These dates are stated on page 1 of Treaty Series No. 22 (2026), checked on 25 December 2026. Some secondary sources give 1 March 2025. The United Kingdom ended the agreement with Slovakia separately, in Treaty Series No. 8 (2023). Whether existing investments keep any protection has not been checked in the official text yet.",
+   "check": "checked",
    "added": "2026-12-25",
    "assessed": false
   },
@@ -360,18 +380,22 @@
     }
    ],
    "treaty_type": "Bilateral investment treaty",
-   "signed": "1993",
+   "signed": "1993-05-17",
    "in_force": null,
-   "terminated": null,
-   "status": "Termination agreement published",
+   "terminated": "2025-03-12",
+   "status": "Terminated",
    "sources": [
+    {
+     "label": "GOV.UK, Treaty Series No. 5 (2026)",
+     "url": "https://www.gov.uk/government/publications/uklithuania-agreement-on-termination-of-the-agreement-for-the-promotion-and-protection-of-investments-done-at-vilnius-on-17-may-1993-ts-no52026"
+    },
     {
      "label": "GOV.UK, CS Lithuania No.1/2024",
      "url": "https://www.gov.uk/government/publications/uklithuania-agreement-on-termination-of-the-agreement-between-the-uk-and-the-republic-of-lithuania-for-the-promotion-and-protection-of-investments"
     }
    ],
-   "note": "The entry is based on the title of the termination agreement. The date on which termination took effect, and any continuing protection, have not been checked.",
-   "check": "official_source",
+   "note": "Signed at Vilnius. The termination agreement was made at Vilnius on 18 May and 1 July 2021 and entered into force on 12 March 2025. These dates are stated on page 1 of Treaty Series No. 5 (2026), checked on 25 December 2026. Whether existing investments keep any protection after termination has not been checked in the official text yet.",
+   "check": "checked",
    "added": "2026-12-25",
    "assessed": false
   },
@@ -420,16 +444,20 @@
    "treaty_type": "Bilateral investment treaty",
    "signed": "1996-07-03",
    "in_force": null,
-   "terminated": null,
-   "status": "Termination agreement published",
+   "terminated": "2025-03-25",
+   "status": "Terminated",
    "sources": [
+    {
+     "label": "GOV.UK, Treaty Series No. 9 (2026)",
+     "url": "https://www.gov.uk/government/publications/ukslovenia-agreement-on-termination-of-the-agreement-for-the-promotion-and-protection-of-investments-done-at-ljubljana-on-3-july-1996-ts-no92026"
+    },
     {
      "label": "GOV.UK, CS Slovenia No.1/2025",
      "url": "https://www.gov.uk/government/publications/ukslovenia-agreement-on-termination-of-the-agreement-for-the-promotion-and-protection-of-investments-done-at-ljubljana-on-3-july-1996-cs-slovenia"
     }
    ],
-   "note": "The entry is based on the title of the termination agreement. The date on which termination took effect, and any continuing protection, have not been checked.",
-   "check": "official_source",
+   "note": "Signed at Ljubljana. The termination agreement was made at Ljubljana on 31 March and 1 April 2021 and entered into force on 25 March 2025. These dates are stated on page 1 of Treaty Series No. 9 (2026), checked on 25 December 2026. The termination agreement also ends the continuing protection of investments made while the 1996 agreement was in force.",
+   "check": "checked",
    "added": "2026-12-25",
    "assessed": false
   }
