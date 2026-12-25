@@ -38,3 +38,4 @@ footer{border-top:1px solid var(--line);font-size:15px}[hidden]{display:none!imp
 .ex{background:var(--soft)}.chips{display:flex;flex-wrap:wrap;gap:10px}.chips a{background:var(--bg);border:1px solid var(--line);color:var(--ink);text-decoration:none;padding:9px 14px;font-size:16px}.chips a:hover{border-color:var(--wt);color:var(--wt)}
 button.main,.btn.main{background:var(--wine);border-color:var(--wine);color:#fff}
 .sh{min-height:46px}.map text{paint-order:stroke;stroke:var(--wine);stroke-width:6px;stroke-linejoin:round}@media(max-width:600px){.map text:not(.h){display:none}.map text.h{font-size:30px}}
+.brand{display:inline-flex;align-items:center;justify-content:center;gap:.3em}.lg{width:.95em;height:.95em;flex:none;color:var(--wt)}
