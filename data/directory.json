@@ -1,0 +1,437 @@
+{
+ "exported": "2026-12-25T14:59:28+00:00",
+ "notice": "Incomplete directory. Read the check label on each entry.",
+ "treaties": [
+  {
+   "id": "BGD-IND-2009",
+   "title": "Agreement between the Government of the Republic of India and the Government of the People’s Republic of Bangladesh for the Promotion and Protection of Investments",
+   "parties": [
+    {
+     "name": "Bangladesh",
+     "region": "Southern Asia"
+    },
+    {
+     "name": "India",
+     "region": "Southern Asia"
+    }
+   ],
+   "treaty_type": "Bilateral investment treaty",
+   "signed": "2009-02-09",
+   "in_force": "2011-07-07",
+   "terminated": null,
+   "status": "In force",
+   "sources": [
+    {
+     "label": "EDIT transcription, treaty and notes",
+     "url": "https://edit.wti.org/document/show/4b2281ad-ee39-437e-994b-22a9eda3daf9"
+    },
+    {
+     "label": "Joint Interpretative Notes, via UNCTAD",
+     "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaty-files/5725/download"
+    },
+    {
+     "label": "UNCTAD status list",
+     "url": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/16/bangladesh"
+    }
+   ],
+   "note": "UNCTAD lists the treaty as in force. India has ended many of its older treaties, and Article 15 allows notice after ten years, so current status must be confirmed with either government.",
+   "check": "needs_checking",
+   "assessed": false
+  },
+  {
+   "id": "BGD-TUR-2012",
+   "title": "Agreement between the Government of the Republic of Turkey and the Government of the People’s Republic of Bangladesh concerning the Reciprocal Promotion and Protection of Investments",
+   "parties": [
+    {
+     "name": "Bangladesh",
+     "region": "Southern Asia"
+    },
+    {
+     "name": "Türkiye",
+     "region": "Western Asia"
+    }
+   ],
+   "treaty_type": "Bilateral investment treaty",
+   "signed": "2012-04-12",
+   "in_force": "2019-05-20",
+   "terminated": null,
+   "status": "In force",
+   "sources": [
+    {
+     "label": "italaw transcription",
+     "url": "https://www.italaw.com/treaty-texts/read/bangladesh-turkey-bit-2012_en.html"
+    },
+    {
+     "label": "UN Treaty Series, No. 56047",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/No%20Volume/56047/Part/I-56047-080000028056a014.pdf"
+    },
+    {
+     "label": "UNCTAD status list",
+     "url": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/16/bangladesh"
+    }
+   ],
+   "note": "Dates match the UN Treaty Series cover page and the UNCTAD list. The treaty replaced the 1987 treaty between the same states.",
+   "check": "needs_checking",
+   "assessed": false
+  },
+  {
+   "id": "BGD-GBR-1980",
+   "title": "Agreement between the Government of the United Kingdom of Great Britain and Northern Ireland and the Government of the People’s Republic of Bangladesh for the Promotion and Protection of Investments",
+   "parties": [
+    {
+     "name": "Bangladesh",
+     "region": "Southern Asia"
+    },
+    {
+     "name": "United Kingdom",
+     "region": "Northern Europe"
+    }
+   ],
+   "treaty_type": "Bilateral investment treaty",
+   "signed": "1980-06-19",
+   "in_force": "1980-06-19",
+   "terminated": null,
+   "status": "In force",
+   "sources": [
+    {
+     "label": "EDIT transcription",
+     "url": "https://edit.wti.org/document/show/3ea6a211-1450-4e0a-9e42-d5c1a71da1a5"
+    },
+    {
+     "label": "UK Treaty Series scan, via UNCTAD",
+     "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaty-files/277/download"
+    },
+    {
+     "label": "UNCTAD status list",
+     "url": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/16/bangladesh"
+    }
+   ],
+   "note": "Status and dates match the UNCTAD list. Entry into force on signature is stated in Article 12. The depositary record has not been checked.",
+   "check": "needs_checking",
+   "assessed": false
+  },
+  {
+   "id": "BGD-USA-1986",
+   "title": "Treaty between the United States of America and the People’s Republic of Bangladesh Concerning the Reciprocal Encouragement and Protection of Investment",
+   "parties": [
+    {
+     "name": "Bangladesh",
+     "region": "Southern Asia"
+    },
+    {
+     "name": "United States",
+     "region": "Americas"
+    }
+   ],
+   "treaty_type": "Bilateral investment treaty",
+   "signed": "1986-03-12",
+   "in_force": "1989-07-25",
+   "terminated": null,
+   "status": "In force",
+   "sources": [
+    {
+     "label": "United States Department of State treaty text (archived copy)",
+     "url": "https://webarchive.library.unt.edu/web/20130214141824/http://www.state.gov/documents/organization/43480.pdf"
+    }
+   ],
+   "note": "Dates are stated in the published treaty document. Any change since then has not been checked.",
+   "check": "official_source",
+   "added": "2026-12-25",
+   "assessed": false
+  },
+  {
+   "id": "BGR-GBR-1995",
+   "title": "UK–Bulgaria Agreement for the Promotion and Reciprocal Protection of Investments",
+   "parties": [
+    {
+     "name": "Bulgaria",
+     "region": "Eastern Europe"
+    },
+    {
+     "name": "United Kingdom",
+     "region": "Northern Europe"
+    }
+   ],
+   "treaty_type": "Bilateral investment treaty",
+   "signed": "1995-12-11",
+   "in_force": null,
+   "terminated": null,
+   "status": "Termination agreement published",
+   "sources": [
+    {
+     "label": "GOV.UK, CS Bulgaria No.1/2025",
+     "url": "https://www.gov.uk/government/publications/ukbulgaria-agreement-on-termination-of-agreement-for-the-promotion-and-reciprocal-protection-of-investments-done-at-london-on-11-december-1995-cs"
+    }
+   ],
+   "note": "The entry is based on the title of the termination agreement. The date on which termination took effect, and any continuing protection, have not been checked.",
+   "check": "official_source",
+   "added": "2026-12-25",
+   "assessed": false
+  },
+  {
+   "id": "CAN-EU-2016",
+   "title": "Comprehensive Economic and Trade Agreement between Canada, of the one part, and the European Union and its Member States, of the other part",
+   "parties": [
+    {
+     "name": "Canada",
+     "region": "Americas"
+    },
+    {
+     "name": "European Union",
+     "region": "European Union"
+    }
+   ],
+   "treaty_type": "Trade agreement with investment chapter",
+   "signed": "2016-10-30",
+   "in_force": null,
+   "terminated": null,
+   "status": "Provisionally applied in part",
+   "sources": [
+    {
+     "label": "Council Decision (EU) 2017/38 on provisional application",
+     "url": "https://eur-lex.europa.eu/eli/dec/2017/38/oj"
+    },
+    {
+     "label": "Canada Gazette, SI/2017-47",
+     "url": "https://gazette.gc.ca/rp-pr/p2/2017/2017-09-07-x1/html/si-tr47-eng.html"
+    }
+   ],
+   "note": "Provisionally applied from 21 September 2017. The Council Decision lists the investment provisions covered. The investment court provisions are excluded.",
+   "check": "official_source",
+   "added": "2026-12-25",
+   "assessed": false
+  },
+  {
+   "id": "COL-GBR-2010",
+   "title": "Bilateral Agreement for the Promotion and Protection of Investments between the Government of the United Kingdom of Great Britain and Northern Ireland and Republic of Colombia",
+   "parties": [
+    {
+     "name": "Colombia",
+     "region": "Americas"
+    },
+    {
+     "name": "United Kingdom",
+     "region": "Northern Europe"
+    }
+   ],
+   "treaty_type": "Bilateral investment treaty",
+   "signed": "2010-03-17",
+   "in_force": "2014-10-10",
+   "terminated": null,
+   "status": "In force",
+   "sources": [
+    {
+     "label": "UK Government, Treaty Series No. 24 (2014)",
+     "url": "https://www.gov.uk/government/publications/ts-ukcolombia-bilateral-agreement-for-the-promotion-and-protection-of-investments"
+    }
+   ],
+   "note": "Entry into force is stated in Treaty Series No. 24 (2014). Any change since then has not been checked.",
+   "check": "official_source",
+   "added": "2026-12-25",
+   "assessed": false
+  },
+  {
+   "id": "GBR-HRV-1997",
+   "title": "UK–Croatia Agreement for the Promotion and Protection of Investments",
+   "parties": [
+    {
+     "name": "Croatia",
+     "region": "Southern Europe"
+    },
+    {
+     "name": "United Kingdom",
+     "region": "Northern Europe"
+    }
+   ],
+   "treaty_type": "Bilateral investment treaty",
+   "signed": "1997-03-11",
+   "in_force": null,
+   "terminated": null,
+   "status": "Termination agreement published",
+   "sources": [
+    {
+     "label": "GOV.UK, CS Croatia No.1/2024",
+     "url": "https://www.gov.uk/government/publications/ukcroatia-agreement-on-termination-of-the-agreement-for-the-promotion-and-protection-of-investments-done-at-london-on-11-march-1997-cs-croatia-no"
+    }
+   ],
+   "note": "The entry is based on the title of the termination agreement. The date on which termination took effect, and any continuing protection, have not been checked.",
+   "check": "official_source",
+   "added": "2026-12-25",
+   "assessed": false
+  },
+  {
+   "id": "CSK-GBR",
+   "title": "UK–Czech and Slovak Federal Republic Agreement for the Promotion and Protection of Investments",
+   "parties": [
+    {
+     "name": "Czech Republic",
+     "region": "Eastern Europe"
+    },
+    {
+     "name": "United Kingdom",
+     "region": "Northern Europe"
+    }
+   ],
+   "treaty_type": "Bilateral investment treaty",
+   "signed": null,
+   "in_force": null,
+   "terminated": null,
+   "status": "Termination agreement published",
+   "sources": [
+    {
+     "label": "GOV.UK, CS Czech Republic No.1/2024",
+     "url": "https://www.gov.uk/government/publications/ukczech-republic-agreement-on-termination-of-the-agreement-between-the-uk-and-the-czech-and-slovak-federal-republic-for-the-promotion-and-protection-o"
+    }
+   ],
+   "note": "The entry is based on the title of the termination agreement. The date on which termination took effect, and any continuing protection, have not been checked. The termination agreement concerns the Czech Republic. The position of Slovakia has not been checked.",
+   "check": "needs_checking",
+   "added": "2026-12-25",
+   "assessed": false
+  },
+  {
+   "id": "EU-SGP-2018",
+   "title": "Investment Protection Agreement between the European Union and its Member States, of the one part, and the Republic of Singapore, of the other part",
+   "parties": [
+    {
+     "name": "European Union",
+     "region": "European Union"
+    },
+    {
+     "name": "Singapore",
+     "region": "South-eastern Asia"
+    }
+   ],
+   "treaty_type": "Investment protection agreement",
+   "signed": "2018-10-19",
+   "in_force": null,
+   "terminated": null,
+   "status": "Signed, not in force",
+   "sources": [
+    {
+     "label": "European Commission trade policy page",
+     "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/singapore_it"
+    }
+   ],
+   "note": "The Commission page lists the agreement as being adopted or ratified. Some databases give 15 October 2018, the date of the Council decision on signing.",
+   "check": "official_source",
+   "added": "2026-12-25",
+   "assessed": false
+  },
+  {
+   "id": "EU-VNM-2019",
+   "title": "EU–Viet Nam Investment Protection Agreement",
+   "parties": [
+    {
+     "name": "European Union",
+     "region": "European Union"
+    },
+    {
+     "name": "Viet Nam",
+     "region": "South-eastern Asia"
+    }
+   ],
+   "treaty_type": "Investment protection agreement",
+   "signed": "2019-06-30",
+   "in_force": null,
+   "terminated": null,
+   "status": "Signed, not in force",
+   "sources": [
+    {
+     "label": "European Commission, SWD(2025) 940 final",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A52025SC0940"
+    }
+   ],
+   "note": "In 2025 the Commission reported that ratification by all EU Member States was still needed. Short title used; add the official title from the treaty text.",
+   "check": "official_source",
+   "added": "2026-12-25",
+   "assessed": false
+  },
+  {
+   "id": "GBR-LTU-1993",
+   "title": "UK–Lithuania Agreement for the Promotion and Protection of Investments",
+   "parties": [
+    {
+     "name": "Lithuania",
+     "region": "Northern Europe"
+    },
+    {
+     "name": "United Kingdom",
+     "region": "Northern Europe"
+    }
+   ],
+   "treaty_type": "Bilateral investment treaty",
+   "signed": "1993",
+   "in_force": null,
+   "terminated": null,
+   "status": "Termination agreement published",
+   "sources": [
+    {
+     "label": "GOV.UK, CS Lithuania No.1/2024",
+     "url": "https://www.gov.uk/government/publications/uklithuania-agreement-on-termination-of-the-agreement-between-the-uk-and-the-republic-of-lithuania-for-the-promotion-and-protection-of-investments"
+    }
+   ],
+   "note": "The entry is based on the title of the termination agreement. The date on which termination took effect, and any continuing protection, have not been checked.",
+   "check": "official_source",
+   "added": "2026-12-25",
+   "assessed": false
+  },
+  {
+   "id": "GBR-POL",
+   "title": "UK–Poland Agreement for the Promotion and Reciprocal Protection of Investments",
+   "parties": [
+    {
+     "name": "Poland",
+     "region": "Eastern Europe"
+    },
+    {
+     "name": "United Kingdom",
+     "region": "Northern Europe"
+    }
+   ],
+   "treaty_type": "Bilateral investment treaty",
+   "signed": null,
+   "in_force": null,
+   "terminated": null,
+   "status": "Continuing effects ended by exchange of notes",
+   "sources": [
+    {
+     "label": "GOV.UK, CS Poland No.1/2025",
+     "url": "https://www.gov.uk/government/publications/ukpoland-exchange-of-notes-on-termination-of-continuing-legal-effects-of-article-13-of-the-agreement-for-the-promotion-and-reciprocal-protection-of"
+    }
+   ],
+   "note": "The published exchange of notes ends the continuing legal effects of Article 13. Dates of signature and termination have not been checked.",
+   "check": "needs_checking",
+   "added": "2026-12-25",
+   "assessed": false
+  },
+  {
+   "id": "GBR-SVN-1996",
+   "title": "UK–Slovenia Agreement for the Promotion and Protection of Investments",
+   "parties": [
+    {
+     "name": "Slovenia",
+     "region": "Southern Europe"
+    },
+    {
+     "name": "United Kingdom",
+     "region": "Northern Europe"
+    }
+   ],
+   "treaty_type": "Bilateral investment treaty",
+   "signed": "1996-07-03",
+   "in_force": null,
+   "terminated": null,
+   "status": "Termination agreement published",
+   "sources": [
+    {
+     "label": "GOV.UK, CS Slovenia No.1/2025",
+     "url": "https://www.gov.uk/government/publications/ukslovenia-agreement-on-termination-of-the-agreement-for-the-promotion-and-protection-of-investments-done-at-ljubljana-on-3-july-1996-cs-slovenia"
+    }
+   ],
+   "note": "The entry is based on the title of the termination agreement. The date on which termination took effect, and any continuing protection, have not been checked.",
+   "check": "official_source",
+   "added": "2026-12-25",
+   "assessed": false
+  }
+ ]
+}
