@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-26T23:23:10+00:00",
+ "exported": "2026-12-26T23:26:06+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -137,7 +137,7 @@
      "url": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/16/bangladesh"
     }
    ],
-   "note": "Status and dates match the UNCTAD list. Entry into force on signature is stated in Article 12. The depositary record has not been checked.",
+   "note": "Status and dates match the UNCTAD list. Entry into force on signature is stated in Article 12.",
    "check": "needs_checking",
    "assessed": false,
    "series": "1212 UNTS 97",
