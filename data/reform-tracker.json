@@ -372,22 +372,27 @@
     "United Nations General Assembly"
    ],
    "status": "Adopted and available for voluntary use",
-   "about": "Procedural provisions for international investment disputes, adopted as a separate text that can stand alone.",
-   "how": "Disputing parties can agree to use them in a case. Treaty parties can refer to them in a treaty.",
+   "about": "Procedural provisions for the resolution of international investment disputes. There are twelve: consultation with the disputing parties; evidence; bifurcation; interim measures; manifest lack of legal merit; security for costs; suspension of the proceeding; termination of the proceeding; period of time for making the award; allocation of costs; consolidation and coordination of arbitrations; and third-party funding (A/81/17, annex II, pp 67–73).",
+   "how": "The Commission agreed that they should be adopted as a standalone set of provisions, for use by disputing parties and treaty parties. Treaty parties can incorporate them by reference (A/81/17, para 116, p 21). A preparatory note by the secretariat gives an investment contract as one example of how disputing parties could agree to use them, to the extent that the chosen arbitration rules permit it and are compatible (A/CN.9/1246, para 51, p 19). That example is not a separately adopted rule.",
    "legal": {
     "negotiation": "Text completed.",
-    "adoption": "Adopted by the Commission on 2 July 2026. The General Assembly adopted a resolution on them on 16 December 2026.",
-    "applicability": "They do not apply automatically. A treaty, a law, a contract or the disputing parties must choose them.",
-    "operational": "The text can be used now. No example of its use was looked for in this review."
+    "adoption": "Adopted by the Commission by consensus on 2 July 2026, at its 1266th meeting. The Commission also recommended their use by States, investors, other disputing parties, administering institutions and other relevant stakeholders (A/81/17, para 122, pp 22–23). This is a recommendation. It does not make the provisions apply automatically to every investment dispute. The General Assembly adopted resolution 81/164 about them on 16 December 2026 (A/C.6/81/INF/3/Rev.1, pp 1–2).",
+    "applicability": "They do not apply automatically. It was generally felt that they could apply to arbitration under different types of procedural rules, if the parties agree. It was also suggested that their relationship with other procedural rules, including which would prevail, needs clarification (A/81/17, para 67, p 14). The Commission recommends that Governments and other relevant stakeholders refer to them, as appropriate, when negotiating international investment instruments and enacting legislation on foreign investment (para 122, p 23).",
+    "operational": "The adopted text is available for use. This review did not look for examples of its use."
    },
    "unconfirmed": [
     "The final text of General Assembly resolution 81/164. It has not been opened in this review.",
-    "Which earlier draft provisions became which Supplementary Provision."
+    "The outcome of the eighty-fourth session of Working Group II, 14–18 December 2026. The four draft report documents are password protected and were not read, and the final report has not been found.",
+    "Whether the substantive wording of the April draft changed in other places. Only the numbering and titles have been compared."
    ],
    "versions": [
     [
      "A-81-17",
      "Annex II. Adopted text."
+    ],
+    [
+     "CN9-1246",
+     "Earlier draft with eleven provisions (p 1). The Commission added a new Provision I on consultation with the disputing parties and renumbered the others (A/81/17, para 70, p 15). Draft provisions I to XI became Provisions II to XII. For example, evidence moved from I to II. The Commission also changed some of the wording (for example paras 70, 73, 75 and 76, pp 15–16). This comparison is limited to numbering and titles and does not establish that the substantive wording remained unchanged."
     ]
    ],
    "related": [
@@ -398,14 +403,20 @@
     "IISD-2026-09"
    ],
    "info": [
+    "WG2-PAGE",
     "UNISL407"
    ],
    "check": "needs_checking",
-   "updated": "2026-12-25",
+   "stand": "The final text has been adopted and is available for voluntary use. It does not apply automatically to every investment dispute.",
+   "compared": "The numbering and titles of the April 2026 draft (A/CN.9/1246) and the adopted text (A/81/17, annex II) have been compared. The result is under Document versions. A full comparison of the substantive wording remains outstanding.",
+   "compared_short": "numbering and titles only, verified by the founder. The substantive wording has not been compared",
+   "reviewed": "2026-12-26",
+   "ai_checked_on": "2026-12-26",
+   "updated": "2026-12-26",
    "status_id": "adopted_use",
    "verification_status": "Needs checking",
    "latest_event": "ga-dec-2026-sp",
-   "next_event": null
+   "next_event": "sp-implementation"
   },
   {
    "id": "code-judges",
@@ -912,7 +923,9 @@
    },
    "source": "A-72-17",
    "pin": "para 264, pp 46–47",
-   "check": "needs_checking",
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
    "ai_checked_on": "2026-12-26"
   },
   {
@@ -1181,7 +1194,9 @@
    "text": "Informal meeting. No decision was taken at the informal meetings.",
    "source": "A-81-17",
    "pin": "para 25, footnote 4, p 7. For the sentence on decisions see A/C.6/81/L.6, p 2 (draft)",
-   "check": "needs_checking",
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
    "ai_checked_on": "2026-12-26"
   },
   {
@@ -1199,7 +1214,9 @@
    "text": "Informal meeting. No decision was taken at the informal meetings.",
    "source": "A-81-17",
    "pin": "para 25, footnote 4, p 7. For the sentence on decisions see A/C.6/81/L.6, p 2 (draft)",
-   "check": "needs_checking",
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
    "ai_checked_on": "2026-12-26"
   },
   {
@@ -1217,7 +1234,9 @@
    "text": "Informal meeting. No decision was taken at the informal meetings.",
    "source": "A-81-17",
    "pin": "para 25, footnote 4, p 7. For the sentence on decisions see A/C.6/81/L.6, p 2 (draft)",
-   "check": "needs_checking",
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
    "ai_checked_on": "2026-12-26"
   },
   {
@@ -1369,7 +1388,9 @@
    "text": "The decision was taken at the 1266th meeting. This is approval by the Commission, not the adoption of the Statute by the General Assembly.",
    "source": "A-81-17",
    "pin": "para 62, pp 12–13",
-   "check": "needs_checking",
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
    "ai_checked_on": "2026-12-26"
   },
   {
@@ -1387,7 +1408,10 @@
    "text": "The Commission adopted them at its 1266th meeting. The text is in annex II of the report.",
    "source": "A-81-17",
    "pin": "para 122, pp 22–23, and annex II",
-   "check": "needs_checking"
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
+   "ai_checked_on": "2026-12-26"
   },
   {
    "id": "inter10",
@@ -1426,6 +1450,22 @@
    "check": "needs_checking"
   },
   {
+   "id": "sp-wp246",
+   "date": "2026-10-06",
+   "state": "done",
+   "title": "Secretariat note on the UNCITRAL Arbitration Rules and the Supplementary Provisions issued",
+   "type": "Document issued",
+   "institution": "UNCITRAL secretariat, for Working Group II",
+   "reforms": [
+    "supplementary-provisions"
+   ],
+   "text": "The note was prepared to help Working Group II in its review. It sets out different means of incorporating the provisions into the UNCITRAL Arbitration Rules and questions that the Working Group may wish to consider. It does not record any decision.",
+   "source": "WG2-WP246",
+   "pin": "p 1, paras 1–3, p 2, and para 73, p 16",
+   "check": "needs_checking",
+   "ai_checked_on": "2026-12-26"
+  },
+  {
    "id": "sp-draftres",
    "date": "2026-11-12",
    "state": "done",
@@ -1435,10 +1475,13 @@
    "reforms": [
     "supplementary-provisions"
    ],
-   "text": "The draft recommends their use and asks for their publication in the six official languages.",
+   "text": "The draft expresses appreciation to the Commission for adopting the provisions, recommends their use, and asks the Secretary-General to publish them in the six official languages.",
    "source": "C6-81-L7",
-   "pin": "operative paras 1–4, p 2",
-   "check": "needs_checking"
+   "pin": "p 1, and operative paras 1–4, p 2",
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
+   "ai_checked_on": "2026-12-26"
   },
   {
    "id": "ac-draftres",
@@ -1453,7 +1496,9 @@
    "text": "The Statute is annexed to the draft. The draft asks the Secretary-General to act as interim secretariat.",
    "source": "C6-81-L6",
    "pin": "operative paras 2, 5 and 8, pp 2–3",
-   "check": "needs_checking",
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
    "ai_checked_on": "2026-12-26"
   },
   {
@@ -1514,7 +1559,9 @@
    "text": "The draft resolution was adopted without a vote at the 42nd meeting. This step recommended the text to the General Assembly. It was not the final adoption of the Statute.",
    "source": "C6-81-INF3",
    "pin": "p 1. For the recommendation see A/81/501, para 9, p 3",
-   "check": "needs_checking",
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
    "ai_checked_on": "2026-12-26"
   },
   {
@@ -1530,8 +1577,49 @@
    "text": "Resolution 81/163, adopted at the 53rd meeting. Adoption does not itself bring the Statute into force. Commencement of the Centre’s services has not yet been confirmed.",
    "source": "C6-81-INF3",
    "pin": "p 1",
-   "check": "needs_checking",
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
    "ai_checked_on": "2026-12-26"
+  },
+  {
+   "id": "sp-committee",
+   "date": "2026-11-20",
+   "state": "done",
+   "title": "Sixth Committee adopts the draft resolution on the Supplementary Provisions",
+   "type": "Committee decision",
+   "institution": "United Nations General Assembly, Sixth Committee",
+   "reforms": [
+    "supplementary-provisions"
+   ],
+   "text": "The Sixth Committee adopted the draft resolution without a vote at its 42nd meeting.",
+   "source": "C6-81-INF3",
+   "pin": "p 2",
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
+   "ai_checked_on": "2026-12-26"
+  },
+  {
+   "id": "sp-wg2-84",
+   "date": "2026-12-14",
+   "end": "2026-12-18",
+   "state": "past",
+   "title": "Working Group II session scheduled to review the UNCITRAL Arbitration Rules and the Supplementary Provisions",
+   "type": "Working Group session",
+   "institution": "UNCITRAL Working Group II (Dispute Settlement)",
+   "session": "Eighty-fourth session",
+   "place": "Vienna",
+   "reforms": [
+    "supplementary-provisions"
+   ],
+   "text": "What is confirmed: the session was scheduled for 14–16 and 18 December 2026, and this review was on its provisional agenda. What is not verified: what was discussed, agreed or decided. UNCITRAL lists a draft report in four documents (CRP.1 and Add.1 to Add.3). They are password protected and were not read. The final report has not been found.",
+   "source": "WG2-WP245",
+   "pin": "p 1, agenda item 4, and paras 2–3",
+   "check": "needs_checking",
+   "ai_checked_on": "2026-12-26",
+   "source2": "WG2-PAGE",
+   "pin2": "84th session, draft report of Working Group II"
   },
   {
    "id": "ga-dec-2026-sp",
@@ -1543,10 +1631,13 @@
    "reforms": [
     "supplementary-provisions"
    ],
-   "text": "Resolution 81/164, adopted at the 53rd meeting.",
+   "text": "The General Assembly adopted resolution 81/164 at its 53rd meeting. The Commission adopted the provisions. The General Assembly adopted a resolution about them. The final text of the resolution has not been opened in this review.",
    "source": "C6-81-INF3",
    "pin": "pp 1–2",
-   "check": "needs_checking"
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
+   "ai_checked_on": "2026-12-26"
   },
   {
    "id": "mi-wp273",
@@ -1603,6 +1694,59 @@
    "check": "needs_checking"
   },
   {
+   "id": "sp-implementation",
+   "date": "",
+   "state": "expected",
+   "title": "Further work on how to implement the Supplementary Provisions",
+   "type": "Working Group task",
+   "institution": "UNCITRAL Working Groups II and III",
+   "reforms": [
+    "supplementary-provisions"
+   ],
+   "text": "The text is adopted, but work on how to implement it continues. The Commission asked Working Group III to continue considering possible mechanisms for implementation, and asked the secretariat to review the possible relationship of the provisions with the applicable rules (A/81/17, para 121). It also asked Working Group II to review the relationship with the UNCITRAL Arbitration Rules, including whether the provisions should be incorporated into those Rules (para 181). Working Group II should report this work back to the Commission. The work should not reopen the adopted text or the issues already resolved in it. Neither paragraph gives a deadline for completing the work.",
+   "source": "A-81-17",
+   "pin": "para 121, p 21, and para 181, pp 33–34",
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
+   "ai_checked_on": "2026-12-26"
+  },
+  {
+   "id": "sp-wg2-report",
+   "date": "",
+   "state": "expected",
+   "title": "Report of Working Group II on the Supplementary Provisions and the UNCITRAL Arbitration Rules",
+   "type": "Document expected",
+   "institution": "UNCITRAL Working Group II",
+   "reforms": [
+    "supplementary-provisions"
+   ],
+   "text": "The agenda says that the Working Group may wish to adopt a report on its eighty-fourth session for submission to the sixtieth session of the Commission, currently scheduled for 5–23 July 2027 in Vienna. No outcome is assumed here.",
+   "source": "WG2-WP245",
+   "pin": "para 9, p 2",
+   "check": "needs_checking",
+   "ai_checked_on": "2026-12-26"
+  },
+  {
+   "id": "sp-wg57",
+   "date": "2027-03-01",
+   "end": "2027-03-05",
+   "state": "suggested",
+   "title": "Possible discussion of the Supplementary Provisions and the UNCITRAL Arbitration Rules in Working Group III",
+   "type": "Working Group session",
+   "institution": "UNCITRAL Working Group III",
+   "session": "Fifty-seventh session",
+   "place": "New York",
+   "reforms": [
+    "supplementary-provisions"
+   ],
+   "text": "This is a suggestion by the secretariat, not a confirmed decision. A note of 30 July 2026 says that the Working Group may wish to allot time at this session to the incorporation of the Supplementary Provisions into the UNCITRAL Arbitration Rules. No agenda that confirms this has been found in this review.",
+   "source": "WP267",
+   "pin": "paras 66–67, p 18",
+   "check": "needs_checking",
+   "ai_checked_on": "2026-12-26"
+  },
+  {
    "id": "comm60",
    "date": "2027-07-05",
    "end": "2027-07-23",
@@ -1618,10 +1762,12 @@
     "permanent-tribunal",
     "appellate-tribunal"
    ],
-   "text": "The Commission approved these dates, but the session may be shortened, depending on its expected workload (A/81/17, para 314). The draft General Assembly resolution authorises the Commission to continue discussing the location of the headquarters of the Advisory Centre, with the aim of making a recommendation in 2027. It does not say at which session (A/C.6/81/L.6, para 5). Working Group III aims to present reforms relating to the remaining procedural and cross-cutting issues and the standing mechanisms for the Commission to consider at this session (A/81/17, para 150). This does not mean that all reform work will be completed.",
+   "text": "The Commission approved these dates, but the session may be shortened, depending on its expected workload (A/81/17, para 314). The draft General Assembly resolution authorises the Commission to continue discussing the location of the headquarters of the Advisory Centre, with the aim of making a recommendation in 2027. It does not say at which session (A/C.6/81/L.6, para 5). Working Group III aims to present reforms relating to the remaining procedural and cross-cutting issues and the standing mechanisms for the Commission to consider at this session (A/81/17, para 150). This is an aim. It is not a guarantee that the reform work will be completed or adopted in 2027.",
    "source": "A-81-17",
    "pin": "para 314, p 57, and para 150, p 29. For the headquarters see A/C.6/81/L.6, operative para 5, p 3 (draft)",
-   "check": "needs_checking",
+   "check": "checked",
+   "checked_on": "2026-12-26",
+   "checked_by": "Maruf Ahmed",
    "ai_checked_on": "2026-12-26"
   },
   {
@@ -2392,9 +2538,11 @@
    "institution": "UNCITRAL secretariat",
    "symbol": "A/CN.9/WG.III/WP.267",
    "url": "https://docs.un.org/en/A/CN.9/WG.III/WP.267",
-   "opened": false,
-   "note": "Listed on the Working Group III page. The text was not opened in this review.",
-   "check": "needs_checking"
+   "opened": true,
+   "check": "needs_checking",
+   "published": "2026-07-30",
+   "accessed": "2026-12-26",
+   "note": "Only page 1 and paragraphs 65 to 67 on page 18 were read in this review."
   },
   {
    "id": "WP262",
@@ -2598,6 +2746,54 @@
    "accessed": "2026-12-26",
    "opened": true,
    "check": "needs_checking"
+  },
+  {
+   "id": "CN9-1246",
+   "kind": "primary",
+   "title": "Possible reform of investor-State dispute settlement (ISDS): draft supplementary provisions on the conduct of proceedings to resolve international investment disputes. Note by the Secretariat",
+   "institution": "UNCITRAL secretariat",
+   "symbol": "A/CN.9/1246",
+   "published": "2026-04-15",
+   "url": "https://docs.un.org/en/A/CN.9/1246",
+   "accessed": "2026-12-26",
+   "opened": true,
+   "check": "needs_checking"
+  },
+  {
+   "id": "WG2-WP245",
+   "kind": "primary",
+   "title": "Annotated provisional agenda of the eighty-fourth session of Working Group II",
+   "institution": "UNCITRAL Working Group II (Dispute Settlement)",
+   "symbol": "A/CN.9/WG.II/WP.245",
+   "published": "2026-10-01",
+   "url": "https://undocs.org/en/A/CN.9/WG.II/WP.245",
+   "accessed": "2026-12-26",
+   "opened": true,
+   "check": "needs_checking"
+  },
+  {
+   "id": "WG2-WP246",
+   "kind": "primary",
+   "title": "Review of the UNCITRAL Arbitration Rules and the Supplementary Provisions on the Conduct of Proceedings to Resolve International Investment Disputes: note by the Secretariat",
+   "institution": "UNCITRAL secretariat",
+   "symbol": "A/CN.9/WG.II/WP.246",
+   "published": "2026-10-06",
+   "url": "https://docs.un.org/en/A/CN.9/WG.II/WP.246",
+   "accessed": "2026-12-26",
+   "opened": true,
+   "check": "needs_checking"
+  },
+  {
+   "id": "WG2-PAGE",
+   "kind": "information",
+   "title": "Working Group II: Dispute Settlement",
+   "institution": "UNCITRAL",
+   "version": "Page read on 26 December 2026",
+   "url": "https://uncitral.un.org/en/working_groups/2/arbitration",
+   "accessed": "2026-12-26",
+   "opened": true,
+   "check": "needs_checking",
+   "short": "Working Group II page"
   },
   {
    "id": "UNISL407",
