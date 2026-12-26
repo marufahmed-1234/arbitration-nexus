@@ -1,7 +1,7 @@
 {
  "source": "The Arbitration Nexus",
- "notice": "Public facts with sources. “Needs checking” means that the founder has not yet compared the entry with the official document. The date of review is not a date of verification.",
- "updated": "2026-12-25",
+ "notice": "Public facts with sources. A record and its entries have separate labels. “Needs checking” means that the Founder and Editor has not verified that record or that entry yet. The date of review is not a date of verification.",
+ "updated": "2026-12-26",
  "reviewed": "2026-12-25",
  "statuses": [
   {
@@ -123,11 +123,11 @@
     "United Nations Secretary-General"
    ],
    "status": "In force",
-   "about": "A convention that allows the Rules on Transparency to apply to arbitrations under investment treaties concluded before 1 April 2014.",
-   "how": "States and regional economic integration organisations can become parties. Check both parties to the investment treaty, and any reservation, before relying on it.",
+   "about": "A convention on the use of the UNCITRAL Rules on Transparency in arbitration between an investor and a State, or a regional economic integration organisation, under an investment treaty concluded before 1 April 2014 (art 1(1)).",
+   "how": "There are two routes. First, both sides are covered: the respondent is a party to the Convention, the investor is of a State that is a party, and no relevant reservation applies (art 2(1)). Second, where the first route does not apply, the Rules still apply if the respondent is a party with no relevant reservation and the investor agrees to their use (art 2(2)). For either route, check the date on which the arbitration started and any reservation.",
    "legal": {
     "adoption": "Adopted by the General Assembly on 10 December 2014 (resolution 69/116).",
-    "applicability": "It does not apply to every treaty of a party. Its effect depends on who is a party and on reservations.",
+    "applicability": "Route 1, bilateral or multilateral application (art 2(1)): the Rules apply, whether or not the arbitration is under the UNCITRAL Arbitration Rules, if the respondent is a party with no relevant reservation under article 3(1)(a) or (b), and the claimant is of a State that is a party with no relevant reservation under article 3(1)(a). Route 2, unilateral offer (art 2(2)): where route 1 does not apply, the Rules apply if the respondent is a party with no relevant reservation under article 3(1) and the claimant agrees to their application. Reservations (art 3): a party may exclude a specific investment treaty, exclude arbitration under specific rules other than the UNCITRAL Arbitration Rules when it is the respondent, or exclude route 2 when it is the respondent. Timing (art 5): the Convention, a reservation or a withdrawal of a reservation applies only to arbitrations that start after it has entered into force or taken effect for each party concerned (A/RES/69/116, annex, pp 3–5).",
     "entry": "In force since 18 October 2017. A later party is bound from six months after it deposits its instrument.",
     "operational": "In operation for its ten parties."
    },
@@ -203,7 +203,7 @@
       "2024-07-02",
       "2025-09-25",
       "2026-03-25",
-      "Reservation on some disputes under the Energy Charter Treaty"
+      "Reservation under article 3(1)(a) on some disputes under the Energy Charter Treaty"
      ]
     ],
     "signed": [
@@ -283,9 +283,16 @@
     "UNISL387"
    ],
    "check": "needs_checking",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
+   "unconfirmed": [
+    "Whether the Convention has been applied in a particular arbitration. This review did not look for examples."
+   ],
+   "cite": "United Nations Convention on Transparency in Treaty-based Investor-State Arbitration (adopted 10 December 2014, entered into force 18 October 2017) 3207 UNTS, registration no 54749",
+   "reviewed": "2026-12-26",
    "status_id": "in_force",
    "verification_status": "Needs checking",
+   "entries_verified": "0 of 5",
+   "entries_last_verified_on": "",
    "latest_event": "mc-eu-force",
    "next_event": null
   },
@@ -319,9 +326,12 @@
    "commentary": [],
    "info": [],
    "check": "needs_checking",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
+   "stand": "The Rules took effect on 1 April 2014. They are procedural rules, not a treaty, so States do not ratify them.",
    "status_id": "in_force",
    "verification_status": "Needs checking",
+   "entries_verified": "0 of 3",
+   "entries_last_verified_on": "",
    "latest_event": "rules-effect",
    "next_event": null
   },
@@ -340,7 +350,7 @@
    "legal": {
     "negotiation": "Text completed.",
     "adoption": "Adopted by the Commission on 7 July 2023. The General Assembly recommended its use on 7 December 2023 (resolution 78/105).",
-    "applicability": "It does not apply automatically. The instrument of consent or the disputing parties must choose it.",
+    "applicability": "The General Assembly has recommended its use. The Code covers arbitrators, candidates and former arbitrators in an international investment dispute proceeding. Disputing parties can agree to use it in other proceedings (art 2(1), p 2). The official commentary says that its relationship with the instrument of consent will largely depend on how the Code is made applicable (commentary, para 15, p 14). If that instrument has its own rules on conduct, the Code adds to them, and those rules prevail where the two are incompatible (art 2(2), p 2).",
     "operational": "The text can be used now."
    },
    "versions": [
@@ -356,9 +366,12 @@
    "commentary": [],
    "info": [],
    "check": "needs_checking",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
+   "reviewed": "2026-12-26",
    "status_id": "adopted_use",
    "verification_status": "Needs checking",
+   "entries_verified": "1 of 3",
+   "entries_last_verified_on": "2026-12-26",
    "latest_event": "codes-ga",
    "next_event": null
   },
@@ -382,7 +395,7 @@
    },
    "unconfirmed": [
     "The final text of General Assembly resolution 81/164. It has not been opened in this review.",
-    "The outcome of the eighty-fourth session of Working Group II, 14–18 December 2026. The four draft report documents are password protected and were not read, and the final report has not been found.",
+    "The outcome of the eighty-fourth session of Working Group II, scheduled for 14 to 16 and 18 December 2026 (A/CN.9/WG.II/WP.245, p 1 and paras 2–3). The four draft report documents are password protected and were not read, and the final report has not been found.",
     "Whether the substantive wording of the April draft changed in other places. Only the numbering and titles have been compared."
    ],
    "versions": [
@@ -412,8 +425,17 @@
    "compared_short": "numbering and titles only, verified by the Founder and Editor. The substantive wording has not been compared",
    "reviewed": "2026-12-26",
    "updated": "2026-12-26",
+   "verified_scope": "the passages cited for the six completed timeline steps and the three pending developments, the dates and agenda of the December 2026 session, and the numbering and titles of the April draft and the adopted text",
+   "outstanding": [
+    "the final text of General Assembly resolution 81/164",
+    "the outcome of the December 2026 session of Working Group II",
+    "a full comparison of the substantive wording",
+    "the descriptive sections of the page as a whole"
+   ],
    "status_id": "adopted_use",
    "verification_status": "Needs checking",
+   "entries_verified": "10 of 10",
+   "entries_last_verified_on": "2026-12-26",
    "latest_event": "ga-dec-2026-sp",
    "next_event": "sp-implementation"
   },
@@ -432,7 +454,7 @@
    "legal": {
     "negotiation": "Text completed.",
     "adoption": "Adopted in principle by the Commission on 7 July 2023. This is a different step from the adoption of the Code for Arbitrators on the same day.",
-    "applicability": "It does not apply by itself. A standing mechanism would have to use it.",
+    "applicability": "The Code applies to a judge, a candidate or a former judge in accordance with the rules of the standing mechanism (art 2, p 1). Compliance is also governed by those rules (art 10, p 4). No standing mechanism of the kind under discussion in Working Group III has been created.",
     "implementation": "It depends on a standing mechanism being created.",
     "operational": "Not shown as operating."
    },
@@ -450,9 +472,12 @@
    "commentary": [],
    "info": [],
    "check": "needs_checking",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
+   "reviewed": "2026-12-26",
    "status_id": "adopted_principle",
    "verification_status": "Needs checking",
+   "entries_verified": "1 of 3",
+   "entries_last_verified_on": "2026-12-26",
    "latest_event": "codes-ga",
    "next_event": null
   },
@@ -473,14 +498,14 @@
    ],
    "reviewed": "2026-12-26",
    "about": "The Centre aims to provide training, support and assistance with international investment dispute resolution. It also aims to help States and regional economic integration organisations prevent and handle investment disputes, in particular least developed and developing countries (draft Statute, art 2). Legal advice and support in dispute proceedings is subject to the resources available to the Centre (art 7(2)). In principle, priority goes to members on the United Nations list of least developed countries, followed by other members, in accordance with regulations adopted by the Governing Committee (art 7(3)).",
-   "how": "Not available yet. Entry into force does not mean that all services will be available at once: the Governing Committee may decide to phase in some services at a later stage (draft Statute, art 5(3)(j)). Once legal advice and support is available, a member can ask for it in an investment dispute proceeding, before or after the proceeding starts (art 7(1)). The Executive Director may allow a non-member to ask for the same services, in accordance with regulations adopted by the Governing Committee. The Governing Committee decides whether the non-member may benefit, and to what extent (art 7(4)).",
+   "how": "Commencement of the Centre’s services has not yet been confirmed in the official sources reviewed. Entry into force does not mean that all services will be available at once: the Governing Committee may decide to phase in some services at a later stage (draft Statute, art 5(3)(j)). Once legal advice and support is available, a member can ask for it in an investment dispute proceeding, before or after the proceeding starts (art 7(1)). The Executive Director may allow a non-member to ask for the same services, in accordance with regulations adopted by the Governing Committee. The Governing Committee decides whether the non-member may benefit, and to what extent (art 7(4)).",
    "legal": {
     "negotiation": "Text completed.",
     "adoption": "Draft statute approved by the Commission on 2 July 2026 (A/81/17, para 62). Draft resolution adopted without a vote by the Sixth Committee on 20 November 2026. Statute adopted by the General Assembly in resolution 81/163 on 16 December 2026 (A/C.6/81/INF/3/Rev.1, p 1).",
     "applicability": "The Statute binds only States and regional economic integration organisations that become parties, and only after entry into force (draft Statute, arts 12 and 13).",
     "entry": "Not in force. Adoption does not itself bring the Statute into force. It enters into force six months after two conditions are met. First, States have deposited 20 instruments of ratification, acceptance, approval or accession, at least five of them deposited by States listed in annex II. A signature is not one of these instruments. Second, the maximum contribution percentages of the parties add up to 100 or more (draft Statute, art 13(1), and annex I, para 4). On this wording, an instrument deposited by a regional economic integration organisation does not count towards the 20. If the organisation is a party, its maximum contribution percentage counts towards the second condition (art 13(1)(b)).",
     "implementation": "The draft resolution asks the Secretary-General to act as interim secretariat, paid for by voluntary contributions (A/C.6/81/L.6, para 8). The place of the headquarters has not been decided. The draft refers to Bangkok and/or Rabat (para 5).",
-    "operational": "Commencement of the Centre’s services has not yet been confirmed. The interim secretariat may begin operations before the Statute enters into force (A/CN.9/1265, para 68, p 16)."
+    "operational": "Commencement of the Centre’s services has not yet been confirmed in the official sources reviewed. The interim secretariat may begin operations before the Statute enters into force (A/CN.9/1265, para 68, p 16)."
    },
    "unconfirmed": [
     "The final text of General Assembly resolution 81/163. It could not be opened in the United Nations document system on 26 December 2026. Until it has been opened and compared, all article references are to the November draft, A/C.6/81/L.6. For the text that it recommended, the report of the Sixth Committee refers to that draft (A/81/501, para 9, p 3).",
@@ -511,10 +536,18 @@
    ],
    "check": "needs_checking",
    "updated": "2026-12-26",
+   "verified_scope": "the passages cited for the nine completed timeline steps, and the four differences recorded between the Commission text (A/81/17) and the November draft (A/C.6/81/L.6)",
+   "outstanding": [
+    "the final text of General Assembly resolution 81/163",
+    "the separate entry on the headquarters",
+    "the descriptive sections of the page as a whole"
+   ],
    "status_id": "pending_force",
    "verification_status": "Needs checking",
+   "entries_verified": "13 of 14",
+   "entries_last_verified_on": "2026-12-26",
    "latest_event": "ga-dec-2026-ac",
-   "next_event": "comm60"
+   "next_event": "ac-headquarters"
   },
   {
    "id": "multilateral-instrument",
@@ -525,7 +558,7 @@
     "UNCITRAL Working Group III"
    ],
    "status": "Under negotiation",
-   "about": "A proposed convention through which States could apply several reforms to their existing investment treaties. The two draft statutes are written as possible protocols to it.",
+   "about": "A proposed convention through which States could apply several reforms to their existing investment treaties. The July 2024 draft has articles on protocols (art 2, p 4) and on an opt-in list of existing treaties (art 6, p 9). The two draft statutes were prepared to form protocols to it, without deciding their final form (A/CN.9/WG.III/WP.270, para 5, p 3).",
    "how": "Not available. Its final form has not been decided.",
    "legal": {
     "negotiation": "A revised draft is expected.",
@@ -555,9 +588,12 @@
     "WG3-PAGE"
    ],
    "check": "needs_checking",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
+   "reviewed": "2026-12-26",
    "status_id": "negotiation",
    "verification_status": "Needs checking",
+   "entries_verified": "1 of 6",
+   "entries_last_verified_on": "2026-12-26",
    "latest_event": "wp269-mi",
    "next_event": "mi-wp273"
   },
@@ -570,13 +606,13 @@
     "UNCITRAL Working Group III"
    ],
    "status": "Under negotiation",
-   "about": "A proposed standing body that would hear appeals in investment disputes.",
+   "about": "A proposed standing body that would hear appeals against awards and decisions of first-tier tribunals in investment disputes. The draft lists the grounds of appeal (draft art 20, p 22).",
    "how": "Not available. States have not adopted the text.",
    "legal": {
     "negotiation": "Under discussion. The Working Group is due to continue in January 2027.",
     "adoption": "Not adopted.",
     "applicability": "None. A draft has no legal effect.",
-    "entry": "The draft leaves the number of ratifications open.",
+    "entry": "Not in force. The draft would enter into force six months after the deposit of a set number of instruments. The number has not been decided. The draft gives 20 to 60 as an example (A/CN.9/WG.III/WP.271, art 35, p 33).",
     "implementation": "The body has not been created.",
     "operational": "Not operating."
    },
@@ -608,9 +644,12 @@
     "WG3-PAGE"
    ],
    "check": "needs_checking",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
+   "reviewed": "2026-12-26",
    "status_id": "negotiation",
    "verification_status": "Needs checking",
+   "entries_verified": "2 of 26",
+   "entries_last_verified_on": "2026-12-26",
    "latest_event": "wp271",
    "next_event": "wg56"
   },
@@ -623,13 +662,13 @@
     "UNCITRAL Working Group III"
    ],
    "status": "Under negotiation",
-   "about": "A proposed standing body that would decide investment disputes at first instance, with members appointed by its contracting parties.",
+   "about": "A proposed standing body that would decide investment disputes at first instance (draft art 1, p 4). Its members would be elected and appointed by the Conference of the Contracting Parties (draft art 11, p 12).",
    "how": "Not available. States have not adopted the text.",
    "legal": {
     "negotiation": "Under discussion. The Working Group is due to continue in January 2027.",
     "adoption": "Not adopted.",
     "applicability": "None. A draft has no legal effect.",
-    "entry": "The draft leaves the number of ratifications open.",
+    "entry": "Not in force. The draft would enter into force six months after the deposit of a set number of instruments. The number has not been decided. The draft gives 20 to 60 as an example (A/CN.9/WG.III/WP.270, art 30, p 28).",
     "implementation": "The body has not been created.",
     "operational": "Not operating."
    },
@@ -661,9 +700,12 @@
     "WG3-PAGE"
    ],
    "check": "needs_checking",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
+   "reviewed": "2026-12-26",
    "status_id": "negotiation",
    "verification_status": "Needs checking",
+   "entries_verified": "2 of 32",
+   "entries_last_verified_on": "2026-12-26",
    "latest_event": "wp270",
    "next_event": "wg56"
   },
@@ -815,6 +857,8 @@
    "updated": "2026-12-25",
    "status_id": "negotiation",
    "verification_status": "Needs checking",
+   "entries_verified": "2 of 6",
+   "entries_last_verified_on": "2026-12-26",
    "latest_event": "wg55",
    "next_event": "wg57"
   }
@@ -1609,7 +1653,8 @@
    "checked_by": "Maruf Ahmed",
    "check_scope": "scheduled dates and agenda only, not the outcome",
    "source2": "WG2-PAGE",
-   "pin2": "84th session, draft report of Working Group II"
+   "pin2": "84th session, draft report of Working Group II",
+   "days": "14–16 and 18 December 2026"
   },
   {
    "id": "ga-dec-2026-sp",
@@ -1738,6 +1783,21 @@
    "check_scope": "paragraphs 66 and 67"
   },
   {
+   "id": "ac-headquarters",
+   "date": "",
+   "state": "expected",
+   "title": "Location of the headquarters of the Advisory Centre",
+   "type": "Commission task",
+   "institution": "UNCITRAL",
+   "reforms": [
+    "advisory-centre"
+   ],
+   "text": "The draft General Assembly resolution authorises the Commission to continue discussing the location of the headquarters of the Advisory Centre, with the aim of making a recommendation in 2027. It does not say at which session.",
+   "source": "C6-81-L6",
+   "pin": "operative para 5, p 3 (draft resolution)",
+   "check": "needs_checking"
+  },
+  {
    "id": "comm60",
    "date": "2027-07-05",
    "end": "2027-07-23",
@@ -1748,14 +1808,13 @@
    "session": "Sixtieth session of the Commission",
    "place": "Vienna",
    "reforms": [
-    "advisory-centre",
     "cross-cutting",
     "permanent-tribunal",
     "appellate-tribunal"
    ],
-   "text": "The Commission approved these dates, but the session may be shortened, depending on its expected workload (A/81/17, para 314). The draft General Assembly resolution authorises the Commission to continue discussing the location of the headquarters of the Advisory Centre, with the aim of making a recommendation in 2027. It does not say at which session (A/C.6/81/L.6, para 5). Working Group III aims to present reforms relating to the remaining procedural and cross-cutting issues and the standing mechanisms for the Commission to consider at this session (A/81/17, para 150). This is an aim. It is not a guarantee that the reform work will be completed or adopted in 2027.",
+   "text": "The Commission approved these dates, but the session may be shortened, depending on its expected workload (A/81/17, para 314). Working Group III aims to present reforms relating to the remaining procedural and cross-cutting issues and the standing mechanisms for the Commission to consider at this session (A/81/17, para 150). This is an aim. It is not a guarantee that the reform work will be completed or adopted in 2027.",
    "source": "A-81-17",
-   "pin": "para 314, p 57, and para 150, p 29. For the headquarters see A/C.6/81/L.6, operative para 5, p 3 (draft)",
+   "pin": "para 314, p 57, and para 150, p 29",
    "check": "checked",
    "checked_on": "2026-12-26",
    "checked_by": "Maruf Ahmed"
@@ -2148,9 +2207,10 @@
    "symbol": "A/79/17",
    "published": "2024",
    "url": "https://docs.un.org/en/A/79/17",
-   "opened": false,
-   "note": "Reference taken from A/81/17.",
-   "check": "needs_checking"
+   "opened": true,
+   "note": "Only paragraph 167 on page 27 was read in this review.",
+   "check": "needs_checking",
+   "accessed": "2026-12-26"
   },
   {
    "id": "A-78-17",
@@ -2219,10 +2279,12 @@
    "institution": "United Nations General Assembly",
    "symbol": "A/RES/69/116",
    "published": "2014",
-   "url": "https://docs.un.org/en/A/RES/69/116",
-   "opened": false,
-   "note": "Reference taken from the United Nations Treaty Collection.",
-   "check": "needs_checking"
+   "url": "https://treaties.un.org/doc/source/docs/A_RES_69_116-E.pdf",
+   "opened": true,
+   "note": "Articles 1 to 5 of the annex, on pages 3 to 5, were read in this review.",
+   "check": "needs_checking",
+   "accessed": "2026-12-26",
+   "adopted": "2014-12-10"
   },
   {
    "id": "C6-81-L6",
@@ -2492,7 +2554,7 @@
    "url": "https://docs.un.org/en/A/CN.9/WG.III/WP.246",
    "accessed": "2026-12-25",
    "opened": true,
-   "note": "Cover and contents page read.",
+   "note": "The contents on page 1 were read in this review.",
    "check": "needs_checking"
   },
   {
@@ -2657,10 +2719,11 @@
    "title": "UNCITRAL Code of Conduct for Arbitrators in International Investment Dispute Resolution and Commentary",
    "institution": "UNCITRAL",
    "version": "Electronic publication",
-   "url": "https://uncitral.un.org/sites/uncitral.un.org/files/media-documents/uncitral/en/2318824e-coc_arbitrators_ebook_11june.pdf",
-   "opened": false,
-   "note": "Official text. Read it in full before citing an article.",
-   "check": "needs_checking"
+   "url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/2318824e-coc_arbitrators_ebook_11june.pdf",
+   "opened": true,
+   "note": "Article 2 on page 2 and paragraphs 13 to 16 of the commentary on page 14 were read in this review.",
+   "check": "needs_checking",
+   "accessed": "2026-12-26"
   },
   {
    "id": "CODE-JUD",
@@ -2668,10 +2731,11 @@
    "title": "UNCITRAL Code of Conduct for Judges in International Investment Dispute Resolution and Commentary",
    "institution": "UNCITRAL",
    "version": "Electronic publication",
-   "url": "https://uncitral.un.org/sites/uncitral.un.org/files/media-documents/uncitral/en/2318944e-coc_judges_ebook-11june.pdf",
-   "opened": false,
-   "note": "Official text. Read it in full before citing an article.",
-   "check": "needs_checking"
+   "url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/2318944e-coc_judges_ebook-11june.pdf",
+   "opened": true,
+   "note": "Articles 1 and 2 on page 1 and article 10 on page 4 were read in this review.",
+   "check": "needs_checking",
+   "accessed": "2026-12-26"
   },
   {
    "id": "UNTC-XXII-3",
