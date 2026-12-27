@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T12:35:00+00:00",
+ "exported": "2026-12-27T12:51:13+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -1007,10 +1007,17 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "That agreement entered into force on 1 June 2026. The Polish Government states that Article 13 lost its force on that date, and that the later end date announced in 2019 no longer applies.",
+     "text": "The 2025 agreement entered into force on 1 June 2026. The Polish Government states that, on that date, Article 13 lost its binding force and therefore produces no legal effects. It also states that the end date announced in 2019, which was 22 November 2034, no longer applies from 1 June 2026. Both statements are in Polish and were read in an unofficial English translation.",
      "label": "Journal of Laws of Poland 2026, item 952 (in Polish)",
      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/952/text.pdf",
-     "pin": "Government statement of 26 May 2026, p 1"
+     "pin": "Government statement of 26 May 2026, published 15 July 2026, p 1",
+     "also": {
+      "label": "Journal of Laws of Poland 2019, item 781 (in Polish), Government statement of 22 March 2019, p 1",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2019/781/text.pdf"
+     },
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
     }
    ],
    "reviewed": "2026-12-26",
