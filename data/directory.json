@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T12:14:25+00:00",
+ "exported": "2026-12-27T12:35:00+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -998,10 +998,13 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "By notes of 28 March 2025 and 10 September 2025, the two States agreed to end the continuing effects of Article 13.",
+     "text": "In Note No. 029/2025 of 28 March 2025, the United Kingdom proposed ending the continuing legal effects of Article 13 for investments made while the treaty was in force. Poland agreed in its reply of 10 September 2025. The agreement was to enter into force on the first day of the month after the month in which the later notification of completed internal procedures was received.",
      "label": "Poland No. 1 (2025), CP 1416",
      "url": "https://assets.publishing.service.gov.uk/media/68f8c65e0794bb80118bb756/CS_Poland_1.2025_Exchange_of_Notes_Termination_Effects_Article_13_Agreement_Promotion_Protection_Investments.pdf",
-     "pin": "Note No. 1, p 3, and the reply"
+     "pin": "Note No. 1, pp 3–4, and Note No. 2, pp 4–5",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
     },
     {
      "text": "That agreement entered into force on 1 June 2026. The Polish Government states that Article 13 lost its force on that date, and that the later end date announced in 2019 no longer applies.",
