@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T08:36:49+00:00",
+ "exported": "2026-12-27T09:10:47+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -41,6 +41,7 @@
    "registration": "",
    "continuing_ended": "",
    "no_conclusion": "",
+   "status_note": "",
    "points": [
     {
      "text": "The Government of India announced on 12 July 2017 that its Cabinet had approved the Joint Interpretative Notes. This was an approval by one side, before signature.",
@@ -99,6 +100,7 @@
    "registration": "56047",
    "continuing_ended": "",
    "no_conclusion": "",
+   "status_note": "",
    "points": [],
    "reviewed": "2026-12-25",
    "new_dates": [],
@@ -137,23 +139,34 @@
      "url": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/16/bangladesh"
     }
    ],
-   "note": "Status and dates match the UNCTAD list. Entry into force on signature is stated in Article 12.",
+   "note": "The dates and the status match the UNCTAD list. The current status has not been independently confirmed. Entry into force on signature is stated in Article 12.",
    "check": "needs_checking",
    "assessed": false,
    "series": "1212 UNTS 97",
    "registration": "19536",
    "continuing_ended": "",
    "no_conclusion": "",
+   "status_note": "As listed by UNCTAD. The position in December 2026 has not been independently confirmed.",
    "points": [
     {
      "text": "Entered into force on 19 June 1980, on signature, under Article 12.",
      "label": "1212 UNTS 97, No 19536",
      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
-     "pin": "p 98, note 1"
+     "pin": "p 98, note 1, and Article 12, p 103",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
+    },
+    {
+     "text": "A United Kingdom Government report of February 2014 lists Bangladesh among the United Kingdom’s bilateral investment treaties then in force. This does not establish the position in December 2026.",
+     "label": "HM Government, Review of the Balance of Competences: Trade and Investment (February 2014)",
+     "url": "https://assets.publishing.service.gov.uk/media/5a7ba80340f0b638d61be162/bis_14_591_balance_of_competences_review_Trade_and_investment_government_response_to_the_call_for_evidence.pdf",
+     "pin": "Appendix C, p 108 (PDF p 105)"
     }
    ],
-   "reviewed": "2026-12-26",
+   "reviewed": "2026-12-27",
    "new_dates": [],
+   "updated": "2026-12-27",
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -200,6 +213,7 @@
    "registration": "",
    "continuing_ended": "",
    "no_conclusion": "",
+   "status_note": "",
    "points": [
     {
      "text": "Published by the United States Department of State as Treaties and Other International Acts Series 89-725.",
@@ -265,6 +279,7 @@
    "registration": "34137",
    "continuing_ended": "2026-01-01",
    "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
+   "status_note": "",
    "points": [
     {
      "text": "Entered into force on 24 June 1997, on the exchange of instruments of ratification.",
@@ -330,6 +345,7 @@
    "registration": "",
    "continuing_ended": "",
    "no_conclusion": "",
+   "status_note": "",
    "points": [
     {
      "text": "Register copy of 22 October 2026: notifications from 17 of 27 EU Member States. None is shown for Belgium, Bulgaria, Cyprus, France, Greece, Hungary, Ireland, Italy, Poland or Slovenia.",
@@ -393,6 +409,7 @@
    "registration": "",
    "continuing_ended": "",
    "no_conclusion": "",
+   "status_note": "",
    "points": [
     {
      "text": "If the agreement is terminated, its provisions stay in force for a further fifteen years for investments admitted before the termination takes effect.",
@@ -446,6 +463,7 @@
    "registration": "35240",
    "continuing_ended": "2025-03-17",
    "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
+   "status_note": "",
    "points": [
     {
      "text": "Entered into force on 16 April 1998.",
@@ -514,6 +532,7 @@
    "registration": "30681",
    "continuing_ended": "2025-02-01",
    "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
+   "status_note": "",
    "points": [
     {
      "text": "Entered into force on 26 October 1992. The exchange of notes that amended it entered into force on 24 October 1991.",
@@ -575,6 +594,7 @@
    "registration": "",
    "continuing_ended": "",
    "no_conclusion": "",
+   "status_note": "",
    "points": [
     {
      "text": "Register copy of 2 October 2026: notifications from 20 of 27 EU Member States. None is shown for Austria, Belgium, Cyprus, France, Ireland, the Netherlands or Slovenia. No date of entry into force is shown.",
@@ -639,6 +659,7 @@
    "registration": "",
    "continuing_ended": "",
    "no_conclusion": "",
+   "status_note": "",
    "points": [
     {
      "text": "Register copy of 23 October 2026: notifications from Viet Nam and from 20 of 27 EU Member States. None is shown for Austria, Belgium, Cyprus, France, Ireland, the Netherlands or Slovenia. No date of entry into force is shown.",
@@ -716,6 +737,7 @@
    "registration": "31088",
    "continuing_ended": "2025-03-12",
    "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
+   "status_note": "",
    "points": [
     {
      "text": "Entered into force on 21 September 1993.",
@@ -786,6 +808,7 @@
    "registration": "27046",
    "continuing_ended": "2026-06-01",
    "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
+   "status_note": "",
    "points": [
     {
      "text": "Signed at London on 8 December 1987. Entered into force on 14 April 1988, thirty days after the last of the notifications.",
@@ -863,6 +886,7 @@
    "registration": "35985",
    "continuing_ended": "2025-03-25",
    "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
+   "status_note": "",
    "points": [
     {
      "text": "Entered into force on 12 May 1999, when instruments of ratification were exchanged.",
