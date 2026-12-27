@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T11:52:48+00:00",
+ "exported": "2026-12-27T12:14:25+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -989,10 +989,13 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "Poland gave notice of termination in a note of 22 November 2018. Termination took effect on 22 November 2019.",
+     "text": "Poland gave notice of termination in Note No. DPT.2701.31.2018/4 of 22 November 2018. In accordance with the second sentence of Article 13, termination took effect on 22 November 2019.",
      "label": "Poland No. 1 (2025), CP 1416",
      "url": "https://assets.publishing.service.gov.uk/media/68f8c65e0794bb80118bb756/CS_Poland_1.2025_Exchange_of_Notes_Termination_Effects_Article_13_Agreement_Promotion_Protection_Investments.pdf",
-     "pin": "Note No. 1, p 3"
+     "pin": "Note No. 1, first paragraph, p 3, and Note No. 2, first paragraph, p 4",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
     },
     {
      "text": "By notes of 28 March 2025 and 10 September 2025, the two States agreed to end the continuing effects of Article 13.",
