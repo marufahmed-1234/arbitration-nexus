@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-26T23:26:06+00:00",
+ "exported": "2026-12-27T08:27:58+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -194,7 +194,7 @@
    "added": "2026-12-25",
    "checked_on": "2026-12-25",
    "checked_scope": "signature, entry into force and status",
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "assessed": false,
    "series": "TIAS 89-725",
    "registration": "",
@@ -208,16 +208,19 @@
      "pin": "title of the publication"
     },
     {
-     "text": "The State Department’s list of treaties in force on 1 January 2020 gives the same reference, TIAS 89-725. It is a historical source and does not confirm the current status of the treaty.",
-     "label": "United States Department of State, Treaties in Force 2020",
-     "url": "https://2021-2025.state.gov/wp-content/uploads/2020/08/TIF-2020-Full-website-view.pdf",
-     "pin": "p 28 (PDF p 38)"
+     "text": "The State Department lists the treaty as in force on 1 January 2026, with the reference TIAS 89-725. The list gives 12 March 1986 for signature and 25 July 1989 for entry into force. It shows the position on 1 January 2026 and does not confirm any later position.",
+     "label": "United States Department of State, Treaties in Force 2026",
+     "url": "https://www.state.gov/wp-content/uploads/2026/06/Treaties-in-Force-2026.pdf",
+     "pin": "p 30 (PDF p 37)",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
     }
    ],
    "reviewed": "2026-12-26",
    "new_dates": [],
    "verification_status": "Verified by the Founder and Editor",
-   "still_needs_checking": "2 added points"
+   "still_needs_checking": "1 added point"
   },
   {
    "id": "BGR-GBR-1995",
