@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T10:40:17+00:00",
+ "exported": "2026-12-27T10:50:46+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -138,14 +138,13 @@
    "replaced_by": "BGD-TUR-2012",
    "points": [
     {
-     "text": "Entered into force on 21 June 1990, according to the Ministry of Economy of Türkiye. The same report lists the 2012 agreement separately, as signed but still being ratified. UNCTAD gives the same date for the 1987 agreement.",
+     "text": "Entered into force on 21 June 1990, according to the Ministry of Economy of Türkiye. The same report lists the 2012 agreement separately, as signed but still being ratified.",
      "label": "Republic of Turkey, Ministry of Economy, Foreign Direct Investments in Turkey 2013",
      "url": "https://trade.gov.tr/data/5b8e8a8613b8761b8471c098/4ce98eb4e57238db368642dbd0aa09f3.pdf",
      "pin": "Table 26, entry 9, p 70 (PDF p 71), and Table 27, entry 2, p 71 (PDF p 72)",
-     "also": {
-      "label": "UNCTAD, Bangladesh – Turkey BIT (1987)",
-      "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaties/bit/387/bangladesh---turkey-bit-1987-"
-     }
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
     },
     {
      "text": "Article 13(2) of the 2012 agreement replaces this agreement, signed at Ankara on 12 November 1987, and terminates it on the date when the 2012 agreement enters into force. The 2012 agreement entered into force on 20 May 2019.",
@@ -165,9 +164,7 @@
     }
    ],
    "reviewed": "2026-12-27",
-   "new_dates": [
-    "in_force"
-   ],
+   "new_dates": [],
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
