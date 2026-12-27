@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T10:12:40+00:00",
+ "exported": "2026-12-27T10:40:17+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -42,6 +42,8 @@
    "continuing_ended": "",
    "no_conclusion": "",
    "status_note": "As reported by UNCTAD and supported by the Indian Government register, which records no termination date (accessed 27 December 2026). This does not confirm that no notice of termination has been given.",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "The register gives 9 February 2009 as the date of agreement and 7 July 2011 as the date of entry into force (“Date of Enforcement”). It lists no date of termination. The absence of a date does not confirm that no notice of termination has been given.",
@@ -91,6 +93,85 @@
    "still_needs_checking": "whole record"
   },
   {
+   "id": "BGD-TUR-1987",
+   "title": "Agreement between the Republic of Turkey and the People’s Republic of Bangladesh concerning the Reciprocal Encouragement and Protection of Investments",
+   "parties": [
+    {
+     "name": "Bangladesh",
+     "region": "Southern Asia"
+    },
+    {
+     "name": "Türkiye",
+     "region": "Western Asia"
+    }
+   ],
+   "treaty_type": "Bilateral investment treaty",
+   "signed": "1987-11-12",
+   "in_force": "1990-06-21",
+   "terminated": "2019-05-20",
+   "status": "Terminated",
+   "sources": [
+    {
+     "label": "Official Gazette of Türkiye, No 20281, 13 September 1989 (treaty text)",
+     "url": "https://www.resmigazete.gov.tr/arsiv/20281.pdf"
+    },
+    {
+     "label": "UN Treaty Series, No. 56047 (the 2012 agreement)",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/No%20Volume/56047/Part/I-56047-080000028056a014.pdf"
+    },
+    {
+     "label": "UNCTAD treaty page",
+     "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaties/bit/387/bangladesh---turkey-bit-1987-"
+    }
+   ],
+   "note": "Signed at Ankara. The 2012 agreement between the same states replaced this treaty and entered into force on 20 May 2019. The 1987 text contains a ten-year clause for earlier investments. Its relationship with the 2012 agreement has not been decided here.",
+   "check": "needs_checking",
+   "added": "2026-12-27",
+   "text_url": "https://www.resmigazete.gov.tr/arsiv/20281.pdf",
+   "assessed": false,
+   "series": "",
+   "registration": "",
+   "continuing_ended": "",
+   "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
+   "status_note": "",
+   "replaces": "",
+   "replaced_by": "BGD-TUR-2012",
+   "points": [
+    {
+     "text": "Entered into force on 21 June 1990, according to the Ministry of Economy of Türkiye. The same report lists the 2012 agreement separately, as signed but still being ratified. UNCTAD gives the same date for the 1987 agreement.",
+     "label": "Republic of Turkey, Ministry of Economy, Foreign Direct Investments in Turkey 2013",
+     "url": "https://trade.gov.tr/data/5b8e8a8613b8761b8471c098/4ce98eb4e57238db368642dbd0aa09f3.pdf",
+     "pin": "Table 26, entry 9, p 70 (PDF p 71), and Table 27, entry 2, p 71 (PDF p 72)",
+     "also": {
+      "label": "UNCTAD, Bangladesh – Turkey BIT (1987)",
+      "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaties/bit/387/bangladesh---turkey-bit-1987-"
+     }
+    },
+    {
+     "text": "Article 13(2) of the 2012 agreement replaces this agreement, signed at Ankara on 12 November 1987, and terminates it on the date when the 2012 agreement enters into force. The 2012 agreement entered into force on 20 May 2019.",
+     "label": "United Nations Treaty Series, No 56047",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/No%20Volume/56047/Part/I-56047-080000028056a014.pdf",
+     "pin": "Article 13(2), p 11; date on p 1"
+    },
+    {
+     "text": "Article XII(4) says that, for investments made or acquired before termination, the other articles continue to have effect for a further ten years from termination. Articles 12 and 13(2) of the 2012 agreement also contain rules on earlier investments and on disputes. How these provisions work together needs further legal analysis. This record does not say whether, or until when, the 1987 agreement still protects an investment.",
+     "label": "Official Gazette of Türkiye, No 20281, 13 September 1989",
+     "url": "https://www.resmigazete.gov.tr/arsiv/20281.pdf",
+     "pin": "Article XII(4), p 12",
+     "also": {
+      "label": "2012 agreement, UN Treaty Series, No 56047, Articles 12 and 13(2), pp 10–11",
+      "url": "https://treaties.un.org/doc/Publication/UNTS/No%20Volume/56047/Part/I-56047-080000028056a014.pdf"
+     }
+    }
+   ],
+   "reviewed": "2026-12-27",
+   "new_dates": [
+    "in_force"
+   ],
+   "verification_status": "Needs checking",
+   "still_needs_checking": "whole record"
+  },
+  {
    "id": "BGD-TUR-2012",
    "title": "Agreement between the Government of the Republic of Turkey and the Government of the People’s Republic of Bangladesh concerning the Reciprocal Promotion and Protection of Investments",
    "parties": [
@@ -122,17 +203,39 @@
      "url": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/16/bangladesh"
     }
    ],
-   "note": "Dates match the UN Treaty Series cover page and the UNCTAD list. The treaty replaced the 1987 treaty between the same states.",
+   "note": "Dates match the UN Treaty Series cover page and the UNCTAD list. The treaty replaced the 1987 treaty between the same states. The current status has not been independently confirmed.",
    "check": "needs_checking",
    "assessed": false,
    "series": "",
    "registration": "56047",
    "continuing_ended": "",
    "no_conclusion": "",
-   "status_note": "",
-   "points": [],
-   "reviewed": "2026-12-25",
+   "status_note": "As listed by UNCTAD. The United Nations document confirms entry into force on 20 May 2019. It does not establish the position in December 2026.",
+   "replaces": "BGD-TUR-1987",
+   "replaced_by": "",
+   "points": [
+    {
+     "text": "Signed at Ankara on 12 April 2012. Entered into force on 20 May 2019 by notification, under Article 13(1). Registered with the United Nations by Türkiye on 25 November 2019.",
+     "label": "United Nations Treaty Series, No 56047",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/No%20Volume/56047/Part/I-56047-080000028056a014.pdf",
+     "pin": "p 1. No volume number has been given yet",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
+    },
+    {
+     "text": "This agreement replaces the agreement signed at Ankara on 12 November 1987, which was to be terminated on the date when this agreement entered into force.",
+     "label": "United Nations Treaty Series, No 56047",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/No%20Volume/56047/Part/I-56047-080000028056a014.pdf",
+     "pin": "Article 13(2), p 11",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
+    }
+   ],
+   "reviewed": "2026-12-27",
    "new_dates": [],
+   "updated": "2026-12-27",
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -176,6 +279,8 @@
    "continuing_ended": "",
    "no_conclusion": "",
    "status_note": "As listed by UNCTAD. The position in December 2026 has not been independently confirmed.",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "Entered into force on 19 June 1980, on signature, under Article 12.",
@@ -243,6 +348,8 @@
    "continuing_ended": "",
    "no_conclusion": "",
    "status_note": "",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "Published by the United States Department of State as Treaties and Other International Acts Series 89-725.",
@@ -309,6 +416,8 @@
    "continuing_ended": "2026-01-01",
    "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
    "status_note": "",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "Entered into force on 24 June 1997, on the exchange of instruments of ratification.",
@@ -375,6 +484,8 @@
    "continuing_ended": "",
    "no_conclusion": "",
    "status_note": "",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "Register copy of 22 October 2026: notifications from 17 of 27 EU Member States. None is shown for Belgium, Bulgaria, Cyprus, France, Greece, Hungary, Ireland, Italy, Poland or Slovenia.",
@@ -439,6 +550,8 @@
    "continuing_ended": "",
    "no_conclusion": "",
    "status_note": "",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "If the agreement is terminated, its provisions stay in force for a further fifteen years for investments admitted before the termination takes effect.",
@@ -493,6 +606,8 @@
    "continuing_ended": "2025-03-17",
    "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
    "status_note": "",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "Entered into force on 16 April 1998.",
@@ -562,6 +677,8 @@
    "continuing_ended": "2025-02-01",
    "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
    "status_note": "",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "Entered into force on 26 October 1992. The exchange of notes that amended it entered into force on 24 October 1991.",
@@ -624,6 +741,8 @@
    "continuing_ended": "",
    "no_conclusion": "",
    "status_note": "",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "Register copy of 2 October 2026: notifications from 20 of 27 EU Member States. None is shown for Austria, Belgium, Cyprus, France, Ireland, the Netherlands or Slovenia. No date of entry into force is shown.",
@@ -689,6 +808,8 @@
    "continuing_ended": "",
    "no_conclusion": "",
    "status_note": "",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "Register copy of 23 October 2026: notifications from Viet Nam and from 20 of 27 EU Member States. None is shown for Austria, Belgium, Cyprus, France, Ireland, the Netherlands or Slovenia. No date of entry into force is shown.",
@@ -767,6 +888,8 @@
    "continuing_ended": "2025-03-12",
    "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
    "status_note": "",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "Entered into force on 21 September 1993.",
@@ -838,6 +961,8 @@
    "continuing_ended": "2026-06-01",
    "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
    "status_note": "",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "Signed at London on 8 December 1987. Entered into force on 14 April 1988, thirty days after the last of the notifications.",
@@ -916,6 +1041,8 @@
    "continuing_ended": "2025-03-25",
    "no_conclusion": "This record draws no conclusion from these texts about accrued rights, pending proceedings or the jurisdiction of a tribunal.",
    "status_note": "",
+   "replaces": "",
+   "replaced_by": "",
    "points": [
     {
      "text": "Entered into force on 12 May 1999, when instruments of ratification were exchanged.",
