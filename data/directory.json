@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T09:46:51+00:00",
+ "exported": "2026-12-27T10:09:05+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -65,7 +65,14 @@
      "text": "The Government of India announced on 12 July 2017 that its Cabinet had approved the Joint Interpretative Notes. This was an approval by one side, before signature.",
      "label": "Press Information Bureau, Government of India",
      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=167345&reg=48&lang=2",
-     "pin": "release of 12 July 2017"
+     "pin": "release of 12 July 2017",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed",
+     "also": {
+      "label": "Press Information Bureau, second official copy, Release ID 1495708",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1495708"
+     }
     },
     {
      "text": "Both Governments signed the Joint Interpretative Notes at Dhaka on 4 October 2017.",
