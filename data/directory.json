@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T09:10:47+00:00",
+ "exported": "2026-12-27T09:46:51+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -34,15 +34,33 @@
      "url": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/16/bangladesh"
     }
    ],
-   "note": "UNCTAD lists the treaty as in force. India has ended many of its older treaties, and Article 15 allows notice after ten years, so current status must be confirmed with either government.",
+   "note": "UNCTAD lists the treaty as in force. The register of the Ministry of Finance of India, accessed on 27 December 2026, gives 7 July 2011 for entry into force and lists no termination date. That is not a confirmation that no notice of termination has been given. India has ended many of its older treaties, so current status must be confirmed with either government.",
    "check": "needs_checking",
    "assessed": false,
    "series": "",
    "registration": "",
    "continuing_ended": "",
    "no_conclusion": "",
-   "status_note": "",
+   "status_note": "As reported by UNCTAD and supported by the Indian Government register, which records no termination date (accessed 27 December 2026). This does not confirm that no notice of termination has been given.",
    "points": [
+    {
+     "text": "The register gives 9 February 2009 as the date of agreement and 7 July 2011 as the date of entry into force (“Date of Enforcement”). It lists no date of termination. The absence of a date does not confirm that no notice of termination has been given.",
+     "label": "Ministry of Finance, Government of India, Department of Economic Affairs, list of Bilateral Investment Promotion and Protection Agreements",
+     "url": "https://dea.gov.in/documents-bilateral-investment-treaties?page=1",
+     "pin": "page 2 of the list, entry for Bangladesh, accessed 27 December 2026",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
+    },
+    {
+     "text": "The agreement remains in force for ten years. After that it is deemed to be automatically extended, unless either party gives the other written notice of its intention to terminate. Termination takes effect one year after that notice is received.",
+     "label": "Agreement, copy published by the Ministry of Finance, Government of India",
+     "url": "https://dea.gov.in/files/bilateral_investment_treaties_document/Bangladesh.pdf",
+     "pin": "Article 15(1), p 11",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
+    },
     {
      "text": "The Government of India announced on 12 July 2017 that its Cabinet had approved the Joint Interpretative Notes. This was an approval by one side, before signature.",
      "label": "Press Information Bureau, Government of India",
@@ -53,11 +71,15 @@
      "text": "Both Governments signed the Joint Interpretative Notes at Dhaka on 4 October 2017.",
      "label": "Joint Interpretative Notes, Department of Economic Affairs, Government of India",
      "url": "https://dea.gov.in/files/bilateral_investment_treaties_document/JIN_with_Bangladesh.pdf",
-     "pin": "p 8"
+     "pin": "p 8",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
     }
    ],
-   "reviewed": "2026-12-26",
+   "reviewed": "2026-12-27",
    "new_dates": [],
+   "updated": "2026-12-27",
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
