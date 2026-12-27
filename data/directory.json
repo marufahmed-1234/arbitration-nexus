@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T08:27:58+00:00",
+ "exported": "2026-12-27T08:36:49+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -205,7 +205,10 @@
      "text": "Published by the United States Department of State as Treaties and Other International Acts Series 89-725.",
      "label": "TIAS 89-725, United States Department of State",
      "url": "https://www.state.gov/89-725",
-     "pin": "title of the publication"
+     "pin": "title of the publication",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
     },
     {
      "text": "The State Department lists the treaty as in force on 1 January 2026, with the reference TIAS 89-725. The list gives 12 March 1986 for signature and 25 July 1989 for entry into force. It shows the position on 1 January 2026 and does not confirm any later position.",
@@ -220,7 +223,7 @@
    "reviewed": "2026-12-26",
    "new_dates": [],
    "verification_status": "Verified by the Founder and Editor",
-   "still_needs_checking": "1 added point"
+   "still_needs_checking": ""
   },
   {
    "id": "BGR-GBR-1995",
