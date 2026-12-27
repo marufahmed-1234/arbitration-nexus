@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T11:14:57+00:00",
+ "exported": "2026-12-27T11:21:29+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -298,7 +298,10 @@
      "text": "A United Kingdom Government report of February 2014 lists Bangladesh among the United Kingdom’s bilateral investment treaties then in force. This does not establish the position in December 2026.",
      "label": "HM Government, Review of the Balance of Competences: Trade and Investment (February 2014)",
      "url": "https://assets.publishing.service.gov.uk/media/5a7ba80340f0b638d61be162/bis_14_591_balance_of_competences_review_Trade_and_investment_government_response_to_the_call_for_evidence.pdf",
-     "pin": "Appendix C, p 108 (PDF p 105)"
+     "pin": "Appendix C, p 108 (PDF p 105)",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
     }
    ],
    "reviewed": "2026-12-27",
