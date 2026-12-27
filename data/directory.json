@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T11:21:29+00:00",
+ "exported": "2026-12-27T11:52:48+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -959,7 +959,7 @@
    "note": "Signed at London. Four dates must be kept apart. The agreement was signed on 8 December 1987 and entered into force on 14 April 1988. It was terminated with effect from 22 November 2019, after notice given by Poland on 22 November 2018. Its termination did not end its effects, because Article 13 kept protecting investments made while it was in force for a further fifteen years. A separate agreement between the two States ended those continuing effects on 1 June 2026.",
    "check": "needs_checking",
    "added": "2026-12-25",
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "text_url": "https://treaties.un.org/doc/publication/unts/volume%201556/volume-1556-i-27046-english.pdf",
    "assessed": false,
    "series": "1556 UNTS 203",
@@ -974,13 +974,19 @@
      "text": "Signed at London on 8 December 1987. Entered into force on 14 April 1988, thirty days after the last of the notifications.",
      "label": "1556 UNTS 203, No 27046",
      "url": "https://treaties.un.org/doc/publication/unts/volume%201556/volume-1556-i-27046-english.pdf",
-     "pin": "p 204, note 1"
+     "pin": "p 203 (signature); p 204, note 1, and Article 12, p 209 (entry into force)",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "Article 13 keeps the provisions in effect for fifteen years after termination, for investments made while the agreement was in force.",
+     "text": "Article 13 provides that the treaty provisions continue to apply for fifteen years after termination to investments made while the agreement was in force, without prejudice to the subsequent application of general international law.",
      "label": "1556 UNTS 203, No 27046",
      "url": "https://treaties.un.org/doc/publication/unts/volume%201556/volume-1556-i-27046-english.pdf",
-     "pin": "Article 13, p 209"
+     "pin": "Article 13, p 209",
+     "check": "checked",
+     "checked_on": "2026-12-27",
+     "checked_by": "Maruf Ahmed"
     },
     {
      "text": "Poland gave notice of termination in a note of 22 November 2018. Termination took effect on 22 November 2019.",
