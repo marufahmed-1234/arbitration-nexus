@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T12:51:13+00:00",
+ "exported": "2026-12-27T13:38:30+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -954,9 +954,17 @@
     {
      "label": "Journal of Laws of Poland 2026, item 952 (in Polish)",
      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/952/text.pdf"
+    },
+    {
+     "label": "Journal of Laws of Poland 2019, item 781 (in Polish)",
+     "url": "https://api.sejm.gov.pl/eli/acts/DU/2019/781/text.pdf"
+    },
+    {
+     "label": "UK Parliament, treaty record for CP 1416",
+     "url": "https://treaties.parliament.uk/treaty/gYqZAB2t/timeline/ziMl9LH2"
     }
    ],
-   "note": "Signed at London. Four dates must be kept apart. The agreement was signed on 8 December 1987 and entered into force on 14 April 1988. It was terminated with effect from 22 November 2019, after notice given by Poland on 22 November 2018. Its termination did not end its effects, because Article 13 kept protecting investments made while it was in force for a further fifteen years. A separate agreement between the two States ended those continuing effects on 1 June 2026.",
+   "note": "Signed at London. Four dates must be kept apart. The agreement was signed on 8 December 1987 and entered into force on 14 April 1988. It was terminated with effect from 22 November 2019, after notice given by Poland on 22 November 2018. Its termination did not end its effects at once, because Article 13 provided that the treaty’s provisions would continue to apply for fifteen years to investments made while it was in force. A separate agreement between the two States ended those continuing effects earlier, on 1 June 2026.",
    "check": "needs_checking",
    "added": "2026-12-25",
    "updated": "2026-12-27",
@@ -1005,6 +1013,12 @@
      "check": "checked",
      "checked_on": "2026-12-27",
      "checked_by": "Maruf Ahmed"
+    },
+    {
+     "text": "The 2025 agreement was laid before the United Kingdom Parliament on 23 October 2025. Parliamentary scrutiny concluded on 3 December 2025, and the Government could then ratify it. The Parliament record does not confirm ratification or entry into force.",
+     "label": "UK Parliament, treaty record for CP 1416",
+     "url": "https://treaties.parliament.uk/treaty/gYqZAB2t/timeline/ziMl9LH2",
+     "pin": "Timeline, accessed 27 December 2026"
     },
     {
      "text": "The 2025 agreement entered into force on 1 June 2026. The Polish Government states that, on that date, Article 13 lost its binding force and therefore produces no legal effects. It also states that the end date announced in 2019, which was 22 November 2034, no longer applies from 1 June 2026. Both statements are in Polish and were read in an unofficial English translation.",
