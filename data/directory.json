@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T22:57:10+00:00",
+ "exported": "2026-12-28T23:05:37+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -452,7 +452,7 @@
    "check": "partially_verified",
    "added": "2026-12-25",
    "checked_on": "2026-12-28",
-   "checked_scope": "signature and termination (25 December 2026); entries 1 to 3 (28 December 2026)",
+   "checked_scope": "signature and termination (25 December 2026); title, parties, treaty type, research note and entries 1 to 5 (28 December 2026)",
    "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201995/v1995.pdf",
    "assessed": false,
@@ -492,30 +492,33 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "The Bulgarian State Gazette published the Bulgarian text of the termination agreement and records that it has been in force since 1 January 2026. Articles 1 and 2 match the English text in substance.",
+     "text": "The Bulgarian State Gazette published the Bulgarian text of the termination agreement and records that it has been in force since 1 January 2026. Articles 1 and 2 match the English text in substance. The Founder and Editor read the Gazette text in translation.",
      "label": "Bulgarian State Gazette (Държавен вестник) No 7 of 20 January 2026 (in Bulgarian)",
      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240587",
-     "pin": "p 6, Articles 1 and 2"
+     "pin": "p 6, Articles 1 and 2",
+     "check": "checked",
+     "checked_on": "2026-12-28",
+     "checked_by": "Maruf Ahmed"
     },
     {
      "text": "Article 12 allows the agreement to be extended, at any time after ratification, to territories for whose international relations the United Kingdom is responsible in accordance with international law, as agreed between the parties in an exchange of notes.",
      "label": "1995 UNTS 257, No 34137",
      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201995/v1995.pdf#page=281",
-     "pin": "Article 12, pp 263–264 (PDF pp 281–282)"
+     "pin": "Article 12, pp 263–264 (PDF pp 281–282)",
+     "check": "checked",
+     "checked_on": "2026-12-28",
+     "checked_by": "Maruf Ahmed"
     }
    ],
    "reviewed": "2026-12-28",
-   "new_dates": [
-    "title"
-   ],
+   "new_dates": [],
    "outstanding": [
     "No instrument extending the agreement to other territories has been identified in the sources consulted. This does not establish that no extension existed.",
-    "No earlier amendment has been identified in the sources consulted. UK Treaties Online could not be accessed, so the position remains unconfirmed.",
-    "The title, parties, treaty type and research note have not been verified."
+    "No earlier amendment has been identified in the sources consulted. UK Treaties Online could not be accessed, so the position remains unconfirmed."
    ],
    "end_disputed": "",
    "verification_status": "Partially verified",
-   "still_needs_checking": "No instrument extending the agreement to other territories has been identified in the sources consulted. This does not establish that no extension existed.; No earlier amendment has been identified in the sources consulted. UK Treaties Online could not be accessed, so the position remains unconfirmed.; The title, parties, treaty type and research note have not been verified."
+   "still_needs_checking": "No instrument extending the agreement to other territories has been identified in the sources consulted. This does not establish that no extension existed.; No earlier amendment has been identified in the sources consulted. UK Treaties Online could not be accessed, so the position remains unconfirmed."
   },
   {
    "id": "CAN-EU-2016",
