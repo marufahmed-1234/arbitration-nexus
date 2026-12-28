@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T20:50:17+00:00",
+ "exported": "2026-12-28T21:05:27+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -35,8 +35,10 @@
     }
    ],
    "note": "UNCTAD lists the treaty as in force. The register of the Ministry of Finance of India, accessed on 27 December 2026, gives 7 July 2011 for entry into force and lists no termination date. That is not a confirmation that no notice of termination has been given. India has ended many of its older treaties, so current status must be confirmed with either government.",
-   "check": "needs_checking",
    "assessed": false,
+   "check": "partially_verified",
+   "checked_on": "2026-12-27",
+   "checked_scope": "entries 1 to 4; other parts are outstanding",
    "series": "",
    "registration": "",
    "continuing_ended": "",
@@ -88,11 +90,14 @@
    ],
    "reviewed": "2026-12-27",
    "new_dates": [],
-   "outstanding": [],
+   "outstanding": [
+    "The current status has not been independently confirmed.",
+    "Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
+   ],
    "end_disputed": "",
-   "updated": "2026-12-27",
-   "verification_status": "Needs checking",
-   "still_needs_checking": "whole record"
+   "updated": "2026-12-28",
+   "verification_status": "Partially verified",
+   "still_needs_checking": "The current status has not been independently confirmed.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
   },
   {
    "id": "BGD-TUR-1987",
@@ -127,9 +132,12 @@
     }
    ],
    "note": "Signed at Ankara. The 2012 agreement between the same states replaced this treaty and entered into force on 20 May 2019. The 1987 text contains a ten-year clause for earlier investments. Its relationship with the 2012 agreement has not been decided here.",
-   "check": "needs_checking",
+   "check": "partially_verified",
    "added": "2026-12-27",
    "text_url": "https://www.resmigazete.gov.tr/arsiv/20281.pdf",
+   "checked_on": "2026-12-27",
+   "updated": "2026-12-28",
+   "checked_scope": "entries 1 to 3; other parts are outstanding",
    "assessed": false,
    "series": "",
    "registration": "",
@@ -173,10 +181,13 @@
    ],
    "reviewed": "2026-12-27",
    "new_dates": [],
-   "outstanding": [],
+   "outstanding": [
+    "How the 1987 and 2012 agreements apply together to earlier investments needs further legal analysis.",
+    "Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
+   ],
    "end_disputed": "",
-   "verification_status": "Needs checking",
-   "still_needs_checking": "whole record"
+   "verification_status": "Partially verified",
+   "still_needs_checking": "How the 1987 and 2012 agreements apply together to earlier investments needs further legal analysis.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
   },
   {
    "id": "BGD-TUR-2012",
@@ -211,8 +222,10 @@
     }
    ],
    "note": "Dates match the UN Treaty Series cover page and the UNCTAD list. The treaty replaced the 1987 treaty between the same states. The current status has not been independently confirmed.",
-   "check": "needs_checking",
    "assessed": false,
+   "check": "partially_verified",
+   "checked_on": "2026-12-27",
+   "checked_scope": "entries 1 to 2; other parts are outstanding",
    "series": "",
    "registration": "56047",
    "continuing_ended": "",
@@ -242,11 +255,14 @@
    ],
    "reviewed": "2026-12-27",
    "new_dates": [],
-   "outstanding": [],
+   "outstanding": [
+    "The current status has not been independently confirmed.",
+    "Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
+   ],
    "end_disputed": "",
-   "updated": "2026-12-27",
-   "verification_status": "Needs checking",
-   "still_needs_checking": "whole record"
+   "updated": "2026-12-28",
+   "verification_status": "Partially verified",
+   "still_needs_checking": "The current status has not been independently confirmed.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
   },
   {
    "id": "BGD-GBR-1980",
@@ -281,8 +297,10 @@
     }
    ],
    "note": "The dates and the status match the UNCTAD list. The current status has not been independently confirmed. Entry into force on signature is stated in Article 12.",
-   "check": "needs_checking",
    "assessed": false,
+   "check": "partially_verified",
+   "checked_on": "2026-12-27",
+   "checked_scope": "entries 1 to 2; other parts are outstanding",
    "series": "1212 UNTS 97",
    "registration": "19536",
    "continuing_ended": "",
@@ -312,11 +330,14 @@
    ],
    "reviewed": "2026-12-27",
    "new_dates": [],
-   "outstanding": [],
+   "outstanding": [
+    "The current status has not been independently confirmed.",
+    "Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
+   ],
    "end_disputed": "",
-   "updated": "2026-12-27",
-   "verification_status": "Needs checking",
-   "still_needs_checking": "whole record"
+   "updated": "2026-12-28",
+   "verification_status": "Partially verified",
+   "still_needs_checking": "The current status has not been independently confirmed.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
   },
   {
    "id": "BGD-USA-1986",
@@ -424,7 +445,7 @@
    "added": "2026-12-25",
    "checked_on": "2026-12-25",
    "checked_scope": "signature and termination",
-   "updated": "2026-12-26",
+   "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201995/v1995.pdf",
    "assessed": false,
    "series": "1995 UNTS 257",
@@ -442,7 +463,7 @@
      "pin": "p 258, note 1"
     },
     {
-     "text": "Article 14(2) keeps the provisions in effect for twenty years after termination. This is the authentic English text. The French translation in the same volume says fifteen years (p 280).",
+     "text": "Article 14(2) provided that the provisions would continue in effect for twenty years after termination. This is the authentic English text. The French translation in the same volume says fifteen years (p 280).",
      "label": "1995 UNTS 257, No 34137",
      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201995/v1995.pdf",
      "pin": "Article 14(2), p 264"
@@ -518,7 +539,7 @@
      "pin": "entry for Slovenia, indexed extract"
     },
     {
-     "text": "Ratification at national level and notification to the Council are two different steps. The Library of Parliament of Canada counted 18 Member States as having ratified by 30 October 2026, because it counts Slovenia from its national procedure in 2026. The register counted Slovenia only from 5 November 2026. Both lists now leave the same nine States: Belgium, Bulgaria, Cyprus, France, Greece, Hungary, Ireland, Italy and Poland.",
+     "text": "Ratification at national level and notification to the Council are two different steps. The Library of Parliament of Canada counted 18 Member States as having ratified by 30 October 2026, because it counts Slovenia from its national procedure in 2026. The register counted Slovenia only from 5 November 2026. If that later information is confirmed in the register, both lists leave the same nine States: Belgium, Bulgaria, Cyprus, France, Greece, Hungary, Ireland, Italy and Poland.",
      "label": "HillNotes, Library of Parliament of Canada, 30 October 2026",
      "url": "https://hillnotes.ca/2026/10/30/ratifying-the-canada-european-union-comprehensive-economic-and-trade-agreement-some-recent-developments-2/",
      "pin": "ratification status"
@@ -770,7 +791,7 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "The third sentence of Article 14 keeps the provisions in effect for fifteen years after the date of termination, for investments made while the agreement was in force, without prejudice to the application thereafter of the rules of general international law.",
+     "text": "The third sentence of Article 14 provided that the provisions would continue in effect for fifteen years after the date of termination, for investments made while the agreement was in force, without prejudice to the application thereafter of the rules of general international law.",
      "label": "1765 UNTS 3, No 30681",
      "url": "https://treaties.un.org/doc/publication/unts/volume%201765/volume-1765-i-30681-english.pdf",
      "pin": "Article 14, pp 9–10",
@@ -997,7 +1018,7 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "Article 16 keeps the provisions in effect for fifteen years after termination, for investments made while the agreement was in force, without prejudice to the application thereafter of the rules of general international law.",
+     "text": "Article 16 provided that the provisions would continue in effect for fifteen years after termination, for investments made while the agreement was in force, without prejudice to the application thereafter of the rules of general international law.",
      "label": "1792 UNTS 121, No 31088",
      "url": "https://treaties.un.org/doc/publication/unts/volume%201792/volume-1792-i-31088-english.pdf",
      "pin": "Article 16, p 128",
@@ -1074,10 +1095,12 @@
     }
    ],
    "note": "Signed at London. Four dates must be kept apart. The agreement was signed on 8 December 1987 and entered into force on 14 April 1988. It was terminated with effect from 22 November 2019, after notice given by Poland on 22 November 2018. Its termination did not end its effects at once, because Article 13 provided that the treaty’s provisions would continue to apply for fifteen years to investments made while it was in force. A separate agreement between the two States ended those continuing effects earlier, on 1 June 2026.",
-   "check": "needs_checking",
+   "check": "partially_verified",
    "added": "2026-12-25",
    "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/publication/unts/volume%201556/volume-1556-i-27046-english.pdf",
+   "checked_on": "2026-12-28",
+   "checked_scope": "entries 1 to 6; other parts are outstanding",
    "assessed": false,
    "series": "1556 UNTS 203",
    "registration": "27046",
@@ -1097,7 +1120,7 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "Article 13 provides that the treaty provisions continue to apply for fifteen years after termination to investments made while the agreement was in force, without prejudice to the subsequent application of general international law.",
+     "text": "Article 13 provided that the treaty provisions would continue to apply for fifteen years after termination to investments made while the agreement was in force, without prejudice to the subsequent application of general international law.",
      "label": "1556 UNTS 203, No 27046",
      "url": "https://treaties.un.org/doc/publication/unts/volume%201556/volume-1556-i-27046-english.pdf",
      "pin": "Article 13, p 209",
@@ -1148,10 +1171,16 @@
    ],
    "reviewed": "2026-12-26",
    "new_dates": [],
-   "outstanding": [],
+   "outstanding": [
+    "Territorial extensions under Article 11 have not been confirmed, either way.",
+    "Earlier amendments have not been confirmed, either way.",
+    "The date of 1 June 2026 and the notification dates have not been confirmed by an official United Kingdom source.",
+    "The Polish originals have been read only in unofficial translation.",
+    "Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
+   ],
    "end_disputed": "",
-   "verification_status": "Needs checking",
-   "still_needs_checking": "whole record"
+   "verification_status": "Partially verified",
+   "still_needs_checking": "Territorial extensions under Article 11 have not been confirmed, either way.; Earlier amendments have not been confirmed, either way.; The date of 1 June 2026 and the notification dates have not been confirmed by an official United Kingdom source.; The Polish originals have been read only in unofficial translation.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
   },
   {
    "id": "GBR-SVN-1996",
@@ -1186,7 +1215,7 @@
    "added": "2026-12-25",
    "checked_on": "2026-12-25",
    "checked_scope": "signature and termination",
-   "updated": "2026-12-26",
+   "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202076/v2076.pdf",
    "assessed": false,
    "series": "2076 UNTS 175",
@@ -1204,7 +1233,7 @@
      "pin": "p 175"
     },
     {
-     "text": "Article 15 keeps the provisions in effect for twenty years after termination, for investments made while the agreement was in force.",
+     "text": "Article 15 provided that the provisions would continue in effect for twenty years after termination, for investments made while the agreement was in force.",
      "label": "2076 UNTS 175, No 35985",
      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202076/v2076.pdf",
      "pin": "Article 15, pp 181–182"
