@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T19:21:59+00:00",
+ "exported": "2026-12-28T19:32:00+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -688,15 +688,19 @@
      "url": "https://www.gov.uk/government/publications/ukczech-republic-agreement-on-termination-of-the-agreement-between-the-uk-and-the-czech-and-slovak-federal-republic-for-the-promotion-and-protection-o"
     },
     {
-     "label": "Czech Ministry of Finance: entry into force of the termination agreement (in Czech), giving 1 March 2025",
+     "label": "Czech Ministry of Finance announcement of 30 May 2025: entry into force of the termination agreement (in Czech), giving 1 March 2025",
      "url": "https://mf.gov.cz/cs/zahranici-a-eu/dohody-o-podpore-a-ochrane-investic/aktualni-informace-a-dokumenty/2025/vstup-v-platnost-dohody-mezi-cr-a-spojenym-kralovs-59973"
     },
     {
      "label": "Czech Ministry of Foreign Affairs treaty database: announcement No 145/2025 (in Czech), giving 1 March 2025",
      "url": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/evropa/velka_britanie/smlouvy"
+    },
+    {
+     "label": "Czech Ministry of Foreign Affairs announcement No 145/2025 Sb., as reproduced by an unofficial legal database (in Czech), giving 1 March 2025",
+     "url": "https://my.stll.app/law/cze/statutes/145-2025-sb-o-sjednani-dohody-mezi-ceskou-republikou-a-spojenym-kralovstvim-velke-britanie-a-severniho-irska-o-ukonceni-platnosti-dohody-mezi-vladou-ceske-a-slovenske-federativni-republiky-a-vladou-spojeneho-kralovstvi-velke-britanie-a-severniho-irska-o-po"
     }
    ],
-   "note": "Made at Prague with the Czech and Slovak Federal Republic, with a protocol, and amended by an exchange of notes of 23 August and 24 October 1991. The termination agreement with the Czech Republic was made at Prague on 4 and 12 May 2021. UK Treaty Series No. 22 (2026) states that it entered into force on 1 February 2025. The Czech Ministry of Finance states 1 March 2025, and Czech Ministry of Foreign Affairs announcement No 145/2025, as recorded in its treaty database, gives the same date. This record does not yet say which is correct. The United Kingdom ended the agreement with Slovakia separately, in Treaty Series No. 8 (2023).",
+   "note": "Made at Prague with the Czech and Slovak Federal Republic, with a protocol, and amended by an exchange of notes of 23 August and 24 October 1991. The termination agreement with the Czech Republic was made at Prague on 4 and 12 May 2021. UK Treaty Series No. 22 (2026) states that it entered into force on 1 February 2025. The Czech Ministry of Finance states 1 March 2025, and Czech Ministry of Foreign Affairs announcement No 145/2025 gives the same date. This record does not yet say which is correct. The United Kingdom ended the agreement with Slovakia separately, in Treaty Series No. 8 (2023).",
    "check": "partially_verified",
    "added": "2026-12-25",
    "checked_on": "2026-12-28",
@@ -722,16 +726,28 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "The third sentence of Article 14 keeps the provisions in effect for fifteen years after termination, for investments made while the agreement was in force.",
+     "text": "A Protocol signed on the same day limited, for the Czech and Slovak Federal Republic, the unrestricted transfer of payments relating to investment returns and loan repayments under Article 6. In any one year it was permitted only up to 20% of the value of the United Kingdom investor's investment, taken at the date the investment was admitted. Transfers from the convertible currency account of a company in which an investor owns shares were excluded from this limit. The Protocol was due to end on 31 December 1994 unless the parties agreed in writing on an earlier term.",
      "label": "1765 UNTS 3, No 30681",
      "url": "https://treaties.un.org/doc/publication/unts/volume%201765/volume-1765-i-30681-english.pdf",
-     "pin": "Article 14, p 9"
+     "pin": "Protocol, p 11"
+    },
+    {
+     "text": "By an exchange of notes of 23 August and 24 October 1991, the parties agreed that the Protocol would not be an integral part of the Agreement and would be regarded as of no effect.",
+     "label": "1765 UNTS 3, No 30681",
+     "url": "https://treaties.un.org/doc/publication/unts/volume%201765/volume-1765-i-30681-english.pdf",
+     "pin": "pp 20–21"
+    },
+    {
+     "text": "The third sentence of Article 14 keeps the provisions in effect for fifteen years after the date of termination, for investments made while the agreement was in force, without prejudice to the application thereafter of the rules of general international law.",
+     "label": "1765 UNTS 3, No 30681",
+     "url": "https://treaties.un.org/doc/publication/unts/volume%201765/volume-1765-i-30681-english.pdf",
+     "pin": "Article 14, pp 9–10"
     },
     {
      "text": "The termination agreement with the Czech Republic provides that, notwithstanding the third sentence of Article 14, the provisions cease to have effect for investments made while the agreement was in force. Official sources give different dates for its entry into force: 1 February 2025 (United Kingdom) or 1 March 2025 (Czech Republic).",
      "label": "Treaty Series No. 22 (2026), CP 1588",
      "url": "https://assets.publishing.service.gov.uk/media/6a0c5061229555d0fe826837/TS_22.2026_UK_Czech_Rep_Agreement_Termination_Promotion_Protection_Investments.pdf",
-     "pin": "Note No. 1, para 2, p 3; 1 February 2025 on p 1",
+     "pin": "Note No. 1, para 2, p 3; Note No. 2, pp 4–5; 1 February 2025 on p 1",
      "also": {
       "label": "Czech Ministry of Foreign Affairs announcement No 145/2025, as recorded in its treaty database (in Czech), giving 1 March 2025",
       "url": "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/evropa/velka_britanie/smlouvy"
