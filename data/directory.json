@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T18:16:07+00:00",
+ "exported": "2026-12-28T18:24:18+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -886,7 +886,7 @@
    "added": "2026-12-25",
    "checked_on": "2026-12-25",
    "checked_scope": "signature and termination",
-   "updated": "2026-12-26",
+   "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/publication/unts/volume%201792/volume-1792-i-31088-english.pdf",
    "assessed": false,
    "series": "1792 UNTS 121",
@@ -901,7 +901,10 @@
      "text": "Entered into force on 21 September 1993.",
      "label": "1792 UNTS 121, No 31088",
      "url": "https://treaties.un.org/doc/publication/unts/volume%201792/volume-1792-i-31088-english.pdf",
-     "pin": "p 122, note 1"
+     "pin": "p 122, note 1",
+     "check": "checked",
+     "checked_on": "2026-12-28",
+     "checked_by": "Maruf Ahmed"
     },
     {
      "text": "Article 16 keeps the provisions in effect for fifteen years after termination, for investments made while the agreement was in force.",
@@ -922,7 +925,7 @@
     "title"
    ],
    "verification_status": "Verified by the Founder and Editor",
-   "still_needs_checking": "official title; entry into force date; 3 added points"
+   "still_needs_checking": "official title; entry into force date; 2 added points"
   },
   {
    "id": "GBR-POL",
