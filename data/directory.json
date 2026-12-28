@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T18:30:16+00:00",
+ "exported": "2026-12-28T18:42:13+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -88,6 +88,7 @@
    ],
    "reviewed": "2026-12-27",
    "new_dates": [],
+   "outstanding": [],
    "updated": "2026-12-27",
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
@@ -171,6 +172,7 @@
    ],
    "reviewed": "2026-12-27",
    "new_dates": [],
+   "outstanding": [],
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -238,6 +240,7 @@
    ],
    "reviewed": "2026-12-27",
    "new_dates": [],
+   "outstanding": [],
    "updated": "2026-12-27",
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
@@ -306,6 +309,7 @@
    ],
    "reviewed": "2026-12-27",
    "new_dates": [],
+   "outstanding": [],
    "updated": "2026-12-27",
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
@@ -378,6 +382,7 @@
    ],
    "reviewed": "2026-12-26",
    "new_dates": [],
+   "outstanding": [],
    "verification_status": "Verified by the Founder and Editor",
    "still_needs_checking": ""
   },
@@ -449,6 +454,7 @@
     "in_force",
     "title"
    ],
+   "outstanding": [],
    "verification_status": "Verified by the Founder and Editor",
    "still_needs_checking": "official title; entry into force date; 3 added points"
   },
@@ -514,6 +520,7 @@
    ],
    "reviewed": "2026-12-26",
    "new_dates": [],
+   "outstanding": [],
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -568,6 +575,7 @@
    ],
    "reviewed": "2026-12-26",
    "new_dates": [],
+   "outstanding": [],
    "verification_status": "Verified by the Founder and Editor",
    "still_needs_checking": "1 added point"
   },
@@ -639,6 +647,7 @@
     "in_force",
     "title"
    ],
+   "outstanding": [],
    "verification_status": "Verified by the Founder and Editor",
    "still_needs_checking": "official title; entry into force date; 3 added points"
   },
@@ -710,6 +719,7 @@
     "in_force",
     "title"
    ],
+   "outstanding": [],
    "verification_status": "Verified by the Founder and Editor",
    "still_needs_checking": "official title; entry into force date; 3 added points"
   },
@@ -777,6 +787,7 @@
    ],
    "reviewed": "2026-12-26",
    "new_dates": [],
+   "outstanding": [],
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -850,6 +861,7 @@
    ],
    "reviewed": "2026-12-26",
    "new_dates": [],
+   "outstanding": [],
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -882,10 +894,10 @@
     }
    ],
    "note": "Signed at Vilnius. The termination agreement was made at Vilnius on 18 May and 1 July 2021 and entered into force on 12 March 2025. These dates are stated on page 1 of Treaty Series No. 5 (2026), checked on 25 December 2026.",
-   "check": "checked",
+   "check": "partially_verified",
    "added": "2026-12-25",
-   "checked_on": "2026-12-25",
-   "checked_scope": "signature and termination",
+   "checked_on": "2026-12-28",
+   "checked_scope": "signature and termination (25 December 2026); entries 1 and 2 (28 December 2026)",
    "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/publication/unts/volume%201792/volume-1792-i-31088-english.pdf",
    "assessed": false,
@@ -926,8 +938,13 @@
    "new_dates": [
     "title"
    ],
-   "verification_status": "Verified by the Founder and Editor",
-   "still_needs_checking": "official title; 1 added point"
+   "outstanding": [
+    "Entry 3, on the 2021 termination agreement, has not yet been verified.",
+    "Territorial extensions under Article 14 have not been confirmed, either way.",
+    "Earlier amendments have not been confirmed, either way."
+   ],
+   "verification_status": "Partially verified",
+   "still_needs_checking": "Entry 3, on the 2021 termination agreement, has not yet been verified.; Territorial extensions under Article 14 have not been confirmed, either way.; Earlier amendments have not been confirmed, either way."
   },
   {
    "id": "GBR-POL",
@@ -1052,6 +1069,7 @@
    ],
    "reviewed": "2026-12-26",
    "new_dates": [],
+   "outstanding": [],
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -1123,6 +1141,7 @@
     "in_force",
     "title"
    ],
+   "outstanding": [],
    "verification_status": "Verified by the Founder and Editor",
    "still_needs_checking": "official title; entry into force date; 3 added points"
   }
