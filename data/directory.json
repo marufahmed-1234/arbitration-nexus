@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T18:42:13+00:00",
+ "exported": "2026-12-28T18:52:29+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -897,7 +897,7 @@
    "check": "partially_verified",
    "added": "2026-12-25",
    "checked_on": "2026-12-28",
-   "checked_scope": "signature and termination (25 December 2026); entries 1 and 2 (28 December 2026)",
+   "checked_scope": "signature and termination (25 December 2026); entries 1 to 3 (28 December 2026)",
    "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/publication/unts/volume%201792/volume-1792-i-31088-english.pdf",
    "assessed": false,
@@ -928,10 +928,13 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "The termination agreement provides that, notwithstanding Article 16, the provisions cease to have effect for investments made while the agreement was in force. It entered into force on 12 March 2025.",
+     "text": "By an exchange of notes of 18 May and 1 July 2021, the United Kingdom and Lithuania agreed to terminate the 1993 treaty expressly and, notwithstanding Article 16, to end the effect of its provisions for investments made while it was in force. This agreement entered into force on 12 March 2025.",
      "label": "Treaty Series No. 5 (2026)",
      "url": "https://assets.publishing.service.gov.uk/media/6981e8d38c1e89ed1e91bb73/TS_5.2026_UK_Lithuania_Agreement_Termination_Promotion_Protection_Investments.pdf",
-     "pin": "Note No. 1, para 2, p 3; date on p 1"
+     "pin": "Note No. 1, points 1 and 2, p 3; Note No. 2, p 4; date of entry into force on p 1",
+     "check": "checked",
+     "checked_on": "2026-12-28",
+     "checked_by": "Maruf Ahmed"
     }
    ],
    "reviewed": "2026-12-26",
@@ -939,12 +942,11 @@
     "title"
    ],
    "outstanding": [
-    "Entry 3, on the 2021 termination agreement, has not yet been verified.",
     "Territorial extensions under Article 14 have not been confirmed, either way.",
     "Earlier amendments have not been confirmed, either way."
    ],
    "verification_status": "Partially verified",
-   "still_needs_checking": "Entry 3, on the 2021 termination agreement, has not yet been verified.; Territorial extensions under Article 14 have not been confirmed, either way.; Earlier amendments have not been confirmed, either way."
+   "still_needs_checking": "Territorial extensions under Article 14 have not been confirmed, either way.; Earlier amendments have not been confirmed, either way."
   },
   {
    "id": "GBR-POL",
