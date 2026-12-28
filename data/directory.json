@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T21:46:39+00:00",
+ "exported": "2026-12-28T21:59:11+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -443,8 +443,8 @@
    "note": "Signed at London. The termination agreement was signed at London on 16 September 2025 and entered into force on 1 January 2026. These dates are stated on page 1 of Treaty Series No. 18 (2026), checked on 25 December 2026. The termination agreement also ends the continuing protection of existing investments under Article 14(2) of the 1995 agreement.",
    "check": "checked",
    "added": "2026-12-25",
-   "checked_on": "2026-12-25",
-   "checked_scope": "signature and termination",
+   "checked_on": "2026-12-28",
+   "checked_scope": "signature and termination (25 December 2026); entry 1 (28 December 2026)",
    "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201995/v1995.pdf",
    "assessed": false,
@@ -460,7 +460,10 @@
      "text": "Entered into force on 24 June 1997, on the exchange of instruments of ratification.",
      "label": "1995 UNTS 257, No 34137",
      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201995/v1995.pdf",
-     "pin": "p 258, note 1"
+     "pin": "p 258, note 1",
+     "check": "checked",
+     "checked_on": "2026-12-28",
+     "checked_by": "Maruf Ahmed"
     },
     {
      "text": "Article 14(2) provided that the provisions would continue in effect for twenty years after termination. This is the authentic English text. The French translation in the same volume says fifteen years (p 280).",
@@ -483,7 +486,7 @@
    "outstanding": [],
    "end_disputed": "",
    "verification_status": "Verified by the Founder and Editor",
-   "still_needs_checking": "official title; entry into force date; 3 added points"
+   "still_needs_checking": "official title; entry into force date; 2 added points"
   },
   {
    "id": "CAN-EU-2016",
