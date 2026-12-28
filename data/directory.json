@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T20:20:00+00:00",
+ "exported": "2026-12-28T20:29:30+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -617,13 +617,17 @@
     {
      "label": "United Nations Treaty Collection, registration record No 35240 (registered 28 October 1998)",
      "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028009bf14&clang=_en"
+    },
+    {
+     "label": "Croatia, Narodne novine, Međunarodni ugovori No 2/2025 (7 April 2025), p 88, notices 12 and 13 (in Croatian)",
+     "url": "https://narodne-novine.nn.hr/eli/medunarodni/2025/2/pdf"
     }
    ],
    "note": "Signed at London. The termination agreement was made by an exchange of notes at Zagreb on 9 and 10 December 2024 and entered into force on 17 March 2025. Paragraph 2 provides that Article 14 of the 1997 agreement has no legal effect after that date. Source: Treaty Series No. 20 (2026), pages 1, 3 and 4, checked on 25 December 2026.",
    "check": "partially_verified",
    "added": "2026-12-25",
    "checked_on": "2026-12-28",
-   "checked_scope": "entries 1 and 2 (28 December 2026); the termination was checked on 25 December 2026",
+   "checked_scope": "entries 1 to 3 (28 December 2026); territorial extensions and earlier amendments are outstanding",
    "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202038/v2038.pdf",
    "assessed": false,
@@ -654,22 +658,28 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "The termination agreement provides that Article 14 has no legal effect after the termination agreement enters into force. It entered into force on 17 March 2025.",
+     "text": "The termination agreement, made by an exchange of notes of 9 and 10 December 2024, entered into force on 17 March 2025. Paragraph 2 provides that Article 14 of the 1997 agreement shall not produce any legal effects after the termination agreement enters into force.",
      "label": "Treaty Series No. 20 (2026), CP 1572",
      "url": "https://www.gov.uk/government/publications/ukcroatia-agreement-on-termination-of-the-agreement-for-the-promotion-and-protection-of-investments-done-at-london-on-11-march-1997-ts-no202026",
-     "pin": "Note No. 1, para 2, PDF p 4; date on p 1"
+     "pin": "Notes Nos. 1 and 2, PDF pp 3–4 (para 2 on p 4); date on p 1",
+     "also": {
+      "label": "Narodne novine, Međunarodni ugovori No 2/2025, p 88, notices 12 and 13 (in Croatian)",
+      "url": "https://narodne-novine.nn.hr/eli/medunarodni/2025/2/pdf"
+     },
+     "check": "checked",
+     "checked_on": "2026-12-28",
+     "checked_by": "Maruf Ahmed"
     }
    ],
    "reviewed": "2026-12-28",
    "new_dates": [],
    "outstanding": [
-    "The wording on the termination agreement, shown below, has not yet been verified.",
     "Territorial extensions under Article 12 have not been confirmed, either way.",
-    "Whether the 1997 agreement was amended has not been checked."
+    "Whether the 1997 agreement was amended before its termination has not been confirmed, either way."
    ],
    "end_disputed": "",
    "verification_status": "Partially verified",
-   "still_needs_checking": "The wording on the termination agreement, shown below, has not yet been verified.; Territorial extensions under Article 12 have not been confirmed, either way.; Whether the 1997 agreement was amended has not been checked."
+   "still_needs_checking": "Territorial extensions under Article 12 have not been confirmed, either way.; Whether the 1997 agreement was amended before its termination has not been confirmed, either way."
   },
   {
    "id": "CSK-GBR",
