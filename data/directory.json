@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T21:37:45+00:00",
+ "exported": "2026-12-28T21:46:39+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -1004,7 +1004,7 @@
    "check": "partially_verified",
    "added": "2026-12-25",
    "checked_on": "2026-12-28",
-   "checked_scope": "signature and termination (25 December 2026); entries 1 to 3 (28 December 2026)",
+   "checked_scope": "signature and termination (25 December 2026); entries 1 to 4 (28 December 2026)",
    "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/publication/unts/volume%201792/volume-1792-i-31088-english.pdf",
    "assessed": false,
@@ -1044,11 +1044,13 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "A Lithuanian Foreign Ministry notice of 3 March 2025 corrects the date on which the termination agreement entered into force: 12 March 2025, not 13 March 2025. The notice is in Lithuanian.",
+     "text": "A Lithuanian Foreign Ministry notice of 3 March 2025 corrects the date on which the termination agreement entered into force: 12 March 2025, not 13 March 2025. The notice is in Lithuanian and was read in translation.",
      "label": "Ministry notice No. (22.35E)3-1312 of 3 March 2025 (in Lithuanian)",
      "url": "https://www.e-tar.lt/portal/lt/legalAct/3e4980c3f83e11ef8619bb348379608d",
      "pin": "Register of Legal Acts, TAR 2025, No 3605",
-     "check": "needs_checking"
+     "check": "checked",
+     "checked_on": "2026-12-28",
+     "checked_by": "Maruf Ahmed"
     }
    ],
    "reviewed": "2026-12-26",
