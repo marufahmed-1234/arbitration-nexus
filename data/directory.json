@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T18:04:34+00:00",
+ "exported": "2026-12-28T18:16:07+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -946,6 +946,14 @@
     {
      "label": "United Nations Treaty Series, vol 1556, p 203, No 27046",
      "url": "https://treaties.un.org/doc/publication/unts/volume%201556/volume-1556-i-27046-english.pdf"
+    },
+    {
+     "label": "Journal of Laws of Poland 1988, No 12, item 93 (in Polish): original treaty text, published 10 May 1988",
+     "url": "https://api.sejm.gov.pl/eli/acts/DU/1988/93/text.pdf"
+    },
+    {
+     "label": "Polish legislation database record for 1988 item 93 (in Polish): later status information, not part of the 1988 text, accessed 28 December 2026",
+     "url": "https://eli.gov.pl/eli/DU/1988/93/ogl/pol"
     },
     {
      "label": "GOV.UK, CS Poland No.1/2025",
