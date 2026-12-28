@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T20:13:37+00:00",
+ "exported": "2026-12-28T20:20:00+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -623,7 +623,7 @@
    "check": "partially_verified",
    "added": "2026-12-25",
    "checked_on": "2026-12-28",
-   "checked_scope": "entry 1 (28 December 2026); the termination was checked on 25 December 2026",
+   "checked_scope": "entries 1 and 2 (28 December 2026); the termination was checked on 25 December 2026",
    "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202038/v2038.pdf",
    "assessed": false,
@@ -645,10 +645,13 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "Article 14 keeps the provisions in effect for twenty years after denunciation, for investments made while the agreement was in force.",
+     "text": "Article 14 provided that the provisions would continue in effect for twenty years after the date of denunciation, for investments made while the agreement was in force, without prejudice to the application thereafter of the rules of general international law.",
      "label": "2038 UNTS 91, No 35240",
      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202038/v2038.pdf",
-     "pin": "Article 14, p 102"
+     "pin": "Article 14, p 102",
+     "check": "checked",
+     "checked_on": "2026-12-28",
+     "checked_by": "Maruf Ahmed"
     },
     {
      "text": "The termination agreement provides that Article 14 has no legal effect after the termination agreement enters into force. It entered into force on 17 March 2025.",
@@ -660,13 +663,13 @@
    "reviewed": "2026-12-28",
    "new_dates": [],
    "outstanding": [
-    "The wording on Article 14 and on the termination agreement, shown below, has not yet been verified point by point.",
+    "The wording on the termination agreement, shown below, has not yet been verified.",
     "Territorial extensions under Article 12 have not been confirmed, either way.",
     "Whether the 1997 agreement was amended has not been checked."
    ],
    "end_disputed": "",
    "verification_status": "Partially verified",
-   "still_needs_checking": "The wording on Article 14 and on the termination agreement, shown below, has not yet been verified point by point.; Territorial extensions under Article 12 have not been confirmed, either way.; Whether the 1997 agreement was amended has not been checked."
+   "still_needs_checking": "The wording on the termination agreement, shown below, has not yet been verified.; Territorial extensions under Article 12 have not been confirmed, either way.; Whether the 1997 agreement was amended has not been checked."
   },
   {
    "id": "CSK-GBR",
