@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T22:35:33+00:00",
+ "exported": "2026-12-28T22:43:29+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -444,7 +444,7 @@
    "check": "partially_verified",
    "added": "2026-12-25",
    "checked_on": "2026-12-28",
-   "checked_scope": "signature and termination (25 December 2026); entries 1 and 2 (28 December 2026)",
+   "checked_scope": "signature and termination (25 December 2026); entries 1 to 3 (28 December 2026)",
    "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201995/v1995.pdf",
    "assessed": false,
@@ -475,10 +475,13 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "Article 2 of the termination agreement provides that, notwithstanding Article 14(2), the 1995 agreement has no legal effect for investments to which it applied. The termination agreement entered into force on 1 January 2026.",
+     "text": "Article 1 of the termination agreement expressly terminates the 1995 agreement. Article 2 provides that, notwithstanding Article 14(2), after the termination agreement enters into force, the 1995 agreement produces no legal effects for investments to which it applied. The termination agreement entered into force on 1 January 2026.",
      "label": "Treaty Series No. 18 (2026), CP 1568",
      "url": "https://assets.publishing.service.gov.uk/media/69e0b183f5069cdc548688d3/TS_18.2026_UK_Bulgaria_Agreement_Termination_Promotion_Protection_Investments.pdf",
-     "pin": "Article 2, p 3; date on p 1"
+     "pin": "Articles 1 and 2, PDF page 3; entry into force date, PDF page 1",
+     "check": "checked",
+     "checked_on": "2026-12-28",
+     "checked_by": "Maruf Ahmed"
     }
    ],
    "reviewed": "2026-12-26",
@@ -486,13 +489,12 @@
     "title"
    ],
    "outstanding": [
-    "Entry 3, on the termination agreement, has not yet been verified point by point.",
     "Earlier amendments and territorial extensions under Article 12 have not yet been checked.",
-    "Apart from entries 1 and 2 and the signature and termination dates, the record has not been verified. This includes the title, parties, treaty type and research note."
+    "Apart from entries 1 to 3 and the signature and termination dates, the record has not been verified. This includes the title, parties, treaty type and research note."
    ],
    "end_disputed": "",
    "verification_status": "Partially verified",
-   "still_needs_checking": "Entry 3, on the termination agreement, has not yet been verified point by point.; Earlier amendments and territorial extensions under Article 12 have not yet been checked.; Apart from entries 1 and 2 and the signature and termination dates, the record has not been verified. This includes the title, parties, treaty type and research note."
+   "still_needs_checking": "Earlier amendments and territorial extensions under Article 12 have not yet been checked.; Apart from entries 1 to 3 and the signature and termination dates, the record has not been verified. This includes the title, parties, treaty type and research note."
   },
   {
    "id": "CAN-EU-2016",
