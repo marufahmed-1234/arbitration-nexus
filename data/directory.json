@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T20:29:30+00:00",
+ "exported": "2026-12-28T20:50:17+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -621,6 +621,10 @@
     {
      "label": "Croatia, Narodne novine, Međunarodni ugovori No 2/2025 (7 April 2025), p 88, notices 12 and 13 (in Croatian)",
      "url": "https://narodne-novine.nn.hr/eli/medunarodni/2025/2/pdf"
+    },
+    {
+     "label": "Croatia, Ministry of Foreign and European Affairs, table of bilateral treaties with the United Kingdom (in Croatian), accessed 28 December 2026",
+     "url": "https://mvep.gov.hr/print.aspx?id=21905&country=142&url=print"
     }
    ],
    "note": "Signed at London. The termination agreement was made by an exchange of notes at Zagreb on 9 and 10 December 2024 and entered into force on 17 March 2025. Paragraph 2 provides that Article 14 of the 1997 agreement has no legal effect after that date. Source: Treaty Series No. 20 (2026), pages 1, 3 and 4, checked on 25 December 2026.",
@@ -674,12 +678,13 @@
    "reviewed": "2026-12-28",
    "new_dates": [],
    "outstanding": [
-    "Territorial extensions under Article 12 have not been confirmed, either way.",
-    "Whether the 1997 agreement was amended before its termination has not been confirmed, either way."
+    "Amendments: none found in the sources checked on 28 December 2026. This does not confirm that none was made.",
+    "Territorial extensions (Article 12): none found in the sources checked on 28 December 2026. This does not confirm that none was made.",
+    "Sources checked: UN registration record No 35240, Treaty Series No. 20 (2026) and Croatia’s official treaty table. UK Treaties Online could not be accessed."
    ],
    "end_disputed": "",
    "verification_status": "Partially verified",
-   "still_needs_checking": "Territorial extensions under Article 12 have not been confirmed, either way.; Whether the 1997 agreement was amended before its termination has not been confirmed, either way."
+   "still_needs_checking": "Amendments: none found in the sources checked on 28 December 2026. This does not confirm that none was made.; Territorial extensions (Article 12): none found in the sources checked on 28 December 2026. This does not confirm that none was made.; Sources checked: UN registration record No 35240, Treaty Series No. 20 (2026) and Croatia’s official treaty table. UK Treaties Online could not be accessed."
   },
   {
    "id": "CSK-GBR",
