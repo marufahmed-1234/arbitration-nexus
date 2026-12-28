@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T21:05:27+00:00",
+ "exported": "2026-12-28T21:37:45+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -990,6 +990,14 @@
     {
      "label": "GOV.UK, CS Lithuania No.1/2024",
      "url": "https://www.gov.uk/government/publications/uklithuania-agreement-on-termination-of-the-agreement-between-the-uk-and-the-republic-of-lithuania-for-the-promotion-and-protection-of-investments"
+    },
+    {
+     "label": "Lithuanian Register of Legal Acts, record of the 1993 treaty (in Lithuanian)",
+     "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.94BF938CB232"
+    },
+    {
+     "label": "Lithuanian Foreign Ministry, treaties with the United Kingdom",
+     "url": "https://www.urm.lt/en/treaties/bilateral/united-kingdom/1302"
     }
    ],
    "note": "Signed at Vilnius. The termination agreement was made at Vilnius on 18 May and 1 July 2021 and entered into force on 12 March 2025. These dates are stated on page 1 of Treaty Series No. 5 (2026), checked on 25 December 2026.",
@@ -1034,17 +1042,24 @@
      "check": "checked",
      "checked_on": "2026-12-28",
      "checked_by": "Maruf Ahmed"
+    },
+    {
+     "text": "A Lithuanian Foreign Ministry notice of 3 March 2025 corrects the date on which the termination agreement entered into force: 12 March 2025, not 13 March 2025. The notice is in Lithuanian.",
+     "label": "Ministry notice No. (22.35E)3-1312 of 3 March 2025 (in Lithuanian)",
+     "url": "https://www.e-tar.lt/portal/lt/legalAct/3e4980c3f83e11ef8619bb348379608d",
+     "pin": "Register of Legal Acts, TAR 2025, No 3605",
+     "check": "needs_checking"
     }
    ],
    "reviewed": "2026-12-26",
    "new_dates": [],
    "outstanding": [
-    "Territorial extensions under Article 14 have not been confirmed, either way.",
-    "Earlier amendments have not been confirmed, either way."
+    "Earlier amendments have not been confirmed, either way. None was found: Lithuania’s Register of Legal Acts shows 0 amendments, and the Lithuanian Foreign Ministry’s treaty list shows none (both accessed 28 December 2026). This does not prove that none exists.",
+    "Territorial extensions under Article 14 have not been confirmed, either way. Article 14 allowed extension by exchange of notes. No such exchange was found among the register’s related documents or on the Ministry’s list. UK Treaties Online could not be accessed."
    ],
    "end_disputed": "",
    "verification_status": "Partially verified",
-   "still_needs_checking": "Territorial extensions under Article 14 have not been confirmed, either way.; Earlier amendments have not been confirmed, either way."
+   "still_needs_checking": "Earlier amendments have not been confirmed, either way. None was found: Lithuania’s Register of Legal Acts shows 0 amendments, and the Lithuanian Foreign Ministry’s treaty list shows none (both accessed 28 December 2026). This does not prove that none exists.; Territorial extensions under Article 14 have not been confirmed, either way. Article 14 allowed extension by exchange of notes. No such exchange was found among the register’s related documents or on the Ministry’s list. UK Treaties Online could not be accessed."
   },
   {
    "id": "GBR-POL",
