@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-28T22:55:11+00:00",
+ "exported": "2026-12-28T22:57:10+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -442,9 +442,13 @@
     {
      "label": "Bulgarian State Gazette No 7 of 20 January 2026, p 6 (in Bulgarian)",
      "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=240587"
+    },
+    {
+     "label": "United Nations Treaty Series, 1995 UNTS 257, No 34137",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201995/v1995.pdf"
     }
    ],
-   "note": "Signed at London. The termination agreement was signed at London on 16 September 2025 and entered into force on 1 January 2026. These dates are stated on page 1 of Treaty Series No. 18 (2026), checked on 25 December 2026. The termination agreement also ends the continuing protection of existing investments under Article 14(2) of the 1995 agreement.",
+   "note": "Signed at London. The termination agreement was signed at London on 16 September 2025 and entered into force on 1 January 2026. These dates are stated on page 1 of Treaty Series No. 18 (2026), checked on 25 December 2026. The termination agreement also ends the continuing protection of investments to which the 1995 agreement applied under Article 14(2) of the 1995 agreement.",
    "check": "partially_verified",
    "added": "2026-12-25",
    "checked_on": "2026-12-28",
@@ -500,7 +504,7 @@
      "pin": "Article 12, pp 263–264 (PDF pp 281–282)"
     }
    ],
-   "reviewed": "2026-12-26",
+   "reviewed": "2026-12-28",
    "new_dates": [
     "title"
    ],
