@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-27T13:38:30+00:00",
+ "exported": "2026-12-28T17:58:58+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -1018,7 +1018,10 @@
      "text": "The 2025 agreement was laid before the United Kingdom Parliament on 23 October 2025. Parliamentary scrutiny concluded on 3 December 2025, and the Government could then ratify it. The Parliament record does not confirm ratification or entry into force.",
      "label": "UK Parliament, treaty record for CP 1416",
      "url": "https://treaties.parliament.uk/treaty/gYqZAB2t/timeline/ziMl9LH2",
-     "pin": "Timeline, accessed 27 December 2026"
+     "pin": "Timeline, accessed 27 December 2026",
+     "check": "checked",
+     "checked_on": "2026-12-28",
+     "checked_by": "Maruf Ahmed"
     },
     {
      "text": "The 2025 agreement entered into force on 1 June 2026. The Polish Government states that, on that date, Article 13 lost its binding force and therefore produces no legal effects. It also states that the end date announced in 2019, which was 22 November 2034, no longer applies from 1 June 2026. Both statements are in Polish and were read in an unofficial English translation.",
