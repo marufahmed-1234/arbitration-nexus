@@ -93,3 +93,5 @@ footer{background:var(--ink);color:#f0eceb;font-size:16px;padding:30px 0 20px}fo
 .bio p,.bio li{text-wrap:balance}
 
 .art figure.lead{margin:1.2rem 0 1.6rem}.art figure.lead img{display:block;width:100%;height:auto;border-radius:6px}.art figure.lead figcaption{font-size:.85rem;margin-top:.4rem;color:#555}
+
+details.quals{margin-top:6px;font-size:.85rem;max-width:34em}details.quals summary{cursor:pointer}details.quals p{margin:6px 0 0}

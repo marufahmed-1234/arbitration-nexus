@@ -293,6 +293,9 @@
    "verification_status": "Needs checking",
    "entries_verified": "0 of 5",
    "entries_last_verified_on": "",
+   "entries_by_kind": [
+    "Completed developments: 0 of 5 entries verified"
+   ],
    "latest_event": "mc-eu-force",
    "next_event": null
   },
@@ -332,6 +335,9 @@
    "verification_status": "Needs checking",
    "entries_verified": "0 of 3",
    "entries_last_verified_on": "",
+   "entries_by_kind": [
+    "Completed developments: 0 of 3 entries verified"
+   ],
    "latest_event": "rules-effect",
    "next_event": null
   },
@@ -372,6 +378,9 @@
    "verification_status": "Needs checking",
    "entries_verified": "1 of 3",
    "entries_last_verified_on": "2026-12-26",
+   "entries_by_kind": [
+    "Completed developments: 1 of 3 entries verified"
+   ],
    "latest_event": "codes-ga",
    "next_event": null
   },
@@ -436,6 +445,11 @@
    "verification_status": "Needs checking",
    "entries_verified": "10 of 10",
    "entries_last_verified_on": "2026-12-26",
+   "entries_by_kind": [
+    "Completed developments: 6 of 6 entries verified",
+    "Scheduled sessions (dates and agenda only, outcome not verified): 1 of 1 entries verified",
+    "Pending developments: 3 of 3 entries verified"
+   ],
    "latest_event": "ga-dec-2026-sp",
    "next_event": "sp-implementation"
   },
@@ -478,6 +492,9 @@
    "verification_status": "Needs checking",
    "entries_verified": "1 of 3",
    "entries_last_verified_on": "2026-12-26",
+   "entries_by_kind": [
+    "Completed developments: 1 of 3 entries verified"
+   ],
    "latest_event": "codes-ga",
    "next_event": null
   },
@@ -546,6 +563,11 @@
    "verification_status": "Needs checking",
    "entries_verified": "13 of 14",
    "entries_last_verified_on": "2026-12-26",
+   "entries_by_kind": [
+    "Completed developments: 9 of 9 entries verified",
+    "Pending developments: 0 of 1 entries verified",
+    "Textual comparisons: 4 of 4 entries verified"
+   ],
    "latest_event": "ga-dec-2026-ac",
    "next_event": "ac-headquarters"
   },
@@ -594,6 +616,10 @@
    "verification_status": "Needs checking",
    "entries_verified": "1 of 6",
    "entries_last_verified_on": "2026-12-26",
+   "entries_by_kind": [
+    "Completed developments: 1 of 5 entries verified",
+    "Pending developments: 0 of 1 entries verified"
+   ],
    "latest_event": "wp269-mi",
    "next_event": "mi-wp273"
   },
@@ -650,6 +676,11 @@
    "verification_status": "Needs checking",
    "entries_verified": "2 of 26",
    "entries_last_verified_on": "2026-12-26",
+   "entries_by_kind": [
+    "Completed developments: 1 of 15 entries verified",
+    "Pending developments: 1 of 4 entries verified",
+    "Textual comparisons: 0 of 7 entries verified"
+   ],
    "latest_event": "wp271",
    "next_event": "wg56"
   },
@@ -706,6 +737,11 @@
    "verification_status": "Needs checking",
    "entries_verified": "2 of 32",
    "entries_last_verified_on": "2026-12-26",
+   "entries_by_kind": [
+    "Completed developments: 1 of 15 entries verified",
+    "Pending developments: 1 of 4 entries verified",
+    "Textual comparisons: 0 of 13 entries verified"
+   ],
    "latest_event": "wp270",
    "next_event": "wg56"
   },
@@ -859,6 +895,10 @@
    "verification_status": "Needs checking",
    "entries_verified": "2 of 6",
    "entries_last_verified_on": "2026-12-26",
+   "entries_by_kind": [
+    "Completed developments: 1 of 3 entries verified",
+    "Pending developments: 1 of 3 entries verified"
+   ],
    "latest_event": "wg55",
    "next_event": "wg57"
   }

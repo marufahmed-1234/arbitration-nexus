@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-29T15:57:17+00:00",
+ "exported": "2026-12-29T18:33:03+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -32,6 +32,26 @@
     {
      "label": "UNCTAD status list",
      "url": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/16/bangladesh"
+    },
+    {
+     "label": "Ministry of Finance, Government of India, Department of Economic Affairs, list of Bilateral Investment Promotion and Protection Agreements",
+     "url": "https://dea.gov.in/documents-bilateral-investment-treaties?page=1"
+    },
+    {
+     "label": "Agreement, copy published by the Ministry of Finance, Government of India",
+     "url": "https://dea.gov.in/files/bilateral_investment_treaties_document/Bangladesh.pdf"
+    },
+    {
+     "label": "Press Information Bureau, Government of India",
+     "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=167345&reg=48&lang=2"
+    },
+    {
+     "label": "Press Information Bureau, second official copy, Release ID 1495708",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1495708"
+    },
+    {
+     "label": "Joint Interpretative Notes, Department of Economic Affairs, Government of India",
+     "url": "https://dea.gov.in/files/bilateral_investment_treaties_document/JIN_with_Bangladesh.pdf"
     }
    ],
    "note": "UNCTAD lists the treaty as in force. The register of the Ministry of Finance of India, accessed on 27 December 2026, gives 7 July 2011 for entry into force and lists no termination date. That is not a confirmation that no notice of termination has been given. India has ended many of its older treaties, so current status must be confirmed with either government.",
@@ -133,6 +153,10 @@
     {
      "label": "UNCTAD treaty page",
      "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaties/bit/387/bangladesh---turkey-bit-1987-"
+    },
+    {
+     "label": "Republic of Turkey, Ministry of Economy, Foreign Direct Investments in Turkey 2013",
+     "url": "https://trade.gov.tr/data/5b8e8a8613b8761b8471c098/4ce98eb4e57238db368642dbd0aa09f3.pdf"
     }
    ],
    "note": "Signed at Ankara. The 2012 agreement between the same states replaced this treaty and entered into force on 20 May 2019. The 1987 text contains a ten-year clause for earlier investments. Its relationship with the 2012 agreement has not been decided here.",
@@ -306,6 +330,14 @@
     {
      "label": "UNCTAD status list",
      "url": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/16/bangladesh"
+    },
+    {
+     "label": "1212 UNTS 97, No 19536",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf"
+    },
+    {
+     "label": "HM Government, Review of the Balance of Competences: Trade and Investment (February 2014)",
+     "url": "https://assets.publishing.service.gov.uk/media/5a7ba80340f0b638d61be162/bis_14_591_balance_of_competences_review_Trade_and_investment_government_response_to_the_call_for_evidence.pdf"
     }
    ],
    "note": "The dates and the status match the UNCTAD list. The current status has not been independently confirmed. Entry into force on signature is stated in Article 12.",
@@ -385,13 +417,21 @@
     {
      "label": "United States Department of State, TIAS 89-725 (archived page)",
      "url": "https://2017-2021.state.gov/89-725/"
+    },
+    {
+     "label": "TIAS 89-725, United States Department of State",
+     "url": "https://www.state.gov/89-725"
+    },
+    {
+     "label": "United States Department of State, Treaties in Force 2026",
+     "url": "https://www.state.gov/wp-content/uploads/2026/06/Treaties-in-Force-2026.pdf"
     }
    ],
    "note": "Signed at Washington. Both dates are stated on the first page of the published treaty text, checked on 25 December 2026. One later State Department report gives 23 July 1989 for entry into force; the treaty publication gives 25 July 1989. A United States Government guide lists the treaty as in force. No official notice of termination was found on 25 December 2026.",
    "check": "checked",
    "added": "2026-12-25",
-   "checked_on": "2026-12-25",
-   "checked_scope": "signature, entry into force and status",
+   "checked_on": "2026-12-27",
+   "checked_scope": "signature, entry into force and status (25 December 2026); entries 1 to 2 (27 December 2026)",
    "updated": "2026-12-27",
    "assessed": false,
    "series": "TIAS 89-725",
@@ -421,7 +461,7 @@
      "checked_by": "Maruf Ahmed"
     }
    ],
-   "reviewed": "2026-12-26",
+   "reviewed": "2026-12-27",
    "new_dates": [],
    "outstanding": [],
    "end_disputed": "",
@@ -466,6 +506,10 @@
     {
      "label": "United Nations Treaty Series, 1995 UNTS 257, No 34137",
      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201995/v1995.pdf"
+    },
+    {
+     "label": "Treaty Series No. 18 (2026), CP 1568",
+     "url": "https://assets.publishing.service.gov.uk/media/69e0b183f5069cdc548688d3/TS_18.2026_UK_Bulgaria_Agreement_Termination_Promotion_Protection_Investments.pdf"
     }
    ],
    "note": "Signed at London. The termination agreement was signed at London on 16 September 2025 and entered into force on 1 January 2026. These dates are stated on page 1 of Treaty Series No. 18 (2026), checked on 25 December 2026. The termination agreement also ends the continuing protection of investments to which the 1995 agreement applied under Article 14(2) of the 1995 agreement.",
@@ -570,6 +614,14 @@
     {
      "label": "Canada Gazette, SI/2017-47",
      "url": "https://gazette.gc.ca/rp-pr/p2/2017/2017-09-07-x1/html/si-tr47-eng.html"
+    },
+    {
+     "label": "Council of the European Union, register of agreements",
+     "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?id=2016017"
+    },
+    {
+     "label": "HillNotes, Library of Parliament of Canada, 30 October 2026",
+     "url": "https://hillnotes.ca/2026/10/30/ratifying-the-canada-european-union-comprehensive-economic-and-trade-agreement-some-recent-developments-2/"
     }
    ],
    "note": "Provisionally applied in part from 21 September 2017. Under the Council Decision, only Articles 8.1 to 8.8, 8.13, 8.15 (except paragraph 3) and 8.16 of the investment chapter are applied provisionally, and only for foreign direct investment (Article 1(1)(a)). The provisions on the settlement of investment disputes between investors and States, including the tribunal, are not among them.",
@@ -666,6 +718,7 @@
    "checked_on": "2026-12-29",
    "checked_scope": "signature, entry into force and status (25 December 2026); Article XV(3) (29 December 2026); amendments and territorial extensions are outstanding",
    "updated": "2026-12-29",
+   "text_url": "https://assets.publishing.service.gov.uk/media/5a7eee9eed915d74e6227616/TS.10_2014_Cm_8973_Web.pdf",
    "assessed": false,
    "series": "UKTS 24 (2014)",
    "registration": "",
@@ -738,6 +791,10 @@
     {
      "label": "Croatia, Ministry of Foreign and European Affairs, table of bilateral treaties with the United Kingdom (in Croatian), accessed 28 December 2026",
      "url": "https://mvep.gov.hr/print.aspx?id=21905&country=142&url=print"
+    },
+    {
+     "label": "2038 UNTS 91, No 35240",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202038/v2038.pdf"
     }
    ],
    "note": "Signed at London. The termination agreement was made by an exchange of notes at Zagreb on 9 and 10 December 2024 and entered into force on 17 March 2025. Paragraph 2 provides that Article 14 of the 1997 agreement has no legal effect after that date. Source: Treaty Series No. 20 (2026), pages 1, 3 and 4, checked on 25 December 2026.",
@@ -841,6 +898,14 @@
     {
      "label": "Czech Ministry of Foreign Affairs announcement No 145/2025 Sb., as reproduced by an unofficial legal database (in Czech), giving 1 March 2025",
      "url": "https://my.stll.app/law/cze/statutes/145-2025-sb-o-sjednani-dohody-mezi-ceskou-republikou-a-spojenym-kralovstvim-velke-britanie-a-severniho-irska-o-ukonceni-platnosti-dohody-mezi-vladou-ceske-a-slovenske-federativni-republiky-a-vladou-spojeneho-kralovstvi-velke-britanie-a-severniho-irska-o-po"
+    },
+    {
+     "label": "1765 UNTS 3, No 30681",
+     "url": "https://treaties.un.org/doc/publication/unts/volume%201765/volume-1765-i-30681-english.pdf"
+    },
+    {
+     "label": "Treaty Series No. 22 (2026), CP 1588",
+     "url": "https://assets.publishing.service.gov.uk/media/6a0c5061229555d0fe826837/TS_22.2026_UK_Czech_Rep_Agreement_Termination_Promotion_Protection_Investments.pdf"
     }
    ],
    "note": "Made at Prague with the Czech and Slovak Federal Republic, with a protocol, and amended by an exchange of notes of 23 August and 24 October 1991. The termination agreement with the Czech Republic was made at Prague on 4 and 12 May 2021. UK Treaty Series No. 22 (2026) states that it entered into force on 1 February 2025. The Czech Ministry of Finance states 1 March 2025, and Czech Ministry of Foreign Affairs announcement No 145/2025 gives the same date. This record does not yet say which is correct. The United Kingdom ended the agreement with Slovakia separately, in Treaty Series No. 8 (2023).",
@@ -942,6 +1007,14 @@
     {
      "label": "European Commission trade policy page",
      "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/singapore_en"
+    },
+    {
+     "label": "Council of the European Union, register of agreements",
+     "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?id=2018027&DocLanguage=en"
+    },
+    {
+     "label": "Treaty Database of the Netherlands Government, No 013591",
+     "url": "https://treatydatabase.overheid.nl/en/Treaty/Details/013591_p.html"
     }
    ],
    "note": "Not in force. The Commission page lists the agreement as being adopted or ratified, and says that all EU Member States must ratify it. Some databases give 15 October 2018 for signature. That is the date of the Council decision on signing. The agreement was signed on 19 October 2018.",
@@ -1012,6 +1085,22 @@
     {
      "label": "European Commission, SWD(2025) 940 final",
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A52025SC0940"
+    },
+    {
+     "label": "Council of the European Union, register of agreements",
+     "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?id=2019015&DocLanguage=en"
+    },
+    {
+     "label": "Kohen Avocats, article on the French ratification law (in French)",
+     "url": "https://kohenavocats.com/accord-ue-vietnam-protection-investissements-ratification-votee-9-decembre-2026-investir-au-vietnam/"
+    },
+    {
+     "label": "Treaty Database of the Netherlands Government, No 013633",
+     "url": "https://treatydatabase.overheid.nl/en/Treaty/Details/013633_p.html"
+    },
+    {
+     "label": "Assemblée nationale, list of laws promulgated (in French)",
+     "url": "https://www2.assemblee-nationale.fr/documents/liste?type=index-promulgations"
     }
    ],
    "note": "Not in force. In 2025 the Commission reported that ratification by all EU Member States was still needed.",
@@ -1100,6 +1189,18 @@
     {
      "label": "Lithuanian Foreign Ministry, treaties with the United Kingdom",
      "url": "https://www.urm.lt/en/treaties/bilateral/united-kingdom/1302"
+    },
+    {
+     "label": "1792 UNTS 121, No 31088",
+     "url": "https://treaties.un.org/doc/publication/unts/volume%201792/volume-1792-i-31088-english.pdf"
+    },
+    {
+     "label": "Treaty Series No. 5 (2026)",
+     "url": "https://assets.publishing.service.gov.uk/media/6981e8d38c1e89ed1e91bb73/TS_5.2026_UK_Lithuania_Agreement_Termination_Promotion_Protection_Investments.pdf"
+    },
+    {
+     "label": "Ministry notice No. (22.35E)3-1312 of 3 March 2025 (in Lithuanian)",
+     "url": "https://www.e-tar.lt/portal/lt/legalAct/3e4980c3f83e11ef8619bb348379608d"
     }
    ],
    "note": "Signed at Vilnius. The termination agreement was made at Vilnius on 18 May and 1 July 2021 and entered into force on 12 March 2025. These dates are stated on page 1 of Treaty Series No. 5 (2026), checked on 25 December 2026.",
@@ -1155,7 +1256,7 @@
      "checked_by": "Maruf Ahmed"
     }
    ],
-   "reviewed": "2026-12-26",
+   "reviewed": "2026-12-28",
    "new_dates": [],
    "outstanding": [
     "Earlier amendments have not been confirmed, either way. None was found: Lithuania’s Register of Legal Acts shows 0 amendments, and the Lithuanian Foreign Ministry’s treaty list shows none (both accessed 28 December 2026). This does not prove that none exists.",
@@ -1215,6 +1316,10 @@
     {
      "label": "UK Parliament, treaty record for CP 1416",
      "url": "https://treaties.parliament.uk/treaty/gYqZAB2t/timeline/ziMl9LH2"
+    },
+    {
+     "label": "Poland No. 1 (2025), CP 1416",
+     "url": "https://assets.publishing.service.gov.uk/media/68f8c65e0794bb80118bb756/CS_Poland_1.2025_Exchange_of_Notes_Termination_Effects_Article_13_Agreement_Promotion_Protection_Investments.pdf"
     }
    ],
    "note": "Signed at London. Four dates must be kept apart. The agreement was signed on 8 December 1987 and entered into force on 14 April 1988. It was terminated with effect from 22 November 2019, after notice given by Poland on 22 November 2018. Its termination did not end its effects at once, because Article 13 provided that the treaty’s provisions would continue to apply for fifteen years to investments made while it was in force. A separate agreement between the two States ended those continuing effects earlier, on 1 June 2026.",
@@ -1223,7 +1328,7 @@
    "updated": "2026-12-28",
    "text_url": "https://treaties.un.org/doc/publication/unts/volume%201556/volume-1556-i-27046-english.pdf",
    "checked_on": "2026-12-28",
-   "checked_scope": "entries 1 to 6; other parts are outstanding",
+   "checked_scope": "entries 1 to 4 and 6 (27 December 2026); entry 5 (28 December 2026); other parts are outstanding",
    "assessed": false,
    "series": "1556 UNTS 203",
    "registration": "27046",
@@ -1292,7 +1397,7 @@
      "checked_by": "Maruf Ahmed"
     }
    ],
-   "reviewed": "2026-12-26",
+   "reviewed": "2026-12-28",
    "new_dates": [],
    "outstanding": [
     "Territorial extensions under Article 11 have not been confirmed, either way.",
@@ -1355,6 +1460,10 @@
     {
      "label": "UNCTAD Investment Policy Hub",
      "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaties/bit/2937/slovenia---united-kingdom-bit-1996-"
+    },
+    {
+     "label": "Treaty Series No. 9 (2026), CP 1531",
+     "url": "https://assets.publishing.service.gov.uk/media/69a6fa8a2e1f4fbda425222d/TS_9.2026_UK_Slovenia_Agreement_Termination_Promotion_Protection_Investments_3_July_1996.pdf"
     }
    ],
    "note": "Signed at Ljubljana. The termination agreement was made at Ljubljana on 31 March and 1 April 2021 and entered into force on 25 March 2025. These dates are stated on page 1 of Treaty Series No. 9 (2026), checked on 25 December 2026. The termination agreement also ends the continuing protection of investments made while the 1996 agreement was in force.",
