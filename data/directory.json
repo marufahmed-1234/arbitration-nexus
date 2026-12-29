@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-29T15:51:02+00:00",
+ "exported": "2026-12-29T15:57:17+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -95,6 +95,10 @@
     "Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
    ],
    "end_disputed": "",
+   "verified_fields": [
+    "signed",
+    "in_force"
+   ],
    "updated": "2026-12-28",
    "verification_status": "Partially verified",
    "still_needs_checking": "The current status has not been independently confirmed.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
@@ -186,6 +190,10 @@
     "Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
    ],
    "end_disputed": "",
+   "verified_fields": [
+    "signed",
+    "in_force"
+   ],
    "verification_status": "Partially verified",
    "still_needs_checking": "How the 1987 and 2012 agreements apply together to earlier investments needs further legal analysis.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
   },
@@ -260,6 +268,10 @@
     "Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
    ],
    "end_disputed": "",
+   "verified_fields": [
+    "signed",
+    "in_force"
+   ],
    "updated": "2026-12-28",
    "verification_status": "Partially verified",
    "still_needs_checking": "The current status has not been independently confirmed.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
@@ -335,6 +347,10 @@
     "Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
    ],
    "end_disputed": "",
+   "verified_fields": [
+    "signed",
+    "in_force"
+   ],
    "updated": "2026-12-28",
    "verification_status": "Partially verified",
    "still_needs_checking": "The current status has not been independently confirmed.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
@@ -409,6 +425,10 @@
    "new_dates": [],
    "outstanding": [],
    "end_disputed": "",
+   "verified_fields": [
+    "signed",
+    "in_force"
+   ],
    "verification_status": "Verified by the Founder and Editor",
    "still_needs_checking": ""
   },
@@ -517,6 +537,10 @@
     "No earlier amendment has been identified in the sources consulted. UK Treaties Online could not be accessed, so the position remains unconfirmed."
    ],
    "end_disputed": "",
+   "verified_fields": [
+    "signed",
+    "in_force"
+   ],
    "verification_status": "Partially verified",
    "still_needs_checking": "No instrument extending the agreement to other territories has been identified in the sources consulted. This does not establish that no extension existed.; No earlier amendment has been identified in the sources consulted. UK Treaties Online could not be accessed, so the position remains unconfirmed."
   },
@@ -584,6 +608,7 @@
    "new_dates": [],
    "outstanding": [],
    "end_disputed": "",
+   "verified_fields": [],
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -638,8 +663,8 @@
    "note": "Signed in Bogotá. Entry into force is stated on page 1 of Treaty Series No. 24 (2014), Cm 8973, checked on 25 December 2026. Under Article XV, either party may end the agreement after ten years with twelve months’ notice. In March 2025 the UK Government said that it remains in force indefinitely unless terminated. No official notice of termination was found on 25 December 2026. An Understanding on Fair and Equitable Treatment, dated 19 May 2009, was signed before the Agreement. Colombia’s Decree 1217 of 2015 promulgated both and records that both entered into force on 10 October 2014. It is listed as a related instrument, not an amendment. (Needs checking.)",
    "check": "partially_verified",
    "added": "2026-12-25",
-   "checked_on": "2026-12-25",
-   "checked_scope": "signature, entry into force and status (25 December 2026); the survival clause, amendments and territorial extensions are outstanding",
+   "checked_on": "2026-12-29",
+   "checked_scope": "signature, entry into force and status (25 December 2026); Article XV(3) (29 December 2026); amendments and territorial extensions are outstanding",
    "updated": "2026-12-29",
    "assessed": false,
    "series": "UKTS 24 (2014)",
@@ -654,7 +679,10 @@
      "text": "If the agreement is terminated, its provisions stay in force for a further fifteen years for investments admitted before the termination takes effect.",
      "label": "Treaty Series No. 24 (2014), Cm 8973",
      "url": "https://assets.publishing.service.gov.uk/media/5a7eee9eed915d74e6227616/TS.10_2014_Cm_8973_Web.pdf",
-     "pin": "Article XV(3), p 16"
+     "pin": "Article XV(3), p 16",
+     "check": "checked",
+     "checked_on": "2026-12-29",
+     "checked_by": "Maruf Ahmed"
     }
    ],
    "reviewed": "2026-12-29",
@@ -662,12 +690,15 @@
    "outstanding": [
     "Amendments: not confirmed, either way. None was found in the sources consulted on 29 December 2026.",
     "Territorial extensions (Article XIV): not confirmed, either way. None was found in the sources consulted. Extension requires an Exchange of Notes, and both parties must first meet their internal constitutional requirements.",
-    "Article XV(3), the survival clause, has not yet been verified by the Founder and Editor.",
     "Sources consulted: Command Paper Cm 8887; Treaty Series No. 24 (2014); UK written answer 38794; Decree 1217 of 2015 (copy in the Bogotá legal database); and Judgment C-169/12. UK Treaties Online was not checked."
    ],
    "end_disputed": "",
+   "verified_fields": [
+    "signed",
+    "in_force"
+   ],
    "verification_status": "Partially verified",
-   "still_needs_checking": "Amendments: not confirmed, either way. None was found in the sources consulted on 29 December 2026.; Territorial extensions (Article XIV): not confirmed, either way. None was found in the sources consulted. Extension requires an Exchange of Notes, and both parties must first meet their internal constitutional requirements.; Article XV(3), the survival clause, has not yet been verified by the Founder and Editor.; Sources consulted: Command Paper Cm 8887; Treaty Series No. 24 (2014); UK written answer 38794; Decree 1217 of 2015 (copy in the Bogotá legal database); and Judgment C-169/12. UK Treaties Online was not checked."
+   "still_needs_checking": "Amendments: not confirmed, either way. None was found in the sources consulted on 29 December 2026.; Territorial extensions (Article XIV): not confirmed, either way. None was found in the sources consulted. Extension requires an Exchange of Notes, and both parties must first meet their internal constitutional requirements.; Sources consulted: Command Paper Cm 8887; Treaty Series No. 24 (2014); UK written answer 38794; Decree 1217 of 2015 (copy in the Bogotá legal database); and Judgment C-169/12. UK Treaties Online was not checked."
   },
   {
    "id": "GBR-HRV-1997",
@@ -765,6 +796,10 @@
     "Sources checked: UN registration record No 35240, Treaty Series No. 20 (2026) and Croatia’s official treaty table. UK Treaties Online could not be accessed."
    ],
    "end_disputed": "",
+   "verified_fields": [
+    "signed",
+    "in_force"
+   ],
    "verification_status": "Partially verified",
    "still_needs_checking": "Amendments: none found in the sources checked on 28 December 2026. This does not confirm that none was made.; Territorial extensions (Article 12): none found in the sources checked on 28 December 2026. This does not confirm that none was made.; Sources checked: UN registration record No 35240, Treaty Series No. 20 (2026) and Croatia’s official treaty table. UK Treaties Online could not be accessed."
   },
@@ -878,6 +913,10 @@
     "Territorial extensions under Article 12 have not been confirmed, either way. The original documents have not yet been inspected."
    ],
    "end_disputed": "Not settled. Official sources differ: 1 February 2025 (United Kingdom) or 1 March 2025 (Czech Republic)",
+   "verified_fields": [
+    "signed",
+    "in_force"
+   ],
    "verification_status": "Partially verified",
    "still_needs_checking": "The date on which the termination agreement entered into force. Official sources differ: 1 February 2025 or 1 March 2025.; Succession of the Czech Republic to the 1990 treaty. The original document has not yet been inspected.; Territorial extensions under Article 12 have not been confirmed, either way. The original documents have not yet been inspected."
   },
@@ -947,6 +986,7 @@
    "new_dates": [],
    "outstanding": [],
    "end_disputed": "",
+   "verified_fields": [],
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -1022,6 +1062,7 @@
    "new_dates": [],
    "outstanding": [],
    "end_disputed": "",
+   "verified_fields": [],
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -1121,6 +1162,10 @@
     "Territorial extensions under Article 14 have not been confirmed, either way. Article 14 allowed extension by exchange of notes. No such exchange was found among the register’s related documents or on the Ministry’s list. UK Treaties Online could not be accessed."
    ],
    "end_disputed": "",
+   "verified_fields": [
+    "signed",
+    "in_force"
+   ],
    "verification_status": "Partially verified",
    "still_needs_checking": "Earlier amendments have not been confirmed, either way. None was found: Lithuania’s Register of Legal Acts shows 0 amendments, and the Lithuanian Foreign Ministry’s treaty list shows none (both accessed 28 December 2026). This does not prove that none exists.; Territorial extensions under Article 14 have not been confirmed, either way. Article 14 allowed extension by exchange of notes. No such exchange was found among the register’s related documents or on the Ministry’s list. UK Treaties Online could not be accessed."
   },
@@ -1257,6 +1302,10 @@
     "Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
    ],
    "end_disputed": "",
+   "verified_fields": [
+    "signed",
+    "in_force"
+   ],
    "verification_status": "Partially verified",
    "still_needs_checking": "Territorial extensions under Article 11 have not been confirmed, either way.; Earlier amendments have not been confirmed, either way.; The date of 1 June 2026 and the notification dates have not been confirmed by an official United Kingdom source.; The Polish originals have been read only in unofficial translation.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
   },
@@ -1360,6 +1409,10 @@
     "Sources consulted: UN Treaty Series volume 2076; UK Treaty Series No. 9 (2026) and No. 50 (1999, search extract only); UK Parliament record CP 1231; the GOV.UK Country Series list; and UNCTAD. UK Treaties Online was not checked."
    ],
    "end_disputed": "",
+   "verified_fields": [
+    "signed",
+    "in_force"
+   ],
    "verification_status": "Partially verified",
    "still_needs_checking": "Amendments: not confirmed, either way. None was found in the sources consulted on 29 December 2026.; Territorial extensions (Article 13): not confirmed, either way. None was found in the sources consulted.; Sources consulted: UN Treaty Series volume 2076; UK Treaty Series No. 9 (2026) and No. 50 (1999, search extract only); UK Parliament record CP 1231; the GOV.UK Country Series list; and UNCTAD. UK Treaties Online was not checked."
   }
