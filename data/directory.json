@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-29T20:03:03+00:00",
+ "exported": "2026-12-29T20:16:31+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -627,12 +627,20 @@
      "url": "https://gazette.gc.ca/rp-pr/p2/2017/2017-09-07-x1/html/si-tr47-eng.html"
     },
     {
+     "label": "Government of Canada, CETA text, Annex 30-A, list of bilateral investment treaties",
+     "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ceta-aecg/text-texte/30-A.aspx?lang=eng"
+    },
+    {
      "label": "European Commission, EU-Canada agreements",
      "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/canada/eu-canada-agreements_en"
     },
     {
      "label": "Hungary, Act LXXXVI of 2026, National Legislation Database (in Hungarian)",
      "url": "https://njt.jog.gov.hu/jogszabaly/2026-86-00-00.2"
+    },
+    {
+     "label": "Government of Canada, CETA text, Chapter 30, Article 30.8",
+     "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ceta-aecg/text-texte/30.aspx?lang=eng"
     },
     {
      "label": "Council of the European Union, register of agreements",
@@ -667,6 +675,16 @@
      "label": "Hungary, Act LXXXVI of 2026, National Legislation Database (in Hungarian)",
      "url": "https://njt.jog.gov.hu/jogszabaly/2026-86-00-00.2",
      "pin": "sections 1 to 4 and footnote 1"
+    },
+    {
+     "text": "Hungary–Canada investment agreement signed at Ottawa on 3 October 1991. Domestic law and international termination are separate matters. Hungarian domestic law: under sections 4(2) and 6 of Act LXXXVI of 2026, Act XXIII of 1995, which promulgated the 1991 agreement, is repealed on the date set by CETA Article 30.7(2). International law: under CETA Article 30.8(1) and Annex 30-A, which lists the 1991 agreement, that agreement ceases to have effect, and is replaced and superseded by CETA, from the date CETA enters into force. Transitional claims (Article 30.8(2)): a claim may still be submitted under the 1991 agreement, following its rules and procedures, only if the treatment complained of was accorded while the agreement was in force and no more than three years have passed since its termination. Provisional application (Article 30.8(7)): for the purposes of Article 30.8, the date of provisional application does not count as entry into force. CETA was not yet fully in force on 29 December 2026. Hungary’s national ratification alone does not terminate the 1991 agreement, and this record does not record it as terminated.",
+     "label": "Government of Canada, CETA text, Chapter 30, Article 30.8",
+     "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ceta-aecg/text-texte/30.aspx?lang=eng",
+     "pin": "Articles 30.7(2) and 30.8(1), (2) and (7); Annex 30-A; Act LXXXVI of 2026, sections 4(2) and 6",
+     "also": {
+      "label": "Hungary, Act LXXXVI of 2026, National Legislation Database (in Hungarian)",
+      "url": "https://njt.jog.gov.hu/jogszabaly/2026-86-00-00.2"
+     }
     },
     {
      "text": "Historical comparison (October 2026). Register copy of 22 October 2026: notifications from 17 of 27 EU Member States. None is shown for Belgium, Bulgaria, Cyprus, France, Greece, Hungary, Ireland, Italy, Poland or Slovenia.",
