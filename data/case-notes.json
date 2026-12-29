@@ -1,4 +1,31 @@
 {
- "exported": "2026-12-29T12:15:53+00:00",
- "case_notes": []
+ "exported": "2026-12-29T13:55:49+00:00",
+ "case_notes": [
+  {
+   "treaties": [],
+   "subjects": [],
+   "sources": [],
+   "provisions": [],
+   "cases": [],
+   "primary_sources": [
+    "UK Supreme Court judgment, [2026] UKSC 9 | https://www.supremecourt.uk/cases/judgments/uksc-2024-0156"
+   ],
+   "countries": [],
+   "title": "Winning an Arbitration Is Not the Same as Getting Paid: State Immunity and the Enforcement of ICSID Awards",
+   "case_name": "Kingdom of Spain v Infrastructure Services Luxembourg Sàrl; Republic of Zimbabwe v Border Timbers Ltd [2026] UKSC 9",
+   "status": "published",
+   "verification": "facts_checked",
+   "author": "Maruf Ahmed",
+   "date": "2026-12-29",
+   "summary": "The Supreme Court held that Spain and Zimbabwe could not rely on state immunity to oppose the registration of ICSID awards in the United Kingdom.",
+   "case_number": "[2026] UKSC 9",
+   "forum": "UK Supreme Court",
+   "decision_date": "2026-03-04",
+   "respondent": "Spain; Zimbabwe",
+   "investor_state": "Luxembourg; Netherlands; Switzerland",
+   "other_treaties": "ICSID Convention; Energy Charter Treaty; Switzerland–Zimbabwe bilateral investment treaty",
+   "slug": "spain-and-zimbabwe-icsid-state-immunity",
+   "file": "spain-and-zimbabwe-icsid-state-immunity.md"
+  }
+ ]
 }
