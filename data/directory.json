@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-29T14:23:57+00:00",
+ "exported": "2026-12-29T15:29:14+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -1263,11 +1263,11 @@
     }
    ],
    "note": "Signed at Ljubljana. The termination agreement was made at Ljubljana on 31 March and 1 April 2021 and entered into force on 25 March 2025. These dates are stated on page 1 of Treaty Series No. 9 (2026), checked on 25 December 2026. The termination agreement also ends the continuing protection of investments made while the 1996 agreement was in force.",
-   "check": "checked",
+   "check": "partially_verified",
    "added": "2026-12-25",
-   "checked_on": "2026-12-25",
-   "checked_scope": "signature and termination",
-   "updated": "2026-12-28",
+   "checked_on": "2026-12-29",
+   "checked_scope": "signature and termination (25 December 2026); title, entry into force and entries 1 to 3 (29 December 2026); territorial extensions and earlier amendments are outstanding",
+   "updated": "2026-12-29",
    "text_url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202076/v2076.pdf",
    "assessed": false,
    "series": "2076 UNTS 175",
@@ -1282,30 +1282,39 @@
      "text": "Entered into force on 12 May 1999, when instruments of ratification were exchanged.",
      "label": "2076 UNTS 175, No 35985",
      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202076/v2076.pdf",
-     "pin": "p 175"
+     "pin": "p 175",
+     "check": "checked",
+     "checked_on": "2026-12-29",
+     "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "Article 15 provided that the provisions would continue in effect for twenty years after termination, for investments made while the agreement was in force.",
+     "text": "Article 15 provided that, for investments made while the agreement was in force, its provisions would continue in effect for twenty years after the date of termination, without prejudice to the application thereafter of the rules of general international law.",
      "label": "2076 UNTS 175, No 35985",
      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202076/v2076.pdf",
-     "pin": "Article 15, pp 181–182"
+     "pin": "Article 15, pp 181–182",
+     "check": "checked",
+     "checked_on": "2026-12-29",
+     "checked_by": "Maruf Ahmed"
     },
     {
      "text": "The termination agreement provides that, notwithstanding Article 15, the provisions cease to have effect for investments made while the agreement was in force. It entered into force on 25 March 2025.",
      "label": "Treaty Series No. 9 (2026), CP 1531",
      "url": "https://assets.publishing.service.gov.uk/media/69a6fa8a2e1f4fbda425222d/TS_9.2026_UK_Slovenia_Agreement_Termination_Promotion_Protection_Investments_3_July_1996.pdf",
-     "pin": "Note No. 1, para 2, p 3; date on p 1"
+     "pin": "Note No. 1, para 2, p 3; date on p 1",
+     "check": "checked",
+     "checked_on": "2026-12-29",
+     "checked_by": "Maruf Ahmed"
     }
    ],
    "reviewed": "2026-12-26",
-   "new_dates": [
-    "in_force",
-    "title"
+   "new_dates": [],
+   "outstanding": [
+    "Earlier amendments have not been confirmed, either way.",
+    "Territorial extensions have not been confirmed, either way. Article 13 allowed extension by exchange of notes. Whether any extension was made has not been independently confirmed."
    ],
-   "outstanding": [],
    "end_disputed": "",
-   "verification_status": "Verified by the Founder and Editor",
-   "still_needs_checking": "official title; entry into force date; 3 added points"
+   "verification_status": "Partially verified",
+   "still_needs_checking": "Earlier amendments have not been confirmed, either way.; Territorial extensions have not been confirmed, either way. Article 13 allowed extension by exchange of notes. Whether any extension was made has not been independently confirmed."
   }
  ]
 }
