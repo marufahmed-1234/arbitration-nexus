@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-29T19:36:08+00:00",
+ "exported": "2026-12-29T20:03:03+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -415,6 +415,10 @@
      "url": "https://webarchive.library.unt.edu/web/20130214141824/http://www.state.gov/documents/organization/43480.pdf"
     },
     {
+     "label": "United States Department of State, 2014 Investment Climate Statement, Bangladesh",
+     "url": "https://2009-2017.state.gov/e/eb/rls/othr/ics/2014/228770.htm"
+    },
+    {
      "label": "United States International Trade Administration, list of treaties",
      "url": "https://www.trade.gov/trade-guide-bilateral-investment-treaties"
     },
@@ -431,7 +435,7 @@
      "url": "https://www.state.gov/wp-content/uploads/2026/06/Treaties-in-Force-2026.pdf"
     }
    ],
-   "note": "Signed at Washington. Both dates are stated on the first page of the published treaty text, checked on 25 December 2026. One later State Department report gives 23 July 1989 for entry into force; the treaty publication gives 25 July 1989. A United States Government guide lists the treaty as in force. No official notice of termination was found on 25 December 2026.",
+   "note": "Signed at Washington. Both dates are stated on the first page of the published treaty text, checked on 25 December 2026. The State Department’s 2014 Investment Climate Statement for Bangladesh gives 23 July 1989 for entry into force (needs checking); the treaty publication gives 25 July 1989. A United States Government guide lists the treaty as in force. No official notice of termination was found on 25 December 2026.",
    "check": "checked",
    "added": "2026-12-25",
    "checked_on": "2026-12-27",
@@ -623,6 +627,14 @@
      "url": "https://gazette.gc.ca/rp-pr/p2/2017/2017-09-07-x1/html/si-tr47-eng.html"
     },
     {
+     "label": "European Commission, EU-Canada agreements",
+     "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/canada/eu-canada-agreements_en"
+    },
+    {
+     "label": "Hungary, Act LXXXVI of 2026, National Legislation Database (in Hungarian)",
+     "url": "https://njt.jog.gov.hu/jogszabaly/2026-86-00-00.2"
+    },
+    {
      "label": "Council of the European Union, register of agreements",
      "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?id=2016017"
     },
@@ -631,10 +643,10 @@
      "url": "https://hillnotes.ca/2026/10/30/ratifying-the-canada-european-union-comprehensive-economic-and-trade-agreement-some-recent-developments-2/"
     }
    ],
-   "note": "Provisionally applied in part from 21 September 2017. Under the Council Decision, only Articles 8.1 to 8.8, 8.13, 8.15 (except paragraph 3) and 8.16 of the investment chapter are applied provisionally, and only for foreign direct investment (Article 1(1)(a)). The provisions on the settlement of investment disputes between investors and States, including the tribunal, are not among them.",
+   "note": "Provisionally applied in part from 21 September 2017. Under the Council Decision, only Articles 8.1 to 8.8, 8.13, 8.15 (except paragraph 3) and 8.16 of the investment chapter are applied provisionally, and only for foreign direct investment (Article 1(1)(a)). The provisions on the settlement of investment disputes between investors and States, including the tribunal, are not among them. CETA is not yet fully in force. The European Commission reports that 19 of the 27 EU Member States have completed national ratification (page read on 29 December 2026); this is not the same as notification to the Council.",
    "check": "needs_checking",
    "added": "2026-12-25",
-   "updated": "2026-12-26",
+   "updated": "2026-12-29",
    "assessed": false,
    "series": "[2017] OJ L11/23",
    "registration": "",
@@ -645,25 +657,37 @@
    "replaced_by": "",
    "points": [
     {
-     "text": "Register copy of 22 October 2026: notifications from 17 of 27 EU Member States. None is shown for Belgium, Bulgaria, Cyprus, France, Greece, Hungary, Ireland, Italy, Poland or Slovenia.",
+     "text": "Current national ratification figure: the European Commission reports that 19 EU Member States have completed their national ratification processes, and that eight still need to ratify: Belgium, Bulgaria, Cyprus, France, Greece, Ireland, Italy and Poland (page read on 29 December 2026). This counts national procedures, not notifications to the Council.",
+     "label": "European Commission, EU-Canada agreements",
+     "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/canada/eu-canada-agreements_en",
+     "pin": "national ratification"
+    },
+    {
+     "text": "Hungary: the National Assembly adopted Act LXXXVI of 2026 on 14 December 2026, and it was promulgated on 18 December 2026. The Act authorises consent to be bound by CETA and promulgates the agreement. The provisions that promulgate the text take effect on the date set by CETA Article 30.7(2), to be announced later. This is a national step. Hungary’s notification to the Council has not been confirmed: the Council’s register was closed for maintenance on 29 December 2026.",
+     "label": "Hungary, Act LXXXVI of 2026, National Legislation Database (in Hungarian)",
+     "url": "https://njt.jog.gov.hu/jogszabaly/2026-86-00-00.2",
+     "pin": "sections 1 to 4 and footnote 1"
+    },
+    {
+     "text": "Historical comparison (October 2026). Register copy of 22 October 2026: notifications from 17 of 27 EU Member States. None is shown for Belgium, Bulgaria, Cyprus, France, Greece, Hungary, Ireland, Italy, Poland or Slovenia.",
      "label": "Council of the European Union, register of agreements",
      "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?id=2016017",
      "pin": "ratification details, stored copy"
     },
     {
-     "text": "Later indexed extract of the same register: Slovenia notified on 5 November 2026, which makes 18 of 27. The live register was closed for maintenance on 26 December 2026, so this figure has not been confirmed there.",
+     "text": "Later indexed extract of the same register: Slovenia notified on 5 November 2026, which makes 18 of 27. The live register was closed for maintenance on 26 and 29 December 2026, so this figure has not been confirmed there.",
      "label": "Council of the European Union, register of agreements",
      "url": "https://www.consilium.europa.eu/en/documents/treaties-agreements/agreement/?id=2016017",
      "pin": "entry for Slovenia, indexed extract"
     },
     {
-     "text": "Ratification at national level and notification to the Council are two different steps. The Library of Parliament of Canada counted 18 Member States as having ratified by 30 October 2026, because it counts Slovenia from its national procedure in 2026. The register counted Slovenia only from 5 November 2026. If that later information is confirmed in the register, both lists leave the same nine States: Belgium, Bulgaria, Cyprus, France, Greece, Hungary, Ireland, Italy and Poland.",
+     "text": "Historical comparison (October 2026). Ratification at national level and notification to the Council are two different steps. The Library of Parliament of Canada counted 18 Member States as having ratified by 30 October 2026, because it counts Slovenia from its national procedure in 2026. A later indexed extract of the register dates Slovenia’s notification 5 November 2026. This has not been confirmed on the live register. If it is confirmed, both lists would leave, as at that stage, the same nine States: Belgium, Bulgaria, Cyprus, France, Greece, Hungary, Ireland, Italy and Poland. Hungary’s Parliament voted later, on 14 December 2026.",
      "label": "HillNotes, Library of Parliament of Canada, 30 October 2026",
      "url": "https://hillnotes.ca/2026/10/30/ratifying-the-canada-european-union-comprehensive-economic-and-trade-agreement-some-recent-developments-2/",
      "pin": "ratification status"
     }
    ],
-   "reviewed": "2026-12-26",
+   "reviewed": "2026-12-29",
    "new_dates": [],
    "outstanding": [],
    "end_disputed": "",

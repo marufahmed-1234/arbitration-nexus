@@ -130,7 +130,7 @@
       if (table) { $$('th[data-sort]', table).forEach(th => { if (th.dataset.sort === k) th.setAttribute('aria-sort', dir > 0 ? 'ascending' : 'descending'); else th.removeAttribute('aria-sort'); }); }
       if (form.elements.sort) { form.elements.sort.value = sort; if (form.elements.sort.value !== sort) form.elements.sort.value = ''; }
       const all = shown.length === items.length;
-      count.textContent = all ? 'All ' + items.length + ' ' + noun[items.length === 1 ? 0 : 1] : shown.length + ' of ' + items.length + ' ' + noun[1];
+      count.textContent = all ? (items.length === 1 ? '1 ' + noun[0] : 'All ' + items.length + ' ' + noun[1]) : shown.length + ' of ' + items.length + ' ' + noun[1];
       if (shown.length > max) count.textContent += '. Showing the first ' + max + '.';
       if (table) table.hidden = !shown.length;
       more.hidden = shown.length <= max; more.parentNode.hidden = more.hidden;
