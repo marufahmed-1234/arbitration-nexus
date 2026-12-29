@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-29T15:29:14+00:00",
+ "exported": "2026-12-29T15:51:02+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -607,19 +607,40 @@
    "status": "In force",
    "sources": [
     {
-     "label": "UK Government, Treaty Series No. 24 (2014)",
-     "url": "https://www.gov.uk/government/publications/ts-ukcolombia-bilateral-agreement-for-the-promotion-and-protection-of-investments"
+     "label": "UK Government, Treaty Series No. 24 (2014), Cm 8973",
+     "url": "https://assets.publishing.service.gov.uk/media/5a7eee9eed915d74e6227616/TS.10_2014_Cm_8973_Web.pdf"
     },
     {
      "label": "UK Parliament, written answer HL5467 (18 March 2025)",
      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-04/HL5467/"
+    },
+    {
+     "label": "Colombian Ministry of Foreign Affairs, Decree 1217 of 2015",
+     "url": "https://www.cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1217_2015.htm"
+    },
+    {
+     "label": "Bogotá legal database, Decree 1217 of 2015 (copy consulted)",
+     "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=71996&dt=S"
+    },
+    {
+     "label": "Constitutional Court of Colombia, Judgment C-169/12",
+     "url": "https://www.corteconstitucional.gov.co/relatoria/2012/C-169-12.htm"
+    },
+    {
+     "label": "UK Parliament, written answer 38794 (20 March 2025)",
+     "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-17/38794"
+    },
+    {
+     "label": "UK Government, Command Paper Cm 8887",
+     "url": "https://assets.publishing.service.gov.uk/media/5a7ee8c7ed915d74e33f32df/40694_Cm_8887_Web_Accessible.pdf"
     }
    ],
-   "note": "Signed in Bogotá. Entry into force is stated on page 1 of Treaty Series No. 24 (2014), Cm 8973, checked on 25 December 2026. Under Article XV, either party may end the agreement after ten years with twelve months’ notice. In March 2025 the UK Government said that it remains in force indefinitely unless terminated. No official notice of termination was found on 25 December 2026.",
-   "check": "checked",
+   "note": "Signed in Bogotá. Entry into force is stated on page 1 of Treaty Series No. 24 (2014), Cm 8973, checked on 25 December 2026. Under Article XV, either party may end the agreement after ten years with twelve months’ notice. In March 2025 the UK Government said that it remains in force indefinitely unless terminated. No official notice of termination was found on 25 December 2026. An Understanding on Fair and Equitable Treatment, dated 19 May 2009, was signed before the Agreement. Colombia’s Decree 1217 of 2015 promulgated both and records that both entered into force on 10 October 2014. It is listed as a related instrument, not an amendment. (Needs checking.)",
+   "check": "partially_verified",
    "added": "2026-12-25",
    "checked_on": "2026-12-25",
-   "checked_scope": "signature, entry into force and status",
+   "checked_scope": "signature, entry into force and status (25 December 2026); the survival clause, amendments and territorial extensions are outstanding",
+   "updated": "2026-12-29",
    "assessed": false,
    "series": "UKTS 24 (2014)",
    "registration": "",
@@ -632,16 +653,21 @@
     {
      "text": "If the agreement is terminated, its provisions stay in force for a further fifteen years for investments admitted before the termination takes effect.",
      "label": "Treaty Series No. 24 (2014), Cm 8973",
-     "url": "https://www.gov.uk/government/publications/ts-ukcolombia-bilateral-agreement-for-the-promotion-and-protection-of-investments",
+     "url": "https://assets.publishing.service.gov.uk/media/5a7eee9eed915d74e6227616/TS.10_2014_Cm_8973_Web.pdf",
      "pin": "Article XV(3), p 16"
     }
    ],
-   "reviewed": "2026-12-26",
+   "reviewed": "2026-12-29",
    "new_dates": [],
-   "outstanding": [],
+   "outstanding": [
+    "Amendments: not confirmed, either way. None was found in the sources consulted on 29 December 2026.",
+    "Territorial extensions (Article XIV): not confirmed, either way. None was found in the sources consulted. Extension requires an Exchange of Notes, and both parties must first meet their internal constitutional requirements.",
+    "Article XV(3), the survival clause, has not yet been verified by the Founder and Editor.",
+    "Sources consulted: Command Paper Cm 8887; Treaty Series No. 24 (2014); UK written answer 38794; Decree 1217 of 2015 (copy in the Bogotá legal database); and Judgment C-169/12. UK Treaties Online was not checked."
+   ],
    "end_disputed": "",
-   "verification_status": "Verified by the Founder and Editor",
-   "still_needs_checking": "1 added point"
+   "verification_status": "Partially verified",
+   "still_needs_checking": "Amendments: not confirmed, either way. None was found in the sources consulted on 29 December 2026.; Territorial extensions (Article XIV): not confirmed, either way. None was found in the sources consulted. Extension requires an Exchange of Notes, and both parties must first meet their internal constitutional requirements.; Article XV(3), the survival clause, has not yet been verified by the Founder and Editor.; Sources consulted: Command Paper Cm 8887; Treaty Series No. 24 (2014); UK written answer 38794; Decree 1217 of 2015 (copy in the Bogotá legal database); and Judgment C-169/12. UK Treaties Online was not checked."
   },
   {
    "id": "GBR-HRV-1997",
@@ -1260,6 +1286,26 @@
     {
      "label": "GOV.UK, CS Slovenia No.1/2025",
      "url": "https://www.gov.uk/government/publications/ukslovenia-agreement-on-termination-of-the-agreement-for-the-promotion-and-protection-of-investments-done-at-ljubljana-on-3-july-1996-cs-slovenia"
+    },
+    {
+     "label": "UN Treaty Series, volume 2076",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202076/v2076.pdf"
+    },
+    {
+     "label": "UK Government, Treaty Series No. 50 (1999), copy on italaw (search extract only)",
+     "url": "https://www.italaw.com/sites/default/files/laws/italaw11656.pdf"
+    },
+    {
+     "label": "UK Parliament, treaty record CP 1231",
+     "url": "https://treaties.parliament.uk/treaty/TizuwscK/details"
+    },
+    {
+     "label": "UK Government, Country Series list",
+     "url": "https://www.gov.uk/government/collections/command-papers-by-country-2013"
+    },
+    {
+     "label": "UNCTAD Investment Policy Hub",
+     "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaties/bit/2937/slovenia---united-kingdom-bit-1996-"
     }
    ],
    "note": "Signed at Ljubljana. The termination agreement was made at Ljubljana on 31 March and 1 April 2021 and entered into force on 25 March 2025. These dates are stated on page 1 of Treaty Series No. 9 (2026), checked on 25 December 2026. The termination agreement also ends the continuing protection of investments made while the 1996 agreement was in force.",
@@ -1306,15 +1352,16 @@
      "checked_by": "Maruf Ahmed"
     }
    ],
-   "reviewed": "2026-12-26",
+   "reviewed": "2026-12-29",
    "new_dates": [],
    "outstanding": [
-    "Earlier amendments have not been confirmed, either way.",
-    "Territorial extensions have not been confirmed, either way. Article 13 allowed extension by exchange of notes. Whether any extension was made has not been independently confirmed."
+    "Amendments: not confirmed, either way. None was found in the sources consulted on 29 December 2026.",
+    "Territorial extensions (Article 13): not confirmed, either way. None was found in the sources consulted.",
+    "Sources consulted: UN Treaty Series volume 2076; UK Treaty Series No. 9 (2026) and No. 50 (1999, search extract only); UK Parliament record CP 1231; the GOV.UK Country Series list; and UNCTAD. UK Treaties Online was not checked."
    ],
    "end_disputed": "",
    "verification_status": "Partially verified",
-   "still_needs_checking": "Earlier amendments have not been confirmed, either way.; Territorial extensions have not been confirmed, either way. Article 13 allowed extension by exchange of notes. Whether any extension was made has not been independently confirmed."
+   "still_needs_checking": "Amendments: not confirmed, either way. None was found in the sources consulted on 29 December 2026.; Territorial extensions (Article 13): not confirmed, either way. None was found in the sources consulted.; Sources consulted: UN Treaty Series volume 2076; UK Treaty Series No. 9 (2026) and No. 50 (1999, search extract only); UK Parliament record CP 1231; the GOV.UK Country Series list; and UNCTAD. UK Treaties Online was not checked."
   }
  ]
 }
