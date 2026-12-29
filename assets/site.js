@@ -220,3 +220,12 @@
   }
   paint();
 })();
+
+;(function(){var box=document.querySelector('.slides');if(!box)return;
+var L=box.querySelectorAll('li'),b=box.querySelector('.slidebtn'),i=0,t=null,hold=false;
+var run=!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function next(){if(hold)return;L[i].className='';i=(i+1)%L.length;L[i].className='on';}
+function set(){clearInterval(t);if(run)t=setInterval(next,4000);b.textContent=run?'Pause slides':'Play slides';}
+b.hidden=false;b.addEventListener('click',function(){run=!run;set();});
+var ul=box.querySelector('ul');ul.addEventListener('mouseenter',function(){hold=true;});ul.addEventListener('mouseleave',function(){hold=false;});
+set();})();
