@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-29T20:16:31+00:00",
+ "exported": "2026-12-29T22:51:41+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -120,6 +120,7 @@
     "in_force"
    ],
    "text_note": "",
+   "provisions_note": "",
    "updated": "2026-12-28",
    "verification_status": "Partially verified",
    "still_needs_checking": "The current status has not been independently confirmed.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
@@ -220,6 +221,7 @@
     "in_force"
    ],
    "text_note": "",
+   "provisions_note": "",
    "verification_status": "Partially verified",
    "still_needs_checking": "How the 1987 and 2012 agreements apply together to earlier investments needs further legal analysis.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
   },
@@ -299,6 +301,7 @@
     "in_force"
    ],
    "text_note": "",
+   "provisions_note": "",
    "updated": "2026-12-28",
    "verification_status": "Partially verified",
    "still_needs_checking": "The current status has not been independently confirmed.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
@@ -387,6 +390,7 @@
     "in_force"
    ],
    "text_note": "",
+   "provisions_note": "",
    "updated": "2026-12-28",
    "verification_status": "Partially verified",
    "still_needs_checking": "The current status has not been independently confirmed.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
@@ -479,6 +483,7 @@
     "in_force"
    ],
    "text_note": "Archived copy of Senate Treaty Document 99-23, not the TIAS publication. The Founder and Editor has not checked this copy.",
+   "provisions_note": "",
    "verification_status": "Verified by the Founder and Editor",
    "still_needs_checking": ""
   },
@@ -596,6 +601,7 @@
     "in_force"
    ],
    "text_note": "",
+   "provisions_note": "",
    "verification_status": "Partially verified",
    "still_needs_checking": "No instrument extending the agreement to other territories has been identified in the sources consulted. This does not establish that no extension existed.; No earlier amendment has been identified in the sources consulted. UK Treaties Online could not be accessed, so the position remains unconfirmed."
   },
@@ -711,6 +717,7 @@
    "end_disputed": "",
    "verified_fields": [],
    "text_note": "",
+   "provisions_note": "",
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -738,6 +745,10 @@
      "url": "https://assets.publishing.service.gov.uk/media/5a7eee9eed915d74e6227616/TS.10_2014_Cm_8973_Web.pdf"
     },
     {
+     "label": "Colombian Ministry of Foreign Affairs, Official Treaty Register (reviewed by the Founder and Editor, 29 December 2026)",
+     "url": "https://sismre.cancilleria.gov.co/PUBLICA/Tratados/DetalleTratado?idLog=84601&idTratado=2342"
+    },
+    {
      "label": "UK Parliament, written answer HL5467 (18 March 2025)",
      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-04/HL5467/"
     },
@@ -760,13 +771,33 @@
     {
      "label": "UK Government, Command Paper Cm 8887",
      "url": "https://assets.publishing.service.gov.uk/media/5a7ee8c7ed915d74e33f32df/40694_Cm_8887_Web_Accessible.pdf"
+    },
+    {
+     "label": "Colombian Senate database, Law 1464 of 2011",
+     "url": "https://www.secretariasenado.gov.co/senado/basedoc/ley_1464_2011.html"
+    },
+    {
+     "label": "Chambers, International Arbitration 2026: Colombia, trends and developments",
+     "url": "https://practiceguides.chambers.com/practice-guides/international-arbitration-2026/colombia/trends-and-developments/O26672"
+    },
+    {
+     "label": "Chambers, Colombia: arbitration overview (firm commentary)",
+     "url": "https://chambers.com/content/item/7732"
+    },
+    {
+     "label": "UNCTAD Investment Policy Hub, Colombia - United Kingdom BIT (1994)",
+     "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaties/tips/1009/colombia---united-kingdom-bit-1994-"
+    },
+    {
+     "label": "DIAN legal database, Judgment C-169/12 (copy of the Court’s judgment)",
+     "url": "https://normograma.dian.gov.co/dian/compilacion/docs/c-169_2012.htm"
     }
    ],
-   "note": "Signed in Bogotá. Entry into force is stated on page 1 of Treaty Series No. 24 (2014), Cm 8973, checked on 25 December 2026. Under Article XV, either party may end the agreement after ten years with twelve months’ notice. In March 2025 the UK Government said that it remains in force indefinitely unless terminated. No official notice of termination was found on 25 December 2026. An Understanding on Fair and Equitable Treatment, dated 19 May 2009, was signed before the Agreement. Colombia’s Decree 1217 of 2015 promulgated both and records that both entered into force on 10 October 2014. It is listed as a related instrument, not an amendment. (Needs checking.)",
+   "note": "Signed in Bogotá. Entry into force is stated on page 1 of Treaty Series No. 24 (2014), Cm 8973, checked on 25 December 2026. Under Article XV, either party may end the agreement after ten years with twelve months’ notice. In March 2025 the UK Government said that it remains in force indefinitely unless terminated. No official notice of termination was found on 25 December 2026. An Understanding on Fair and Equitable Treatment, dated 19 May 2009, was signed before the Agreement. Colombia’s Decree 1217 of 2015 (Diario Oficial No. 49.533 of 4 June 2015) promulgated both and records that both entered into force on 10 October 2014. It is listed as a related instrument, not an amendment. (Needs checking.) On 29 December 2026 the Founder and Editor checked the Official Treaty Register of the Colombian Ministry of Foreign Affairs. It lists the treaty as in force, adopted in Bogotá on 17 March 2010, and bilateral. On the same date the Founder and Editor reviewed section 4.2 of Judgment C-169/12 in English translation. The Court states that the 1994 investment agreement between the two States was not ratified and consequently never entered into force. The rest of this note needs checking. The Agreement was signed in English and Spanish, both texts being equally authoritative. Law 1464 of 29 June 2011 approved it in Colombia, and the Constitutional Court declared the Agreement, the Understanding and that Law constitutional in Judgment C-169/12 of 7 March 2012. An earlier investment agreement between the two States was signed in London on 9 March 1994; material published with Law 1464 says it was declared partly unconstitutional. UNCTAD’s database separately classifies it as “Terminated”, replaced by the new treaty on 10 October 2014. That is the database’s own classification; it does not show that the 1994 agreement was ever in force, and the sources consulted do not explain it. Two letters by the chief negotiators, dated London, 19 May 2009, are reproduced with Judgment C-169/12: the United Kingdom’s on Article IV(3) and measures under European Community law, and Colombia’s on the exclusion of public debt from “investment”. They are recorded here as related negotiating documents, not as amendments. In March 2026 Colombia’s previous government announced an intention to withdraw from investment arbitration; published commentary reports that the government which took office in August 2026 has changed that position. No termination notice for this treaty was identified.",
    "check": "partially_verified",
    "added": "2026-12-25",
    "checked_on": "2026-12-29",
-   "checked_scope": "signature, entry into force and status (25 December 2026); Article XV(3) (29 December 2026); amendments and territorial extensions are outstanding",
+   "checked_scope": "signature and entry into force (25 December 2026); Article XV(3), status, place and date of adoption, bilateral classification, equal authority of the English and Spanish texts, the Understanding (Spanish read in English translation) and the cited passages for the eleven provision summaries (29 December 2026); section 4.2 of Judgment C-169/12 on the 1994 agreement, read in English translation (29 December 2026); other matters are outstanding",
    "updated": "2026-12-29",
    "text_url": "https://assets.publishing.service.gov.uk/media/5a7eee9eed915d74e6227616/TS.10_2014_Cm_8973_Web.pdf",
    "assessed": false,
@@ -791,18 +822,27 @@
    "reviewed": "2026-12-29",
    "new_dates": [],
    "outstanding": [
-    "Amendments: not confirmed, either way. None was found in the sources consulted on 29 December 2026.",
-    "Territorial extensions (Article XIV): not confirmed, either way. None was found in the sources consulted. Extension requires an Exchange of Notes, and both parties must first meet their internal constitutional requirements.",
-    "Sources consulted: Command Paper Cm 8887; Treaty Series No. 24 (2014); UK written answer 38794; Decree 1217 of 2015 (copy in the Bogotá legal database); and Judgment C-169/12. UK Treaties Online was not checked."
+    "Amendments: none identified in the sources consulted up to 29 December 2026. This does not prove that none exists.",
+    "Territorial extensions (Article XIV): none identified. Extension requires an Exchange of Notes after both parties meet their internal constitutional requirements.",
+    "Protocols, joint interpretations and a UN registration number: none identified. UK Treaties Online could not be opened on 29 December 2026.",
+    "Article XV(4): at the request of either Contracting Party, five years after entry into force or at any time thereafter, the Parties shall consult to assess whether the exclusion of public debt operations from “investment” remains appropriate. Colombia’s letter of 19 May 2009, as reproduced in Spanish, refers to considering renegotiation of that exclusion if the parties agree it is necessary. No conclusion is drawn on how the two relate, and whether any consultation took place has not been established. (Needs checking.)",
+    "English and Spanish texts, both equally authoritative, differ in the four places below. No conclusion is drawn on their legal meaning. (Needs checking.)",
+    "Article IV(2)(b): on domestic legislation, the English says “wholly or mainly” relating to taxation; the Spanish says partly or wholly.",
+    "Article V(1)(e): the English refers to Articles VI, VII and IX; the Spanish refers to Articles VI, VII and XI.",
+    "Article XIII(5): on international tax agreements, the English says “wholly or mainly” relating to taxation; the Spanish says in part or wholly.",
+    "Article XIII(6): the English says nothing shall prevent a party from taking prudential financial measures; the Spanish says nothing in the Agreement shall apply to such measures.",
+    "The added research notes need checking by the Founder and Editor."
    ],
    "end_disputed": "",
    "verified_fields": [
     "signed",
-    "in_force"
+    "in_force",
+    "status"
    ],
    "text_note": "",
+   "provisions_note": "The provision summaries are based on the English treaty text. Identified differences between the English and Spanish texts are recorded separately under Still outstanding. No conclusion has been reached regarding their legal implications.",
    "verification_status": "Partially verified",
-   "still_needs_checking": "Amendments: not confirmed, either way. None was found in the sources consulted on 29 December 2026.; Territorial extensions (Article XIV): not confirmed, either way. None was found in the sources consulted. Extension requires an Exchange of Notes, and both parties must first meet their internal constitutional requirements.; Sources consulted: Command Paper Cm 8887; Treaty Series No. 24 (2014); UK written answer 38794; Decree 1217 of 2015 (copy in the Bogotá legal database); and Judgment C-169/12. UK Treaties Online was not checked."
+   "still_needs_checking": "Amendments: none identified in the sources consulted up to 29 December 2026. This does not prove that none exists.; Territorial extensions (Article XIV): none identified. Extension requires an Exchange of Notes after both parties meet their internal constitutional requirements.; Protocols, joint interpretations and a UN registration number: none identified. UK Treaties Online could not be opened on 29 December 2026.; Article XV(4): at the request of either Contracting Party, five years after entry into force or at any time thereafter, the Parties shall consult to assess whether the exclusion of public debt operations from “investment” remains appropriate. Colombia’s letter of 19 May 2009, as reproduced in Spanish, refers to considering renegotiation of that exclusion if the parties agree it is necessary. No conclusion is drawn on how the two relate, and whether any consultation took place has not been established. (Needs checking.); English and Spanish texts, both equally authoritative, differ in the four places below. No conclusion is drawn on their legal meaning. (Needs checking.); Article IV(2)(b): on domestic legislation, the English says “wholly or mainly” relating to taxation; the Spanish says partly or wholly.; Article V(1)(e): the English refers to Articles VI, VII and IX; the Spanish refers to Articles VI, VII and XI.; Article XIII(5): on international tax agreements, the English says “wholly or mainly” relating to taxation; the Spanish says in part or wholly.; Article XIII(6): the English says nothing shall prevent a party from taking prudential financial measures; the Spanish says nothing in the Agreement shall apply to such measures.; The added research notes need checking by the Founder and Editor."
   },
   {
    "id": "GBR-HRV-1997",
@@ -909,6 +949,7 @@
     "in_force"
    ],
    "text_note": "",
+   "provisions_note": "",
    "verification_status": "Partially verified",
    "still_needs_checking": "Amendments: none found in the sources checked on 28 December 2026. This does not confirm that none was made.; Territorial extensions (Article 12): none found in the sources checked on 28 December 2026. This does not confirm that none was made.; Sources checked: UN registration record No 35240, Treaty Series No. 20 (2026) and Croatia’s official treaty table. UK Treaties Online could not be accessed."
   },
@@ -1035,6 +1076,7 @@
     "in_force"
    ],
    "text_note": "",
+   "provisions_note": "",
    "verification_status": "Partially verified",
    "still_needs_checking": "The date on which the termination agreement entered into force. Official sources differ: 1 February 2025 or 1 March 2025.; Succession of the Czech Republic to the 1990 treaty. The original document has not yet been inspected.; Territorial extensions under Article 12 have not been confirmed, either way. The original documents have not yet been inspected."
   },
@@ -1114,6 +1156,7 @@
    "end_disputed": "",
    "verified_fields": [],
    "text_note": "",
+   "provisions_note": "",
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -1207,6 +1250,7 @@
    "end_disputed": "",
    "verified_fields": [],
    "text_note": "",
+   "provisions_note": "",
    "verification_status": "Needs checking",
    "still_needs_checking": "whole record"
   },
@@ -1323,6 +1367,7 @@
     "in_force"
    ],
    "text_note": "",
+   "provisions_note": "",
    "verification_status": "Partially verified",
    "still_needs_checking": "Earlier amendments have not been confirmed, either way. None was found: Lithuania’s Register of Legal Acts shows 0 amendments, and the Lithuanian Foreign Ministry’s treaty list shows none (both accessed 28 December 2026). This does not prove that none exists.; Territorial extensions under Article 14 have not been confirmed, either way. Article 14 allowed extension by exchange of notes. No such exchange was found among the register’s related documents or on the Ministry’s list. UK Treaties Online could not be accessed."
   },
@@ -1468,6 +1513,7 @@
     "in_force"
    ],
    "text_note": "",
+   "provisions_note": "",
    "verification_status": "Partially verified",
    "still_needs_checking": "Territorial extensions under Article 11 have not been confirmed, either way.; Earlier amendments have not been confirmed, either way.; The date of 1 June 2026 and the notification dates have not been confirmed by an official United Kingdom source.; The Polish originals have been read only in unofficial translation.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
   },
@@ -1580,6 +1626,7 @@
     "in_force"
    ],
    "text_note": "",
+   "provisions_note": "",
    "verification_status": "Partially verified",
    "still_needs_checking": "Amendments: not confirmed, either way. None was found in the sources consulted on 29 December 2026.; Territorial extensions (Article 13): not confirmed, either way. None was found in the sources consulted.; Sources consulted: UN Treaty Series volume 2076; UK Treaty Series No. 9 (2026) and No. 50 (1999, search extract only); UK Parliament record CP 1231; the GOV.UK Country Series list; and UNCTAD. UK Treaties Online was not checked."
   }
