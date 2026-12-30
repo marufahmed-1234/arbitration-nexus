@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-29T23:31:29+00:00",
+ "exported": "2026-12-30T20:58:57+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -332,6 +332,14 @@
    "status": "In force",
    "sources": [
     {
+     "label": "United Nations Treaty Series, vol 1212 (official text)",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf"
+    },
+    {
+     "label": "United Nations Treaty Series, vol 1288 (territorial application)",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201288/volume-1288-A-19487-English_French.pdf"
+    },
+    {
      "label": "EDIT transcription",
      "url": "https://edit.wti.org/document/show/3ea6a211-1450-4e0a-9e42-d5c1a71da1a5"
     },
@@ -344,20 +352,24 @@
      "url": "https://investmentpolicy.unctad.org/international-investment-agreements/countries/16/bangladesh"
     },
     {
-     "label": "1212 UNTS 97, No 19536",
-     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf"
-    },
-    {
      "label": "HM Government, Review of the Balance of Competences: Trade and Investment (February 2014)",
      "url": "https://assets.publishing.service.gov.uk/media/5a7ba80340f0b638d61be162/bis_14_591_balance_of_competences_review_Trade_and_investment_government_response_to_the_call_for_evidence.pdf"
+    },
+    {
+     "label": "ICSID, Annual Report 1982",
+     "url": "https://icsid.worldbank.org/sites/default/files/publications/annual-report/en/1982-ar-final-en.pdf"
+    },
+    {
+     "label": "Invest Bangladesh, Resources: Bilateral Investment Treaties",
+     "url": "https://investbangladesh.gov.bd/resources"
     }
    ],
-   "note": "The dates and the status match the UNCTAD list. The current status has not been independently confirmed. Entry into force on signature is stated in Article 12.",
+   "note": "The dates match the UNCTAD list. Entry into force on signature is stated in Article 12. The Agreement was extended to Jersey, Guernsey and the Isle of Man from 21 January 1982. The current status has not been independently confirmed.",
    "assessed": false,
    "check": "partially_verified",
-   "checked_on": "2026-12-27",
-   "checked_scope": "entries 1 to 2; other parts are outstanding",
-   "series": "1212 UNTS 97",
+   "checked_on": "2026-12-30",
+   "checked_scope": "the dated entries and provision summaries marked with a date; other matters are outstanding or need checking",
+   "series": "1212 UNTS 97; UK Treaty Series No. 73 (1980)",
    "registration": "19536",
    "continuing_ended": "",
    "no_conclusion": "",
@@ -382,26 +394,187 @@
      "check": "checked",
      "checked_on": "2026-12-27",
      "checked_by": "Maruf Ahmed"
+    },
+    {
+     "text": "The official title is as shown on this page. The Agreement was signed at London.",
+     "label": "UK Treaty Series No. 73 (1980)",
+     "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaty-files/277/download",
+     "pin": "first page",
+     "check": "checked",
+     "checked_on": "2026-12-30",
+     "checked_by": "Maruf Ahmed"
+    },
+    {
+     "text": "Published as UK Treaty Series No. 73 (1980), presented to Parliament in August 1980.",
+     "label": "UK Treaty Series No. 73 (1980)",
+     "url": "https://investmentpolicy.unctad.org/international-investment-agreements/treaty-files/277/download",
+     "pin": "first page",
+     "check": "checked",
+     "checked_on": "2026-12-30",
+     "checked_by": "Maruf Ahmed"
+    },
+    {
+     "text": "Territorial application: by an exchange of notes dated at Dacca on 31 August 1981 and 21 January 1982, in force on 21 January 1982, the Agreement was extended to the Bailiwicks of Jersey and Guernsey and the Isle of Man. A certified statement was registered on 14 September 1982.",
+     "label": "United Nations Treaty Series, vol 1288",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201288/volume-1288-A-19487-English_French.pdf",
+     "pin": "p 436",
+     "check": "checked",
+     "checked_on": "2026-12-30",
+     "checked_by": "Maruf Ahmed"
+    },
+    {
+     "text": "The command paper number of UK Treaty Series No. 73 (1980) is given as CMD 8013 (Cmnd. 8013).",
+     "label": "ICSID, Annual Report 1982",
+     "url": "https://icsid.worldbank.org/sites/default/files/publications/annual-report/en/1982-ar-final-en.pdf",
+     "pin": "Annex 4, p 21",
+     "check": "needs_checking"
+    },
+    {
+     "text": "Invest Bangladesh, a Bangladesh government portal, lists the treaty with the United Kingdom with 1980 as both the year signed and the year ratified. This does not establish the current status.",
+     "label": "Invest Bangladesh, Resources: Bilateral Investment Treaties",
+     "url": "https://investbangladesh.gov.bd/resources",
+     "pin": "Treaties section, Bilateral Investment Treaties tab",
+     "check": "needs_checking"
     }
    ],
-   "reviewed": "2026-12-27",
+   "reviewed": "2026-12-30",
    "new_dates": [],
    "outstanding": [
+    "The two newest dated entries, on the command paper number and the Invest Bangladesh list, need checking by the Founder and Editor.",
     "The current status has not been independently confirmed.",
-    "Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
+    "No termination notice or end date was identified. This is not confirmation that no notice has been given.",
+    "Amendments, protocols, joint interpretations and further territorial extensions: none other than the 1981 to 1982 exchange of notes was identified. This does not prove that none exists. UK Treaties Online could not be opened on 29 and 30 December 2026.",
+    "The Bengali text has not been compared with the English text.",
+    "The command paper number could not be read on the copy of Treaty Series No. 73 (1980) seen. The number from the ICSID Annual Report 1982 needs checking by the Founder and Editor.",
+    "The United Kingdom publication of the 1981 to 1982 exchange of notes has not been inspected.",
+    "No Bangladesh official publication or approving instrument was identified. Government lists give 1980 as the year of ratification, although Article 12 provides for entry into force on signature.",
+    "No court judgment or tribunal decision under this treaty was identified in the searches made. This does not prove that none exists.",
+    "The parties, treaty type, status and research note have not been separately verified."
    ],
    "end_disputed": "",
    "verified_fields": [
+    "title",
     "signed",
     "in_force"
    ],
    "text_note": "",
-   "provisions_note": "",
-   "updated": "2026-12-28",
-   "provision_categories_examined": "0 of 11",
-   "provisions": [],
+   "provisions_note": "The provision summaries are based on the English treaty text. The Bengali text, which is equally authoritative, has not been compared.",
+   "updated": "2026-12-30",
+   "provision_categories_examined": "11 of 11",
+   "provisions": [
+    {
+     "treaty": "BGD-GBR-1980",
+     "category": "fet",
+     "article": "Article 2(2), p 99",
+     "summary": "Investments of nationals or companies of either Contracting Party must at all times receive fair and equitable treatment in the territory of the other Contracting Party. The same paragraph also prohibits impairment by unreasonable or discriminatory measures and requires each State to observe obligations it has entered into regarding investments of the other State’s investors.",
+     "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
+     "status": "published",
+     "checked_by": "Maruf Ahmed",
+     "checked_on": "2026-12-30"
+    },
+    {
+     "treaty": "BGD-GBR-1980",
+     "category": "fps",
+     "article": "Article 2(2), p 99",
+     "summary": "Investments enjoy full protection and security in the territory of the other State. The clause states no express qualification.",
+     "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
+     "status": "published",
+     "checked_by": "Maruf Ahmed",
+     "checked_on": "2026-12-30"
+    },
+    {
+     "treaty": "BGD-GBR-1980",
+     "category": "national",
+     "article": "Article 4(1), p 99; Article 10, p 102",
+     "summary": "No general national treatment clause was identified. A national comparison applies to compensation for losses owing to war or other armed conflict, revolution, a state of national emergency, revolt, insurrection or riot, and to amounts in the other State’s lawful currency, or credits thereof, acquired by assignment under an indemnity. The verification of this entry covers Articles 4(1) and 10 only; the absence of a general clause rests on a review of the full English text.",
+     "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
+     "status": "published",
+     "checked_by": "Maruf Ahmed",
+     "checked_on": "2026-12-30"
+    },
+    {
+     "treaty": "BGD-GBR-1980",
+     "category": "mfn",
+     "article": "Article 3, p 99; Article 7, p 100",
+     "summary": "Investments and returns of the other State’s nationals or companies must not be treated less favourably than those of nationals or companies of any third State. Those nationals and companies must not be treated less favourably than nationals or companies of any third State as regards the management, use, enjoyment or disposal of their investments. Under Article 7, this does not require a State to extend benefits resulting from (a) an existing or future customs union or similar international agreement to which either Contracting Party is or may become a party; or (b) a bilateral international agreement or arrangement, or domestic legislation, relating wholly or mainly to taxation.",
+     "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
+     "status": "published",
+     "checked_by": "Maruf Ahmed",
+     "checked_on": "2026-12-30"
+    },
+    {
+     "treaty": "BGD-GBR-1980",
+     "category": "expropriation",
+     "article": "Article 5, p 100",
+     "summary": "Nationalisation, expropriation and measures of equivalent effect are permitted only for a public purpose related to internal needs and against prompt, adequate and effective compensation. Compensation must equal the full value immediately before the expropriation became known, be made without delay, and be effectively realisable and freely transferable. Legality and amount are subject to review by due process of law. Article 5 contains no express non-discrimination condition (Article 2(2) separately prohibits impairment by unreasonable or discriminatory measures). Shareholdings in local companies are also addressed.",
+     "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
+     "status": "published",
+     "checked_by": "Maruf Ahmed",
+     "checked_on": "2026-12-30"
+    },
+    {
+     "treaty": "BGD-GBR-1980",
+     "category": "investor",
+     "article": "Articles 1 to 13, pp 98–103",
+     "summary": "No separate provision on investor obligations was identified.",
+     "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
+     "status": "published",
+     "checked_by": "Maruf Ahmed",
+     "checked_on": "2026-12-30"
+    },
+    {
+     "treaty": "BGD-GBR-1980",
+     "category": "regulate",
+     "article": "Article 2(1), p 99; Article 6, p 100",
+     "summary": "No general right to regulate provision was identified. Admission of capital is subject to each State’s right to exercise powers conferred by its laws existing when the Agreement enters into force. Free transfer of capital and returns is subject to each State’s right, in exceptional financial or economic circumstances, to exercise equitably and in good faith powers conferred by its laws.",
+     "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
+     "status": "published",
+     "checked_by": "Maruf Ahmed",
+     "checked_on": "2026-12-30"
+    },
+    {
+     "treaty": "BGD-GBR-1980",
+     "category": "disputes",
+     "article": "Article 8 and Article 9(1) and (2), p 101",
+     "summary": "Each State consents to submit to ICSID, for conciliation or arbitration, any legal dispute with a national or company of the other State concerning an investment of that national or company in its territory. If agreement cannot be reached within three months through local remedies or otherwise, and the investor also consents in writing, either party may start proceedings; the investor chooses between conciliation and arbitration if they disagree. For the purposes of the ICSID Convention, in accordance with Article 25(2)(b), a locally incorporated company in which nationals or companies of the other State own the majority of shares before the dispute arises is treated as a company of that other State. The State party to the dispute cannot object, at any stage of the proceedings or of enforcement of an award, that the investor has received an insurance indemnity for some or all of its losses. A State may not pursue through diplomatic channels a dispute referred to ICSID unless the ICSID Secretary-General, a conciliation commission or an arbitral tribunal decides that it is outside ICSID’s jurisdiction, or the other State fails to abide by or comply with an arbitral award. Disputes between the two States concerning the interpretation or application of the Agreement should be settled diplomatically if possible, and otherwise go to an arbitral tribunal at either State’s request.",
+     "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
+     "status": "published",
+     "checked_by": "Maruf Ahmed",
+     "checked_on": "2026-12-30"
+    },
+    {
+     "treaty": "BGD-GBR-1980",
+     "category": "transparency",
+     "article": "Articles 1 to 13, pp 98–103",
+     "summary": "No express transparency provision was identified in the English treaty text.",
+     "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
+     "status": "published",
+     "checked_by": "Maruf Ahmed",
+     "checked_on": "2026-12-30"
+    },
+    {
+     "treaty": "BGD-GBR-1980",
+     "category": "exceptions",
+     "article": "Articles 6 and 7, p 100",
+     "summary": "The obligations to give no less favourable treatment do not require a State to extend benefits from any existing or future customs union or similar international agreement to which either Contracting Party is or may become a party, or from a bilateral international agreement, arrangement or domestic legislation relating wholly or mainly to taxation. Free transfer of capital and returns is also subject to each State’s right, in exceptional financial or economic circumstances, to exercise equitably and in good faith powers conferred by its laws.",
+     "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
+     "status": "published",
+     "checked_by": "Maruf Ahmed",
+     "checked_on": "2026-12-30"
+    },
+    {
+     "treaty": "BGD-GBR-1980",
+     "category": "termination",
+     "article": "Articles 12 and 13, p 103",
+     "summary": "The Agreement entered into force on signature. It remains in force for ten years and then until twelve months after either State gives the other written notice of termination. For investments made while the Agreement is in force, its provisions continue in effect for ten years after termination, without prejudice to the application thereafter of the rules of general international law.",
+     "source": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
+     "status": "published",
+     "checked_by": "Maruf Ahmed",
+     "checked_on": "2026-12-30"
+    }
+   ],
    "verification_status": "Partially verified",
-   "still_needs_checking": "The current status has not been independently confirmed.; Only the dated entries above carry the Founder and Editor’s verification. The title, parties, treaty type, status and research note have not been separately verified."
+   "still_needs_checking": "The two newest dated entries, on the command paper number and the Invest Bangladesh list, need checking by the Founder and Editor.; The current status has not been independently confirmed.; No termination notice or end date was identified. This is not confirmation that no notice has been given.; Amendments, protocols, joint interpretations and further territorial extensions: none other than the 1981 to 1982 exchange of notes was identified. This does not prove that none exists. UK Treaties Online could not be opened on 29 and 30 December 2026.; The Bengali text has not been compared with the English text.; The command paper number could not be read on the copy of Treaty Series No. 73 (1980) seen. The number from the ICSID Annual Report 1982 needs checking by the Founder and Editor.; The United Kingdom publication of the 1981 to 1982 exchange of notes has not been inspected.; No Bangladesh official publication or approving instrument was identified. Government lists give 1980 as the year of ratification, although Article 12 provides for entry into force on signature.; No court judgment or tribunal decision under this treaty was identified in the searches made. This does not prove that none exists.; The parties, treaty type, status and research note have not been separately verified."
   },
   {
    "id": "BGD-USA-1986",
