@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-30T23:16:07+00:00",
+ "exported": "2026-12-31T12:17:27+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -367,7 +367,7 @@
    "note": "The dates match the UNCTAD list. Entry into force on signature is stated in Article 12. The Agreement was extended to Jersey, Guernsey and the Isle of Man from 21 January 1982. The current status has not been independently confirmed.",
    "assessed": false,
    "check": "partially_verified",
-   "checked_on": "2026-12-30",
+   "checked_on": "2026-12-31",
    "checked_scope": "the dated entries and provision summaries marked with a date; other matters are outstanding or need checking",
    "series": "1212 UNTS 97; UK Treaty Series No. 73 (1980)",
    "registration": "19536",
@@ -423,11 +423,13 @@
      "checked_by": "Maruf Ahmed"
     },
     {
-     "text": "The command paper number of UK Treaty Series No. 73 (1980) is given as CMD 8013 (Cmnd. 8013).",
+     "text": "The command paper number of UK Treaty Series No. 73 (1980) is given as Cmnd 8013.",
      "label": "ICSID, Annual Report 1982",
      "url": "https://icsid.worldbank.org/sites/default/files/publications/annual-report/en/1982-ar-final-en.pdf",
      "pin": "Annex 4, p 21",
-     "check": "needs_checking"
+     "check": "checked",
+     "checked_on": "2026-12-31",
+     "checked_by": "Maruf Ahmed"
     },
     {
      "text": "Invest Bangladesh, a Bangladesh government portal, lists the treaty with the United Kingdom with 1980 as both the year signed and the year ratified. This does not establish the current status.",
@@ -437,15 +439,15 @@
      "check": "needs_checking"
     }
    ],
-   "reviewed": "2026-12-30",
+   "reviewed": "2026-12-31",
    "new_dates": [],
    "outstanding": [
-    "The two newest dated entries, on the command paper number and the Invest Bangladesh list, need checking by the Founder and Editor.",
+    "The dated entry on the Invest Bangladesh list needs checking by the Founder and Editor.",
     "The current status has not been independently confirmed.",
     "No termination notice or end date was identified. This is not confirmation that no notice has been given.",
     "Amendments, protocols, joint interpretations and further territorial extensions: none other than the 1981 to 1982 exchange of notes was identified. This does not prove that none exists. UK Treaties Online could not be opened on 29 and 30 December 2026.",
     "The Bengali text has not been compared with the English text.",
-    "The command paper number could not be read on the copy of Treaty Series No. 73 (1980) seen. The number from the ICSID Annual Report 1982 needs checking by the Founder and Editor.",
+    "The command paper number could not be read on the copy of Treaty Series No. 73 (1980) seen. The number shown on this page is taken from the ICSID Annual Report 1982.",
     "The United Kingdom publication of the 1981 to 1982 exchange of notes has not been inspected.",
     "No Bangladesh official publication or approving instrument was identified. Government lists give 1980 as the year of ratification, although Article 12 provides for entry into force on signature.",
     "No court judgment or tribunal decision under this treaty was identified in the searches made. This does not prove that none exists.",
@@ -459,7 +461,7 @@
    ],
    "text_note": "",
    "provisions_note": "The provision summaries are based on the English treaty text. The Bengali text, which is equally authoritative, has not been compared.",
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "provision_categories_examined": "11 of 11",
    "provisions": [
     {
@@ -574,7 +576,7 @@
     }
    ],
    "verification_status": "Partially verified",
-   "still_needs_checking": "The two newest dated entries, on the command paper number and the Invest Bangladesh list, need checking by the Founder and Editor.; The current status has not been independently confirmed.; No termination notice or end date was identified. This is not confirmation that no notice has been given.; Amendments, protocols, joint interpretations and further territorial extensions: none other than the 1981 to 1982 exchange of notes was identified. This does not prove that none exists. UK Treaties Online could not be opened on 29 and 30 December 2026.; The Bengali text has not been compared with the English text.; The command paper number could not be read on the copy of Treaty Series No. 73 (1980) seen. The number from the ICSID Annual Report 1982 needs checking by the Founder and Editor.; The United Kingdom publication of the 1981 to 1982 exchange of notes has not been inspected.; No Bangladesh official publication or approving instrument was identified. Government lists give 1980 as the year of ratification, although Article 12 provides for entry into force on signature.; No court judgment or tribunal decision under this treaty was identified in the searches made. This does not prove that none exists.; The parties, treaty type, status and research note have not been separately verified."
+   "still_needs_checking": "The dated entry on the Invest Bangladesh list needs checking by the Founder and Editor.; The current status has not been independently confirmed.; No termination notice or end date was identified. This is not confirmation that no notice has been given.; Amendments, protocols, joint interpretations and further territorial extensions: none other than the 1981 to 1982 exchange of notes was identified. This does not prove that none exists. UK Treaties Online could not be opened on 29 and 30 December 2026.; The Bengali text has not been compared with the English text.; The command paper number could not be read on the copy of Treaty Series No. 73 (1980) seen. The number shown on this page is taken from the ICSID Annual Report 1982.; The United Kingdom publication of the 1981 to 1982 exchange of notes has not been inspected.; No Bangladesh official publication or approving instrument was identified. Government lists give 1980 as the year of ratification, although Article 12 provides for entry into force on signature.; No court judgment or tribunal decision under this treaty was identified in the searches made. This does not prove that none exists.; The parties, treaty type, status and research note have not been separately verified."
   },
   {
    "id": "BGD-USA-1986",
