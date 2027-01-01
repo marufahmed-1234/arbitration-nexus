@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-31T12:48:06+00:00",
+ "exported": "2027-01-01T11:35:46+00:00",
  "notice": "Incomplete directory. Empty means not recorded, not absent. Read the verification label on each record. Points added later have their own label.",
  "treaties": [
   {
@@ -367,8 +367,8 @@
    "note": "The dates match the UNCTAD list. Entry into force on signature is stated in Article 12. The Agreement was extended to Jersey, Guernsey and the Isle of Man from 21 January 1982. The current status has not been independently confirmed.",
    "assessed": false,
    "check": "partially_verified",
-   "checked_on": "2026-12-31",
-   "checked_scope": "the dated entries and provision summaries marked with a date; the parties and treaty type (from the official title), the status as listed by UNCTAD, and the research note (31 December 2026); other matters are outstanding",
+   "checked_on": "2027-01-01",
+   "checked_scope": "the dated entries and provision summaries marked with a date; the parties and treaty type (from the official title), the status as listed by UNCTAD, and the research note (31 December 2026); the Article 7(b) Bengali wording (1 January 2027); other matters are outstanding",
    "series": "1212 UNTS 97; UK Treaty Series No. 73 (1980)",
    "registration": "19536",
    "continuing_ended": "",
@@ -439,15 +439,24 @@
      "check": "checked",
      "checked_on": "2026-12-31",
      "checked_by": "Maruf Ahmed"
+    },
+    {
+     "text": "Article 7(b): the first Bengali phrase on taxation reads “সম্পূর্ণ প্রধানতঃ”, without “বা” (or). The English reads “wholly or mainly”. No conclusion is drawn on its legal meaning.",
+     "label": "1212 UNTS 97, No 19536",
+     "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201212/v1212.pdf",
+     "pin": "Article 7(b), Bengali text p 108 and English text p 100",
+     "check": "checked",
+     "checked_on": "2027-01-01",
+     "checked_by": "Maruf Ahmed"
     }
    ],
-   "reviewed": "2026-12-31",
+   "reviewed": "2027-01-01",
    "new_dates": [],
    "outstanding": [
     "The current status has not been independently confirmed.",
     "No termination notice or end date was identified. This is not confirmation that no notice has been given.",
     "Amendments, protocols, joint interpretations and further territorial extensions: none other than the 1981 to 1982 exchange of notes was identified. This does not prove that none exists. UK Treaties Online could not be opened on 29 and 30 December 2026.",
-    "The Bengali text has not been compared with the English text.",
+    "The Founder and Editor has not fully compared the Bengali text with the English text. Only the Article 7(b) wording noted above and the reference to London in the closing clause have been checked.",
     "The command paper number could not be read on the copy of Treaty Series No. 73 (1980) seen. The number shown on this page is taken from the ICSID Annual Report 1982.",
     "The United Kingdom publication of the 1981 to 1982 exchange of notes has not been inspected.",
     "No Bangladesh official publication or approving instrument was identified. Government lists give 1980 as the year of ratification, although Article 12 provides for entry into force on signature.",
@@ -461,8 +470,8 @@
     "status"
    ],
    "text_note": "",
-   "provisions_note": "The provision summaries are based on the English treaty text. The Bengali text, which is equally authoritative, has not been compared.",
-   "updated": "2026-12-31",
+   "provisions_note": "The provision summaries are based on the English treaty text. The Bengali text, which is equally authoritative, has not been fully compared. See the dated entry on Article 7(b).",
+   "updated": "2027-01-01",
    "provision_categories_examined": "11 of 11",
    "provisions": [
     {
@@ -577,7 +586,7 @@
     }
    ],
    "verification_status": "Partially verified",
-   "still_needs_checking": "The current status has not been independently confirmed.; No termination notice or end date was identified. This is not confirmation that no notice has been given.; Amendments, protocols, joint interpretations and further territorial extensions: none other than the 1981 to 1982 exchange of notes was identified. This does not prove that none exists. UK Treaties Online could not be opened on 29 and 30 December 2026.; The Bengali text has not been compared with the English text.; The command paper number could not be read on the copy of Treaty Series No. 73 (1980) seen. The number shown on this page is taken from the ICSID Annual Report 1982.; The United Kingdom publication of the 1981 to 1982 exchange of notes has not been inspected.; No Bangladesh official publication or approving instrument was identified. Government lists give 1980 as the year of ratification, although Article 12 provides for entry into force on signature.; No court judgment or tribunal decision under this treaty was identified in the searches made. This does not prove that none exists."
+   "still_needs_checking": "The current status has not been independently confirmed.; No termination notice or end date was identified. This is not confirmation that no notice has been given.; Amendments, protocols, joint interpretations and further territorial extensions: none other than the 1981 to 1982 exchange of notes was identified. This does not prove that none exists. UK Treaties Online could not be opened on 29 and 30 December 2026.; The Founder and Editor has not fully compared the Bengali text with the English text. Only the Article 7(b) wording noted above and the reference to London in the closing clause have been checked.; The command paper number could not be read on the copy of Treaty Series No. 73 (1980) seen. The number shown on this page is taken from the ICSID Annual Report 1982.; The United Kingdom publication of the 1981 to 1982 exchange of notes has not been inspected.; No Bangladesh official publication or approving instrument was identified. Government lists give 1980 as the year of ratification, although Article 12 provides for entry into force on signature.; No court judgment or tribunal decision under this treaty was identified in the searches made. This does not prove that none exists."
   },
   {
    "id": "BGD-USA-1986",
